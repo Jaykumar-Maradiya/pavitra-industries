@@ -153,7 +153,7 @@ export function Footer() {
 
                 <ul className="space-y-2.5">
                   <li>
-                    <Link href="/about-us/" className="hover:text-white transition-colors">
+                    <Link href="/faqs/" className="hover:text-white transition-colors">
                       FAQs
                     </Link>
                   </li>

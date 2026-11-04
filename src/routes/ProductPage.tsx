@@ -13,9 +13,12 @@ import {
   ProductApplications,
   ProductCtaBanner,
   Motor360Viewer,
+  ProductRelatedBlogs,
 } from '@/components/product';
+import { ProductFaqSection } from '@/components/faq';
+import { SITE_NAME, SITE_URL, getAbsoluteUrl } from '@/config/site';
 
-// Original strip carousel images from pavitraind.com: 2.jpg, 3.jpg, 4.jpg, 1.jpg
+// Secondary motor gallery strip images
 const SECONDARY_MOTOR_GALLERY = [
   '2025-06--2.jpg',
   '2025-06--3.jpg',
@@ -83,22 +86,22 @@ export function ProductPage({ product }: { product: Product }) {
     '@context': 'https://schema.org/',
     '@type': 'Product',
     name: product.title,
-    image: [`https://pavitraind.com/images/source/${product.image}`],
-    description: product.intro?.slice(0, 300) || `${product.title} manufactured by Pavitra Industries`,
+    image: [getAbsoluteUrl(`/images/source/${product.image}`)],
+    description: product.intro?.slice(0, 300) || `${product.title} manufactured by ${SITE_NAME}`,
     brand: {
       '@type': 'Brand',
-      name: 'Pavitra Industries',
+      name: SITE_NAME,
     },
     manufacturer: {
       '@type': 'Organization',
-      name: 'Pavitra Industries',
-      url: 'https://pavitraind.com',
+      name: SITE_NAME,
+      url: SITE_URL,
     },
     offers: {
       '@type': 'AggregateOffer',
       priceCurrency: 'INR',
       availability: 'https://schema.org/InStock',
-      url: `https://pavitraind.com/${product.slug}/`,
+      url: getAbsoluteUrl(`/${product.slug}/`),
       itemCondition: 'https://schema.org/NewCondition',
     },
   };
@@ -208,7 +211,19 @@ export function ProductPage({ product }: { product: Product }) {
             />
           )}
 
-          {/* 7. Technical Help & Call-Now CTA Banner */}
+          {/* 7. Product-Specific FAQs (5 Original Questions) */}
+          <ProductFaqSection
+            productSlug={product.slug}
+            productTitle={product.title}
+          />
+
+          {/* 8. Related Technical Blogs (5 Articles) */}
+          <ProductRelatedBlogs
+            productSlug={product.slug}
+            productTitle={product.title}
+          />
+
+          {/* 9. Technical Help & Call-Now CTA Banner */}
           <ProductCtaBanner
             title="Need Help Selecting the Right Motor?"
             description={

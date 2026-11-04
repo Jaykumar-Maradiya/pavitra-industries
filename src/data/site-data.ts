@@ -1,7 +1,10 @@
+import { SITE_NAME, SITE_URL, SITE_PHONE, SITE_EMAIL, BROCHURE_URL, getAbsoluteUrl } from '@/config/site';
+
+export { SITE_NAME, SITE_URL, getAbsoluteUrl };
 export const source = '/images/source/';
 export const img = (name: string) => `${source}${name}`;
-export const phone = '+91 97249 25394';
-export const email = 'salespavitramotor@gmail.com';
+export const phone = SITE_PHONE;
+export const email = SITE_EMAIL;
 export const address = 'Plot No.78 Odhav GIDC, Shed No. 09, Anukul Industrial Estate, Ambika Nagar Road, Nr. National Tank, Odhav, Ahmedabad, Gujarat, 382415';
 export const whatsapp = 'https://wa.me/+919724925394?text=Hello+Pavitra+Industries%2C+I+am+interested+in+your+motors.+Please+share+more+details.';
 export const social = {
@@ -11,7 +14,7 @@ export const social = {
   linkedin: 'https://www.linkedin.com/company/pavitra-industries/',
   twitter: 'https://twitter.com/pavitra_ind'
 };
-export const brochure = 'https://pavitraind.com/wp-content/uploads/2025/07/PAVITRA-BROUCH.pdf';
+export const brochure = BROCHURE_URL;
 
 export const locations = {
   headOffice: {

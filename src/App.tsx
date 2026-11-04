@@ -24,10 +24,13 @@ import { Contact } from '@/routes/Contact';
 import { Blog } from '@/routes/Blog';
 import { ProductPage } from '@/routes/ProductPage';
 import { Article } from '@/routes/Article';
+import { FaqPage } from '@/routes/FaqPage';
+import { BlogDetailPage } from '@/routes/BlogDetailPage';
+import { findBlogPost } from '@/data/blog-data';
 
 // Re-exports for convenience and backward compatibility
 export { Seo, Header, Footer, Shell, PageHero };
-export { Home, About, Contact, Blog, ProductPage, Article };
+export { Home, About, Contact, Blog, ProductPage, Article, FaqPage, BlogDetailPage };
 export { products, productBySlug, articles, type Product };
 
 const queryClient = new QueryClient();
@@ -45,6 +48,8 @@ export function SiteRoute({ slug }: { slug: string }) {
     page = <About />;
   } else if (slug === 'blog') {
     page = <Blog />;
+  } else if (slug === 'faqs') {
+    page = <FaqPage />;
   } else if (slug === 'contact-us') {
     page = <Contact />;
   } else if (slug === 'vibratory-motor-full-guide-to-working-specifications-uses') {
@@ -63,6 +68,20 @@ export function SiteRoute({ slug }: { slug: string }) {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <ErrorBoundary resetKey={slug}>{page}</ErrorBoundary>
+        <Toaster />
+      </TooltipProvider>
+    </QueryClientProvider>
+  );
+}
+
+export function SiteBlogDetailRoute({ slug }: { slug: string }) {
+  const post = findBlogPost(slug);
+  const page = post ? <BlogDetailPage post={post} /> : <NotFound />;
+
+  return (
+    <QueryClientProvider client={queryClient}>
+      <TooltipProvider>
+        <ErrorBoundary resetKey={`blog-${slug}`}>{page}</ErrorBoundary>
         <Toaster />
       </TooltipProvider>
     </QueryClientProvider>

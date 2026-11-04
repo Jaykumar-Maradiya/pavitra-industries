@@ -2,10 +2,11 @@ import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
+import { SITE_NAME, SITE_URL, getAbsoluteUrl } from '@/config/site';
 import './globals.css';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://pavitraind.com'),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: 'Electric Motor & Vibratory Motor Manufacturer | Pavitra Industries',
     template: '%s | Pavitra Industries',
@@ -28,18 +29,18 @@ export const metadata: Metadata = {
     'Motor Manufacturer India',
     'Vibratory Motor Supplier'
   ],
-  authors: [{ name: 'Pavitra Industries', url: 'https://pavitraind.com' }],
-  creator: 'Pavitra Industries',
-  publisher: 'Pavitra Industries',
-  applicationName: 'Pavitra Industries',
-  alternates: { canonical: 'https://pavitraind.com/' },
+  authors: [{ name: SITE_NAME, url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  applicationName: SITE_NAME,
+  alternates: { canonical: `${SITE_URL}/` },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    siteName: 'Pavitra Industries',
+    siteName: SITE_NAME,
     title: 'Electric Motor & Vibratory Motor Manufacturer | Pavitra Industries',
     description: 'Pavitra Industries is India’s premier manufacturer and exporter of electric motors, vibratory motors, brake motors, and custom industrial motors.',
-    url: 'https://pavitraind.com/',
+    url: `${SITE_URL}/`,
     images: [
       {
         url: '/images/source/2025-05--pavitra-logo.png',
@@ -80,12 +81,12 @@ const jsonLdOrg = {
   '@graph': [
     {
       '@type': ['Organization', 'Manufacturer'],
-      '@id': 'https://pavitraind.com/#organization',
-      name: 'Pavitra Industries',
+      '@id': `${SITE_URL}/#organization`,
+      name: SITE_NAME,
       alternateName: ['Pavitra Motor', 'Pavitra Industries Ahmedabad'],
-      url: 'https://pavitraind.com/',
-      logo: 'https://pavitraind.com/images/source/2025-05--pavitra-logo.png',
-      image: 'https://pavitraind.com/images/source/2025-05--pavitra-logo.png',
+      url: `${SITE_URL}/`,
+      logo: getAbsoluteUrl('/images/source/2025-05--pavitra-logo.png'),
+      image: getAbsoluteUrl('/images/source/2025-05--pavitra-logo.png'),
       description: 'Pavitra Industries is a prominent manufacturer and exporter of electric motors, vibratory motors, AC/DC brake motors, cooling tower motors, and customized OEM motors based in Ahmedabad, Gujarat, India.',
       foundingDate: '2008',
       address: {

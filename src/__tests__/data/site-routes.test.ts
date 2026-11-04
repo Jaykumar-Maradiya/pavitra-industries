@@ -5,6 +5,7 @@ import {
   findSiteRoute,
   createRouteMetadata,
 } from '@/site-routes';
+import { getAbsoluteUrl } from '@/config/site';
 
 describe('site-routes', () => {
   it('siteRoutes contains home, about, blog, contact, articles, and product routes', () => {
@@ -65,9 +66,9 @@ describe('site-routes', () => {
 
       expect(meta.title).toContain('Pavitra Industries');
       expect(meta.description).toBe(route.description);
-      expect(meta.alternates?.canonical).toBe('https://pavitraind.com/about-us/');
+      expect(meta.alternates?.canonical).toBe(getAbsoluteUrl('/about-us/'));
       expect(meta.openGraph?.type).toBe('website');
-      expect(meta.openGraph?.url).toBe('https://pavitraind.com/about-us/');
+      expect(meta.openGraph?.url).toBe(getAbsoluteUrl('/about-us/'));
       expect(meta.twitter?.card).toBe('summary_large_image');
       expect(meta.keywords).toContain('Electric Motor Manufacturer');
     });

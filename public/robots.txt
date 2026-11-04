@@ -1,6 +1,6 @@
 # ==============================================================================
 # Pavitra Industries - Robots.txt
-# Website: https://pavitraind.com
+# Website: https://pavitra-industries-flax.vercel.app
 # Leading Manufacturer of Electric Motors, Vibratory Motors & Equipment
 # ==============================================================================
 
@@ -69,4 +69,5 @@ Crawl-delay: 1
 # ------------------------------------------------------------------------------
 # Sitemaps
 # ------------------------------------------------------------------------------
-Sitemap: https://pavitraind.com/sitemap.xml
+Sitemap: https://pavitra-industries-flax.vercel.app/sitemap.xml
+Sitemap: https://pavitra-industries-flax.vercel.app/blog-sitemap.xml

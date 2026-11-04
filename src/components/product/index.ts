@@ -8,3 +8,4 @@ export { ProductGalleryStrip } from './ProductGalleryStrip';
 export { ProductApplications } from './ProductApplications';
 export { ProductCtaBanner } from './ProductCtaBanner';
 export { Motor360Viewer, type Motor360ViewerProps } from './Motor360Viewer';
+export { ProductRelatedBlogs } from './ProductRelatedBlogs';

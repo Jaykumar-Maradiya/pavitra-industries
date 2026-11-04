@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { Phone, Mail, ArrowRight } from 'lucide-react';
+import { email } from '@/data/site-data';
 
 interface ProductCtaBannerProps {
   title?: string;
@@ -44,7 +45,7 @@ export function ProductCtaBanner({
                 <Phone className="h-4 w-4" /> Call Now
               </a>
               <a
-                href="mailto:salespavitramotor@gmail.com"
+                href={`mailto:${email}`}
                 className="inline-flex items-center justify-center gap-2 rounded-md border border-neutral-700 bg-neutral-800/80 px-6 py-3 text-sm font-semibold text-white transition hover:bg-neutral-800 hover:border-neutral-500 focus:outline-none focus:ring-2 focus:ring-white"
               >
                 <Mail className="h-4 w-4" /> Email Us <ArrowRight className="h-4 w-4" />
@@ -94,13 +95,13 @@ export function ProductCtaBanner({
                 </li>
                 <li className="pt-2 border-t border-neutral-800">
                   <a
-                    href="mailto:salespavitramotor@gmail.com"
+                    href={`mailto:${email}`}
                     className="flex items-center gap-3 text-neutral-200 transition hover:text-white"
                   >
                     <span className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-800 text-white">
                       <Mail className="h-3.5 w-3.5" />
                     </span>
-                    <span className="font-medium truncate">salespavitramotor@gmail.com</span>
+                    <span className="font-medium truncate">{email}</span>
                   </a>
                 </li>
               </ul>

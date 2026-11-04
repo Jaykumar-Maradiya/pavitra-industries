@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { SITE_NAME, getAbsoluteUrl } from '@/config/site';
 
 export function Seo({
   title,
@@ -14,9 +15,9 @@ export function Seo({
   jsonLd?: Record<string, unknown>;
 }) {
   useEffect(() => {
-    const fullTitle = title.includes('Pavitra Industries')
+    const fullTitle = title.includes(SITE_NAME)
       ? title
-      : `${title} | Pavitra Industries`;
+      : `${title} | ${SITE_NAME}`;
 
     document.title = fullTitle;
 
@@ -46,10 +47,14 @@ export function Seo({
       el.setAttribute('content', content);
     };
 
+    const targetUrl = getAbsoluteUrl(
+      canonicalPath || (typeof window !== 'undefined' ? window.location.pathname : '')
+    );
+
     setOg('og:title', fullTitle);
     setOg('og:description', description);
     setOg('og:type', 'website');
-    setOg('og:url', `https://pavitraind.com${canonicalPath || window.location.pathname}`);
+    setOg('og:url', targetUrl);
 
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) {
@@ -57,7 +62,7 @@ export function Seo({
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', `https://pavitraind.com${canonicalPath || window.location.pathname}`);
+    canonical.setAttribute('href', targetUrl);
 
     // Dynamic JSON-LD injection if provided
     let scriptEl = document.querySelector('script#route-jsonld');

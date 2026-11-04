@@ -1,26 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pavitraind.com/</loc></url>
-  <url><loc>https://pavitraind.com/about-us/</loc></url>
-  <url><loc>https://pavitraind.com/blog/</loc></url>
-  <url><loc>https://pavitraind.com/contact-us/</loc></url>
-  <url><loc>https://pavitraind.com/three-phase-induction-motor/</loc></url>
-  <url><loc>https://pavitraind.com/single-phase-electric-motor/</loc></url>
-  <url><loc>https://pavitraind.com/ac-dc-brake-motors/</loc></url>
-  <url><loc>https://pavitraind.com/unbalance-vibratory-motor/</loc></url>
-  <url><loc>https://pavitraind.com/bench-polisher-machine/</loc></url>
-  <url><loc>https://pavitraind.com/bench-grinder-machine/</loc></url>
-  <url><loc>https://pavitraind.com/needle-vibrator-motors/</loc></url>
-  <url><loc>https://pavitraind.com/cooling-tower-motor/</loc></url>
-  <url><loc>https://pavitraind.com/sepration-vibrator-motor/</loc></url>
-  <url><loc>https://pavitraind.com/custmize-motor/</loc></url>
-  <url><loc>https://pavitraind.com/separation-vibrator-motor/</loc></url>
-  <url><loc>https://pavitraind.com/customized-motor/</loc></url>
-  <url><loc>https://pavitraind.com/top-flange-vibratory-motors/</loc></url>
-  <url><loc>https://pavitraind.com/double-flange-vibratory-motor/</loc></url>
-  <url><loc>https://pavitraind.com/center-flange-vibratory-motor/</loc></url>
-  <url><loc>https://pavitraind.com/micro-vibratory-motor/</loc></url>
-  <url><loc>https://pavitraind.com/vibratory-motor-full-guide-to-working-specifications-uses/</loc></url>
-  <url><loc>https://pavitraind.com/%f0%9f%8c%9f-what-is-a-vibratory-motor-complete-guide-working-types-applications/</loc></url>
-  <url><loc>https://pavitraind.com/pavitra-industries-indias-leading-manufacturer-of-vibratory-motors-and-equipment/</loc></url>
+  <!-- Core Hub Pages -->
+  <url><loc>https://pavitra-industries-flax.vercel.app/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/about-us/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/faqs/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/contact-us/</loc></url>
+
+  <!-- Product Pages -->
+  <url><loc>https://pavitra-industries-flax.vercel.app/three-phase-induction-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/single-phase-electric-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/ac-dc-brake-motors/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/unbalance-vibratory-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/bench-polisher-machine/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/bench-grinder-machine/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/needle-vibrator-motors/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/cooling-tower-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/sepration-vibrator-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/custmize-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/separation-vibrator-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/customized-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/top-flange-vibratory-motors/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/double-flange-vibratory-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/center-flange-vibratory-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/micro-vibratory-motor/</loc></url>
+
+  <!-- Technical Blog Library -->
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/complete-guide-to-industrial-electric-motors/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/single-phase-vs-three-phase-electric-motors/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/how-to-choose-the-right-electric-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/understanding-ac-induction-motors/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/what-is-a-vibratory-motor-working-principle-types-applications/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/how-to-choose-the-right-vibratory-motor/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/unbalance-vibratory-motors-working-principle-applications/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/top-flange-vs-center-flange-vs-double-flange-vibratory-motors/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/how-vibratory-motors-are-used-in-vibrating-screens-feeders-conveyors/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/vibratory-motor-maintenance-guide/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/applications-of-vibratory-motors-in-construction-mining-food-processing/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/how-to-select-the-right-motor-for-cooling-tower-applications/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/common-electric-motor-problems-and-troubleshooting/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/factors-to-consider-before-buying-industrial-electric-motor-in-india/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/blog/how-to-select-motor-hp-rpm-voltage-mounting-type/</loc></url>
+
+  <!-- Legacy Technical Articles -->
+  <url><loc>https://pavitra-industries-flax.vercel.app/vibratory-motor-full-guide-to-working-specifications-uses/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/%f0%9f%8c%9f-what-is-a-vibratory-motor-complete-guide-working-types-applications/</loc></url>
+  <url><loc>https://pavitra-industries-flax.vercel.app/pavitra-industries-indias-leading-manufacturer-of-vibratory-motors-and-equipment/</loc></url>
 </urlset>

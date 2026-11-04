@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { Play, X } from 'lucide-react';
 import { motion, AnimatePresence, useInView, useMotionValue, useTransform, animate } from 'framer-motion';
+import { VIDEO_URL } from '@/config/site';
 
 function StatCounter({
   value,
@@ -167,7 +168,7 @@ export function AboutVideoStats() {
                   controls
                   autoPlay
                   className="w-full h-full object-contain"
-                  src="https://pavitraind.com/wp-content/uploads/2025/06/WhatsApp-Video-2025-06-20-at-12.41.51_af34fee7.mp4"
+                  src={VIDEO_URL}
                 >
                   Your browser does not support the video tag.
                 </video>

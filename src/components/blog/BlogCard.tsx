@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { ArrowRight, BookOpen } from 'lucide-react';
+import { ArrowRight, BookOpen, Calendar, Clock, Tag } from 'lucide-react';
 import { img } from '@/data/site-data';
 
 export type BlogPostItem = {
@@ -11,21 +11,24 @@ export type BlogPostItem = {
   excerpt: string;
   image?: string;
   index: number;
+  category?: string;
+  publishedAt?: string;
+  readTime?: string;
 };
 
 export function BlogCard({ post }: { post: BlogPostItem }) {
   return (
     <motion.article
-      className="group flex flex-col justify-between rounded-md border border-neutral-200 bg-white shadow-sm hover:shadow-xl hover:border-black transition-all duration-300 overflow-hidden"
-      initial={{ opacity: 0, y: 30 }}
+      className="group flex flex-col justify-between rounded-lg border border-neutral-200 bg-white shadow-xs hover:shadow-xl hover:border-black transition-all duration-300 overflow-hidden"
+      initial={{ opacity: 0, y: 25 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
+      viewport={{ once: true, amount: 0.1 }}
       transition={{
-        duration: 0.55,
-        delay: post.index * 0.12,
+        duration: 0.45,
+        delay: Math.min(post.index * 0.05, 0.3),
         ease: [0.16, 1, 0.3, 1],
       }}
-      whileHover={{ y: -6, transition: { duration: 0.25 } }}
+      whileHover={{ y: -5, transition: { duration: 0.25 } }}
     >
       <div>
         {/* Featured Image Container */}
@@ -38,6 +41,11 @@ export function BlogCard({ post }: { post: BlogPostItem }) {
                 className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
             </Link>
+            {post.category && (
+              <span className="absolute top-3 left-3 bg-black/80 backdrop-blur-xs text-white text-[10.5px] font-bold px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
+                {post.category}
+              </span>
+            )}
           </div>
         ) : (
           <div className="relative aspect-[16/10] w-full flex items-center justify-center bg-neutral-900 border-b border-neutral-800 text-white p-6">
@@ -53,28 +61,44 @@ export function BlogCard({ post }: { post: BlogPostItem }) {
         )}
 
         {/* Card Body */}
-        <div className="p-6 sm:p-7">
-          <h2 className="text-lg sm:text-xl font-extrabold text-black leading-snug group-hover:text-neutral-700 transition-colors line-clamp-3">
+        <div className="p-5 sm:p-6">
+          {(post.publishedAt || post.readTime) && (
+            <div className="flex items-center gap-2.5 text-xs text-neutral-500 mb-2 font-medium">
+              {post.publishedAt && (
+                <span className="inline-flex items-center gap-1">
+                  <Calendar size={12} /> {post.publishedAt}
+                </span>
+              )}
+              {post.publishedAt && post.readTime && <span>•</span>}
+              {post.readTime && (
+                <span className="inline-flex items-center gap-1">
+                  <Clock size={12} /> {post.readTime}
+                </span>
+              )}
+            </div>
+          )}
+
+          <h2 className="text-base sm:text-lg font-bold text-neutral-900 leading-snug group-hover:text-[#9c0e0e] transition-colors line-clamp-2">
             <Link href={post.slug} className="hover:underline">
               {post.title}
             </Link>
           </h2>
 
-          <p className="mt-3 text-xs sm:text-sm leading-relaxed text-neutral-600 line-clamp-3">
+          <p className="mt-2 text-xs sm:text-sm leading-relaxed text-neutral-600 line-clamp-3">
             {post.excerpt}
           </p>
         </div>
       </div>
 
       {/* Card Footer / Action */}
-      <div className="px-6 pb-6 sm:px-7 sm:pb-7 pt-0">
+      <div className="px-5 pb-5 sm:px-6 sm:pb-6 pt-0">
         <Link
           href={post.slug}
           data-testid={`link-blog-post-${post.index}`}
-          className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-black group-hover:text-neutral-600 transition-colors"
+          className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-black group-hover:text-[#9c0e0e] transition-colors"
         >
           <span>Read Full Article</span>
-          <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+          <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />
         </Link>
       </div>
     </motion.article>

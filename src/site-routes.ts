@@ -1,3 +1,5 @@
+import { SITE_NAME, getAbsoluteUrl } from '@/config/site';
+
 export type SiteRouteMetadata = {
   slug: string;
   title: string;
@@ -127,6 +129,12 @@ export const siteRoutes: SiteRouteMetadata[] = [
     description: 'Contact Pavitra Industries in Odhav GIDC, Ahmedabad, Gujarat for quotation on electric motors, vibratory motors, brake motors, and customized OEM motor manufacturing.',
     canonicalPath: '/contact-us/',
   },
+  {
+    slug: 'faqs',
+    title: 'Frequently Asked Questions (FAQs) | Pavitra Industries',
+    description: 'Find comprehensive technical answers regarding industrial electric motors, unbalance vibratory motors, cooling tower motors, brake motors, selection, and maintenance from Pavitra Industries, Ahmedabad.',
+    canonicalPath: '/faqs/',
+  },
   ...productRoutes,
   {
     slug: 'vibratory-motor-full-guide-to-working-specifications-uses',
@@ -163,10 +171,10 @@ export function findSiteRoute(slug: string): SiteRouteMetadata | undefined {
 }
 
 export function createRouteMetadata(route: SiteRouteMetadata) {
-  const title = route.title.includes('Pavitra Industries')
+  const title = route.title.includes(SITE_NAME)
     ? route.title
-    : `${route.title} | Pavitra Industries`;
-  const url = `https://pavitraind.com${route.canonicalPath}`;
+    : `${route.title} | ${SITE_NAME}`;
+  const url = getAbsoluteUrl(route.canonicalPath);
 
   return {
     title,
@@ -190,7 +198,7 @@ export function createRouteMetadata(route: SiteRouteMetadata) {
     alternates: { canonical: url },
     openGraph: {
       type: 'website' as const,
-      siteName: 'Pavitra Industries',
+      siteName: SITE_NAME,
       title,
       description: route.description,
       url,

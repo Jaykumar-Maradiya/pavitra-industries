@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { render } from '@testing-library/react';
 import { Seo } from '@/components/Seo';
+import { getAbsoluteUrl } from '@/config/site';
 
 describe('components/Seo', () => {
   beforeEach(() => {
@@ -43,10 +44,10 @@ describe('components/Seo', () => {
     expect(ogDesc?.getAttribute('content')).toBe('Premium heavy-duty induction motors');
 
     const ogUrl = document.querySelector('meta[property="og:url"]');
-    expect(ogUrl?.getAttribute('content')).toBe('https://pavitraind.com/three-phase-induction-motor/');
+    expect(ogUrl?.getAttribute('content')).toBe(getAbsoluteUrl('/three-phase-induction-motor/'));
 
     const canonicalLink = document.querySelector('link[rel="canonical"]');
-    expect(canonicalLink?.getAttribute('href')).toBe('https://pavitraind.com/three-phase-induction-motor/');
+    expect(canonicalLink?.getAttribute('href')).toBe(getAbsoluteUrl('/three-phase-induction-motor/'));
   });
 
   it('injects JSON-LD structured data script if provided', () => {

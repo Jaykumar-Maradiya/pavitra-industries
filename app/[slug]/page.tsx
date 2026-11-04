@@ -3,8 +3,6 @@ import { notFound } from 'next/navigation';
 import { SiteRoute } from '@/App';
 import { createRouteMetadata, findSiteRoute, staticRouteSlugs } from '@/site-routes';
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return staticRouteSlugs.map((slug) => ({ slug }));
 }
