@@ -1,22 +1,25 @@
 'use client';
 
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { motion, useMotionTemplate, useMotionValue } from 'framer-motion';
 import { ChevronLeft, ChevronRight, ShoppingCart, ArrowUpRight, Zap } from 'lucide-react';
 import { products, img } from '@/data/site-data';
+import { useIsMobile } from '@/hooks/use-mobile';
 
 function ProductCard({
   product,
+  isMobile,
 }: {
   product: (typeof products)[number];
+  isMobile?: boolean;
 }) {
   const cardRef = useRef<HTMLDivElement>(null);
   const mouseX = useMotionValue(0);
   const mouseY = useMotionValue(0);
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    if (!cardRef.current) return;
+    if (isMobile || !cardRef.current) return;
     const { left, top } = cardRef.current.getBoundingClientRect();
     mouseX.set(e.clientX - left);
     mouseY.set(e.clientY - top);
@@ -28,8 +31,8 @@ function ProductCard({
     <motion.div
       ref={cardRef}
       onMouseMove={handleMouseMove}
-      className="group relative h-full flex flex-col rounded-2xl bg-white border border-neutral-200 shadow-sm hover:shadow-2xl hover:border-black/50 transition-all duration-500 overflow-hidden"
-      whileHover={{ y: -8 }}
+      className="group relative h-full flex flex-col rounded-2xl bg-white border border-neutral-200 shadow-sm hover:shadow-2xl hover:border-black/50 transition-all duration-500 overflow-hidden touch-pan-y"
+      whileHover={isMobile ? undefined : { y: -8 }}
       transition={{ type: 'spring', stiffness: 350, damping: 25 }}
     >
       {/* Interactive dynamic cursor spotlight overlay */}
@@ -54,14 +57,14 @@ function ProductCard({
             src={img(product.image)}
             alt={product.title}
             className="h-full w-full object-contain object-center drop-shadow-md"
-            whileHover={{ scale: 1.12, rotate: -1.5 }}
+            whileHover={isMobile ? undefined : { scale: 1.12, rotate: -1.5 }}
             transition={{ duration: 0.4, ease: 'easeOut' }}
           />
         </Link>
 
         {/* Quick View Floating Pill Button on Hover */}
         <motion.div
-          className="absolute bottom-3 z-20 opacity-0 group-hover:opacity-100 translate-y-3 group-hover:translate-y-0 transition-all duration-300 pointer-events-auto"
+          className="absolute bottom-3 z-20 opacity-0 group-hover:opacity-100 translate-y-3 group-hover:translate-y-0 transition-all duration-300 pointer-events-none group-hover:pointer-events-auto"
         >
           <Link
             href={`/${product.slug}/`}
@@ -102,7 +105,7 @@ function ProductCard({
           </Link>
 
           {/* Cart / Inquiry Icon link with magnetic bounce */}
-          <motion.div whileHover={{ scale: 1.15 }} whileTap={{ scale: 0.9 }}>
+          <motion.div whileHover={isMobile ? undefined : { scale: 1.15 }} whileTap={{ scale: 0.9 }}>
             <Link
               href="/contact-us/"
               title="Inquire Product"
@@ -119,7 +122,30 @@ function ProductCard({
 
 export function HomeProductsGrid() {
   const [startIndex, setStartIndex] = useState(0);
-  const maxIndex = Math.max(0, products.length - 4);
+  const [cardsPerView, setCardsPerView] = useState(4);
+  const isMobile = useIsMobile();
+
+  useEffect(() => {
+    const updateCardsPerView = () => {
+      const w = window.innerWidth;
+      if (w < 640) {
+        setCardsPerView(1);
+      } else if (w < 768) {
+        setCardsPerView(2);
+      } else if (w < 1024) {
+        setCardsPerView(3);
+      } else {
+        setCardsPerView(4);
+      }
+    };
+
+    updateCardsPerView();
+    window.addEventListener('resize', updateCardsPerView);
+    return () => window.removeEventListener('resize', updateCardsPerView);
+  }, []);
+
+  const maxIndex = Math.max(0, products.length - cardsPerView);
+  const safeStartIndex = Math.min(startIndex, maxIndex);
 
   const prevSlide = () => {
     setStartIndex((prev) => (prev > 0 ? prev - 1 : maxIndex));
@@ -127,6 +153,31 @@ export function HomeProductsGrid() {
 
   const nextSlide = () => {
     setStartIndex((prev) => (prev < maxIndex ? prev + 1 : 0));
+  };
+
+  const touchStartX = useRef<number | null>(null);
+  const touchStartY = useRef<number | null>(null);
+
+  const handleTouchStart = (e: React.TouchEvent) => {
+    touchStartX.current = e.touches[0].clientX;
+    touchStartY.current = e.touches[0].clientY;
+  };
+
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartX.current === null || touchStartY.current === null) return;
+    const deltaX = e.changedTouches[0].clientX - touchStartX.current;
+    const deltaY = e.changedTouches[0].clientY - touchStartY.current;
+
+    // Detect horizontal swipe: only trigger horizontal slide if deltaX exceeds deltaY and threshold
+    if (Math.abs(deltaX) > Math.abs(deltaY) && Math.abs(deltaX) > 40) {
+      if (deltaX < 0) {
+        nextSlide();
+      } else {
+        prevSlide();
+      }
+    }
+    touchStartX.current = null;
+    touchStartY.current = null;
   };
 
   return (
@@ -177,12 +228,16 @@ export function HomeProductsGrid() {
             <ChevronRight size={22} />
           </motion.button>
 
-          {/* Cards Track with smooth spring animation */}
-          <div className="overflow-hidden px-2 sm:px-4 py-3">
+          {/* Cards Track with smooth spring animation and touch scroll support */}
+          <div
+            className="overflow-hidden px-2 sm:px-4 py-3 touch-pan-y"
+            onTouchStart={handleTouchStart}
+            onTouchEnd={handleTouchEnd}
+          >
             <motion.div
               className="flex"
               animate={{
-                x: `-${startIndex * (100 / 4)}%`,
+                x: `-${safeStartIndex * (100 / cardsPerView)}%`,
               }}
               transition={{
                 type: 'spring',
@@ -196,7 +251,7 @@ export function HomeProductsGrid() {
                   key={product.slug}
                   className="w-full sm:w-1/2 md:w-1/3 lg:w-1/4 shrink-0 px-2.5 sm:px-3"
                 >
-                  <ProductCard product={product} />
+                  <ProductCard product={product} isMobile={isMobile} />
                 </div>
               ))}
             </motion.div>
@@ -215,8 +270,8 @@ export function HomeProductsGrid() {
                 <motion.div
                   className="h-2 rounded-full bg-black transition-colors"
                   animate={{
-                    width: startIndex === idx ? 24 : 8,
-                    opacity: startIndex === idx ? 1 : 0.25,
+                    width: safeStartIndex === idx ? 24 : 8,
+                    opacity: safeStartIndex === idx ? 1 : 0.25,
                   }}
                   transition={{ duration: 0.3 }}
                 />

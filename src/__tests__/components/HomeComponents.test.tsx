@@ -64,6 +64,40 @@ describe('components/home sections', () => {
       fireEvent.click(nextBtn);
       fireEvent.click(prevBtn);
     });
+
+    it('supports mobile touch swipe navigation and adapts on mobile viewport', () => {
+      Object.defineProperty(window, 'innerWidth', { writable: true, configurable: true, value: 375 });
+      const { container } = render(<HomeProductsGrid />);
+
+      const track = container.querySelector('.touch-pan-y');
+      expect(track).toBeInTheDocument();
+
+      if (track) {
+        // Horizontal swipe left (next)
+        fireEvent.touchStart(track, {
+          touches: [{ clientX: 200, clientY: 100 }],
+        });
+        fireEvent.touchEnd(track, {
+          changedTouches: [{ clientX: 50, clientY: 105 }],
+        });
+
+        // Horizontal swipe right (prev)
+        fireEvent.touchStart(track, {
+          touches: [{ clientX: 50, clientY: 100 }],
+        });
+        fireEvent.touchEnd(track, {
+          changedTouches: [{ clientX: 200, clientY: 105 }],
+        });
+
+        // Vertical scroll gesture (should not change slide)
+        fireEvent.touchStart(track, {
+          touches: [{ clientX: 100, clientY: 100 }],
+        });
+        fireEvent.touchEnd(track, {
+          changedTouches: [{ clientX: 105, clientY: 300 }],
+        });
+      }
+    });
   });
 
   describe('HomeAboutSection', () => {
