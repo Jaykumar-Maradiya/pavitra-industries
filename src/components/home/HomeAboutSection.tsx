@@ -7,14 +7,14 @@ import { img } from '@/data/site-data';
 
 export function HomeAboutSection() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#f4f4f4]">
+    <section className="relative w-full overflow-hidden bg-[#F5F5F0]">
       {/* Background graphic using /images/source/2025-05--2-4.png */}
       <div
         className="hidden lg:block absolute inset-0 z-0 bg-cover bg-left bg-no-repeat"
         style={{ backgroundImage: "url('/images/source/2025-05--2-4.png')" }}
       />
       {/* Subtle overlay gradient to ensure clean readability on wide screens */}
-      <div className="hidden lg:block absolute inset-0 z-0 bg-gradient-to-r from-transparent via-[#f4f4f4]/90 to-[#f4f4f4]" />
+      <div className="hidden lg:block absolute inset-0 z-0 bg-gradient-to-r from-transparent via-[#F5F5F0]/90 to-[#F5F5F0]" />
 
       <div className="relative z-10 w-full max-w-[1360px] mx-auto px-5 sm:px-8 md:px-12 lg:px-16 py-12 sm:py-16 md:py-20 lg:py-24">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-end">
@@ -43,7 +43,7 @@ export function HomeAboutSection() {
           >
             {/* Heading: Bold uppercase title */}
             <motion.h2
-              className="text-2xl sm:text-3xl md:text-4xl lg:text-[2.2em] font-extrabold uppercase tracking-tight text-black leading-tight"
+              className="text-2xl sm:text-3xl md:text-4xl lg:text-[2.2em] font-extrabold uppercase tracking-tight text-[#14213D] leading-tight"
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -54,7 +54,7 @@ export function HomeAboutSection() {
 
             {/* Sub-heading / kicker */}
             <motion.p
-              className="mt-2 text-xs sm:text-sm font-bold uppercase tracking-wider text-black/70"
+              className="mt-2 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#14213D]/70"
               initial={{ opacity: 0, x: -10 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
@@ -65,7 +65,7 @@ export function HomeAboutSection() {
 
             {/* Description copy (.ab_cnt) */}
             <motion.p
-              className="mt-4 text-sm sm:text-base leading-relaxed text-[#333] font-medium"
+              className="mt-4 text-sm sm:text-base leading-relaxed text-[#14213D]/85 font-medium"
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
@@ -75,7 +75,7 @@ export function HomeAboutSection() {
             </motion.p>
 
             {/* Features list */}
-            <div className="mt-6 grid grid-cols-2 gap-3 pt-4 border-t border-[#dedede]">
+            <div className="mt-6 grid grid-cols-2 gap-3 pt-4 border-t border-[#14213D]/15">
               {[
                 'Over 15 years of experience',
                 'Serving 10+ global countries',
@@ -84,13 +84,13 @@ export function HomeAboutSection() {
               ].map((item, idx) => (
                 <motion.div
                   key={item}
-                  className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#222]"
+                  className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#14213D]"
                   initial={{ opacity: 0, y: 10 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.4, delay: 0.2 + idx * 0.08 }}
                 >
-                  <Check className="shrink-0 text-black" size={16} />
+                  <Check className="shrink-0 text-[#14213D] bg-[#DFFF4F] rounded-full p-0.5" size={16} />
                   <span>{item}</span>
                 </motion.div>
               ))}
@@ -101,16 +101,16 @@ export function HomeAboutSection() {
               <Link
                 href="/about-us/"
                 data-testid="home-about-link"
-                className="group relative inline-flex items-center justify-center font-extrabold text-xs sm:text-sm md:text-base tracking-wide uppercase text-black hover:text-white px-7 sm:px-8 py-3.5 sm:py-4 transition-colors duration-300"
+                className="group relative inline-flex items-center justify-center font-extrabold text-xs sm:text-sm md:text-base tracking-wide uppercase text-[#14213D] hover:text-[#DFFF4F] px-7 sm:px-8 py-3.5 sm:py-4 transition-colors duration-300"
               >
-                {/* Skewed outline border box matching wotfc.ae .btn2_style::before */}
+                {/* Skewed outline border box */}
                 <span
-                  className="absolute inset-0 -skew-x-[23deg] border-[3px] border-[#9e9e9e] border-r-[#ddd] group-hover:border-black transition-colors duration-300 pointer-events-none"
+                  className="absolute inset-0 -skew-x-[23deg] border-[3px] border-[#14213D]/40 border-r-[#14213D] group-hover:border-[#14213D] transition-colors duration-300 pointer-events-none"
                   aria-hidden="true"
                 />
-                {/* Skewed animated fill background matching wotfc.ae: black on hover */}
+                {/* Skewed animated fill background */}
                 <span
-                  className="absolute inset-0 -skew-x-[23deg] bg-black origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out pointer-events-none"
+                  className="absolute inset-0 -skew-x-[23deg] bg-[#14213D] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out pointer-events-none"
                   aria-hidden="true"
                 />
                 <span className="relative z-10 flex items-center gap-2">

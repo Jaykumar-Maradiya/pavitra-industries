@@ -78,40 +78,40 @@
   --elevate-1: rgba(0, 0, 0, 0.03);
   --elevate-2: rgba(0, 0, 0, 0.08);
 
-  --background: 0 0% 98%;
-  --foreground: 0 0% 12%;
-  --border: 0 0% 88%;
-  --card: 0 0% 100%;
-  --card-foreground: 0 0% 12%;
-  --card-border: 0 0% 88%;
-  --sidebar: 0 0% 100%;
-  --sidebar-foreground: 0 0% 12%;
-  --sidebar-border: 0 0% 88%;
-  --sidebar-primary: 0 0% 0%;
-  --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 0 0% 95%;
-  --sidebar-accent-foreground: 0 0% 12%;
-  --sidebar-ring: 0 0% 0%;
-  --popover: 0 0% 100%;
-  --popover-foreground: 0 0% 12%;
-  --popover-border: 0 0% 88%;
-  --primary: 0 0% 0%;
-  --primary-foreground: 0 0% 100%;
-  --secondary: 0 0% 20%;
-  --secondary-foreground: 0 0% 100%;
-  --muted: 0 0% 94%;
-  --muted-foreground: 0 0% 45%;
-  --accent: 0 0% 92%;
-  --accent-foreground: 0 0% 0%;
-  --destructive: 0 0% 20%;
-  --destructive-foreground: 0 0% 100%;
-  --input: 0 0% 85%;
-  --ring: 0 0% 0%;
-  --chart-1: 0 0% 10%;
-  --chart-2: 0 0% 30%;
-  --chart-3: 0 0% 50%;
-  --chart-4: 0 0% 70%;
-  --chart-5: 0 0% 85%;
+  --background: 60 20% 95%;
+  --foreground: 221 51% 16%;
+  --border: 221 20% 85%;
+  --card: 60 20% 98%;
+  --card-foreground: 221 51% 16%;
+  --card-border: 221 20% 85%;
+  --sidebar: 221 51% 16%;
+  --sidebar-foreground: 60 20% 95%;
+  --sidebar-border: 221 40% 24%;
+  --sidebar-primary: 71 100% 65%;
+  --sidebar-primary-foreground: 221 51% 16%;
+  --sidebar-accent: 221 42% 22%;
+  --sidebar-accent-foreground: 60 20% 95%;
+  --sidebar-ring: 71 100% 65%;
+  --popover: 60 20% 98%;
+  --popover-foreground: 221 51% 16%;
+  --popover-border: 221 20% 85%;
+  --primary: 221 51% 16%;
+  --primary-foreground: 60 20% 95%;
+  --secondary: 221 40% 24%;
+  --secondary-foreground: 60 20% 95%;
+  --muted: 60 14% 90%;
+  --muted-foreground: 221 25% 38%;
+  --accent: 71 100% 65%;
+  --accent-foreground: 221 51% 16%;
+  --destructive: 0 72% 47%;
+  --destructive-foreground: 60 20% 95%;
+  --input: 221 20% 82%;
+  --ring: 221 51% 16%;
+  --chart-1: 221 51% 16%;
+  --chart-2: 71 100% 65%;
+  --chart-3: 221 40% 32%;
+  --chart-4: 60 20% 80%;
+  --chart-5: 221 30% 48%;
 
   --app-font-sans: 'Lato', sans-serif;
   --app-font-serif: 'Lato', sans-serif;
@@ -195,42 +195,42 @@
   --elevate-1: rgba(255, 255, 255, 0.04);
   --elevate-2: rgba(255, 255, 255, 0.09);
 
-  --background: 222 18% 10%;
-  --foreground: 35 22% 94%;
-  --border: 220 12% 24%;
-  --card: 222 16% 14%;
-  --card-foreground: 35 22% 94%;
-  --card-border: 220 12% 24%;
-  --sidebar: 222 16% 14%;
-  --sidebar-foreground: 35 22% 94%;
-  --sidebar-border: 220 12% 24%;
-  --sidebar-primary: 0 75% 54%;
-  --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 222 14% 19%;
-  --sidebar-accent-foreground: 35 22% 94%;
-  --sidebar-ring: 0 75% 54%;
-  --popover: 222 16% 14%;
-  --popover-foreground: 35 22% 94%;
-  --popover-border: 220 12% 24%;
-  --primary: 0 75% 54%;
-  --primary-foreground: 0 0% 100%;
-  --secondary: 38 76% 55%;
-  --secondary-foreground: 220 18% 15%;
-  --muted: 220 12% 22%;
-  --muted-foreground: 35 11% 69%;
-  --accent: 0 40% 22%;
-  --accent-foreground: 35 22% 94%;
+  --background: 221 51% 16%;
+  --foreground: 60 20% 95%;
+  --border: 221 38% 26%;
+  --card: 221 48% 19%;
+  --card-foreground: 60 20% 95%;
+  --card-border: 221 38% 26%;
+  --sidebar: 221 51% 14%;
+  --sidebar-foreground: 60 20% 95%;
+  --sidebar-border: 221 38% 24%;
+  --sidebar-primary: 71 100% 65%;
+  --sidebar-primary-foreground: 221 51% 16%;
+  --sidebar-accent: 221 42% 24%;
+  --sidebar-accent-foreground: 60 20% 95%;
+  --sidebar-ring: 71 100% 65%;
+  --popover: 221 48% 19%;
+  --popover-foreground: 60 20% 95%;
+  --popover-border: 221 38% 26%;
+  --primary: 71 100% 65%;
+  --primary-foreground: 221 51% 16%;
+  --secondary: 60 20% 95%;
+  --secondary-foreground: 221 51% 16%;
+  --muted: 221 38% 24%;
+  --muted-foreground: 60 15% 75%;
+  --accent: 71 100% 65%;
+  --accent-foreground: 221 51% 16%;
   --destructive: 0 72% 47%;
-  --destructive-foreground: 0 0% 100%;
+  --destructive-foreground: 60 20% 95%;
 
   /* Used as the border around inputs. Dark mode: Should be a border that is light enough to have high contrast when rendered on a --card background. More contrast than standard --border */
-  --input: 220 12% 30%;
-  --ring: 0 75% 54%;
-  --chart-1: 0 75% 54%;
-  --chart-2: 38 76% 55%;
-  --chart-3: 217 35% 55%;
-  --chart-4: 33 54% 59%;
-  --chart-5: 0 55% 62%;
+  --input: 221 35% 32%;
+  --ring: 71 100% 65%;
+  --chart-1: 71 100% 65%;
+  --chart-2: 60 20% 95%;
+  --chart-3: 221 40% 45%;
+  --chart-4: 71 80% 50%;
+  --chart-5: 60 15% 75%;
 
   --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
   --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
@@ -272,33 +272,33 @@ body { overflow-x: clip; }
 .animate-reveal { animation: reveal-up .7s ease both; }
 .delay-1 { animation-delay: .1s; } .delay-2 { animation-delay: .2s; } .delay-3 { animation-delay: .3s; }
 .industrial-grid { background-image: linear-gradient(hsl(var(--foreground) / .045) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--foreground) / .045) 1px, transparent 1px); background-size: 42px 42px; }
-.section-kicker { color: #000; font-family: var(--app-font-mono); font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.section-kicker { color: #14213D; font-family: var(--app-font-mono); font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
 .site-container { width: min(1320px, calc(100% - 110px)); margin-inline: auto; }
-.nav-link { display: inline-flex; align-items: center; min-height: 42px; color: #27262a; font-size: .66rem; font-weight: 700; letter-spacing: .015em; text-transform: uppercase; transition: color .2s ease; }
-.nav-link:hover, .nav-link:focus-visible { color: #000; }
+.nav-link { display: inline-flex; align-items: center; min-height: 42px; color: #14213D; font-size: .66rem; font-weight: 700; letter-spacing: .015em; text-transform: uppercase; transition: color .2s ease; }
+.nav-link:hover, .nav-link:focus-visible { color: #14213D; }
 @media (min-width: 768px) { .mobile-download { display: none; } }
-.section-title { margin-top: 1rem; font-family: var(--app-font-serif); font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 600; line-height: 1.08; letter-spacing: -.04em; }
-.body-copy { color: #555; font-size: .95rem; line-height: 1.9; }
-.button-primary, .button-light, .button-ghost, .link-arrow { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; font-size: .78rem; font-weight: 700; letter-spacing: .04em; transition: transform .2s ease, background-color .2s ease, color .2s ease; }
-.button-primary { background: #000; color: white; padding: .9rem 1.25rem; }
-.button-primary:hover { transform: translateY(-2px); background: #333; }
-.button-light { background: #fff; color: #000; border: 1px solid #000; padding: .95rem 1.3rem; }
-.button-light:hover { transform: translateY(-2px); background: #000; color: #fff; }
-.button-ghost { border: 1px solid rgba(255,255,255,.45); color: white; padding: .85rem 1.25rem; }
-.button-ghost:hover { border-color: white; background: rgba(255,255,255,.1); transform: translateY(-2px); }
-.link-arrow { color: #000; border-bottom: 1px solid #999; padding-bottom: .35rem; }
-.link-arrow:hover { color: #555; border-color: #333; }
-.product-card { display: block; overflow: hidden; border: 1px solid #e5e5e5; background: white; transition: transform .25s ease, box-shadow .25s ease; }
-.product-card:hover { transform: translateY(-6px); box-shadow: 0 18px 32px -18px rgba(0,0,0,.25); }
-.hero-arrow { position: absolute; top: 50%; display: flex; height: 38px; width: 38px; transform: translateY(-50%); align-items: center; justify-content: center; border-radius: 999px; background: rgba(0,0,0,.7); color: white; transition: background .2s ease; }
-.hero-arrow:hover { background: #000; }
-.badge { display: inline-flex; align-items: center; gap: .45rem; background: white; padding: .65rem .8rem; font-size: .8rem; }
-.field-label { display: flex; flex-direction: column; gap: .55rem; color: #333; font-size: .78rem; font-weight: 700; }
-.field-input { width: 100%; border: 1px solid #ccc; background: #fff; padding: .85rem .95rem; color: #111; font-size: .9rem; font-weight: 400; outline: none; }
-.field-input:focus { border-color: #000; box-shadow: 0 0 0 3px rgba(0,0,0,.1); }
-.footer-heading { margin-bottom: 1.2rem; color: #fff; font-family: var(--app-font-mono); font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-.footer-social { display: flex; height: 32px; width: 32px; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.2); color: #fff; transition: background .2s ease; }
-.footer-social:hover { background: #333; }
+.section-title { margin-top: 1rem; font-family: var(--app-font-serif); font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 600; line-height: 1.08; letter-spacing: -.04em; color: #14213D; }
+.body-copy { color: #1e2d4d; font-size: .95rem; line-height: 1.9; }
+.button-primary, .button-light, .button-ghost, .link-arrow { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; font-size: .78rem; font-weight: 700; letter-spacing: .04em; transition: transform .2s ease, background-color .2s ease, color .2s ease, border-color .2s ease; }
+.button-primary { background: #14213D; color: #F5F5F0; padding: .9rem 1.25rem; }
+.button-primary:hover { transform: translateY(-2px); background: #DFFF4F; color: #14213D; }
+.button-light { background: #F5F5F0; color: #14213D; border: 1px solid #14213D; padding: .95rem 1.3rem; }
+.button-light:hover { transform: translateY(-2px); background: #DFFF4F; color: #14213D; border-color: #14213D; }
+.button-ghost { border: 1px solid rgba(245,245,240,.45); color: #F5F5F0; padding: .85rem 1.25rem; }
+.button-ghost:hover { border-color: #DFFF4F; color: #DFFF4F; background: rgba(223,255,79,.08); transform: translateY(-2px); }
+.link-arrow { color: #14213D; border-bottom: 1px solid rgba(20,33,61,.45); padding-bottom: .35rem; }
+.link-arrow:hover { color: #14213D; border-color: #DFFF4F; }
+.product-card { display: block; overflow: hidden; border: 1px solid rgba(20,33,61,.14); background: #F5F5F0; transition: transform .25s ease, box-shadow .25s ease; }
+.product-card:hover { transform: translateY(-6px); box-shadow: 0 18px 32px -18px rgba(20,33,61,.25); }
+.hero-arrow { position: absolute; top: 50%; display: flex; height: 38px; width: 38px; transform: translateY(-50%); align-items: center; justify-content: center; border-radius: 999px; background: rgba(20,33,61,.8); color: #F5F5F0; transition: background .2s ease, color .2s ease; }
+.hero-arrow:hover { background: #DFFF4F; color: #14213D; }
+.badge { display: inline-flex; align-items: center; gap: .45rem; background: #F5F5F0; color: #14213D; padding: .65rem .8rem; font-size: .8rem; }
+.field-label { display: flex; flex-direction: column; gap: .55rem; color: #14213D; font-size: .78rem; font-weight: 700; }
+.field-input { width: 100%; border: 1px solid rgba(20,33,61,.25); background: #F5F5F0; padding: .85rem .95rem; color: #14213D; font-size: .9rem; font-weight: 400; outline: none; }
+.field-input:focus { border-color: #14213D; box-shadow: 0 0 0 3px rgba(223,255,79,.45); }
+.footer-heading { margin-bottom: 1.2rem; color: #DFFF4F; font-family: var(--app-font-mono); font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.footer-social { display: flex; height: 32px; width: 32px; align-items: center; justify-content: center; border: 1px solid rgba(245,245,240,.25); color: #F5F5F0; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.footer-social:hover { background: #DFFF4F; color: #14213D; border-color: #DFFF4F; }
 @media (max-width: 767px) { .site-container { width: min(100% - 28px, 1160px); } }
 @media (max-width: 767px) { .hero-arrow { top: auto; bottom: 18px; transform: none; } }
 

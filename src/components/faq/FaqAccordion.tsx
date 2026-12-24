@@ -122,8 +122,8 @@ export function FaqAccordion() {
               onClick={() => handleCategoryChange('All')}
               className={`rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
                 selectedCategory === 'All'
-                  ? 'bg-neutral-900 text-white shadow-sm'
-                  : 'bg-neutral-100 text-neutral-700 hover:bg-neutral-200'
+                  ? 'bg-[#14213D] text-[#DFFF4F] shadow-sm'
+                  : 'bg-[#F5F5F0] text-[#14213D] hover:bg-[#14213D]/10'
               }`}
             >
               All FAQs ({allFaqs.length})
@@ -138,8 +138,8 @@ export function FaqAccordion() {
                   onClick={() => handleCategoryChange(cat)}
                   className={`rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
                     selectedCategory === cat
-                      ? 'bg-neutral-900 text-white shadow-sm'
-                      : 'bg-neutral-100 text-neutral-700 hover:bg-neutral-200'
+                      ? 'bg-[#14213D] text-[#DFFF4F] shadow-sm'
+                      : 'bg-[#F5F5F0] text-[#14213D] hover:bg-[#14213D]/10'
                   }`}
                 >
                   {cat} ({count})

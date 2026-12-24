@@ -6,7 +6,7 @@ import { ArrowRight } from 'lucide-react';
 
 export function HomeCtaSection() {
   return (
-    <section className="bg-black py-16 text-white md:py-20 border-t border-neutral-900 overflow-hidden">
+    <section className="bg-[#14213D] py-16 text-[#F5F5F0] md:py-20 border-t border-[#F5F5F0]/10 overflow-hidden">
       <div className="site-container flex flex-col justify-between gap-8 md:flex-row md:items-center">
         <motion.div
           initial={{ opacity: 0, x: -25 }}
@@ -14,8 +14,8 @@ export function HomeCtaSection() {
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
         >
-          <p className="section-kicker !text-white/70">Need help selecting the right motor?</p>
-          <h2 className="mt-3 font-serif text-3xl font-semibold md:text-4xl text-white">
+          <p className="section-kicker !text-[#DFFF4F]">Need help selecting the right motor?</p>
+          <h2 className="mt-3 font-serif text-3xl font-semibold md:text-4xl text-[#F5F5F0]">
             Tell us what your application needs.
           </h2>
         </motion.div>
@@ -28,7 +28,7 @@ export function HomeCtaSection() {
           <Link
             href="/contact-us/"
             data-testid="home-contact-cta"
-            className="button-light !border-white !bg-white !text-black hover:!bg-neutral-200 transition-colors"
+            className="button-light !border-[#DFFF4F] !bg-[#DFFF4F] !text-[#14213D] hover:!bg-[#F5F5F0] hover:!border-[#F5F5F0] transition-colors"
           >
             Contact Pavitra <ArrowRight size={16} />
           </Link>

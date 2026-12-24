@@ -89,7 +89,7 @@ export function ContactForm() {
 
   return (
     <motion.div
-      className="bg-neutral-50 border border-neutral-300 rounded-md p-6 sm:p-8 lg:p-10 shadow-sm"
+      className="bg-[#F5F5F0] border border-[#14213D]/20 rounded-md p-6 sm:p-8 lg:p-10 shadow-sm"
       initial={{ opacity: 0, x: 30 }}
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true, amount: 0.2 }}
@@ -187,7 +187,7 @@ export function ContactForm() {
           <button
             type="submit"
             data-testid="button-contact-submit"
-            className="inline-flex items-center justify-center rounded bg-black px-7 py-3 text-xs sm:text-sm font-bold uppercase tracking-wider text-white hover:bg-neutral-800 transition-colors cursor-pointer"
+            className="inline-flex items-center justify-center rounded bg-[#14213D] px-7 py-3 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#F5F5F0] hover:bg-[#DFFF4F] hover:text-[#14213D] transition-colors cursor-pointer"
           >
             Send Message
           </button>
@@ -207,7 +207,7 @@ export function ContactForm() {
                 href={`mailto:${targetEmail}?subject=${encodeURIComponent(
                   `Enquiry for ${formData.product} from ${formData.name}`
                 )}`}
-                className="font-bold text-[#9c0e0e] underline hover:text-[#800a0a]"
+                className="font-bold text-[#14213D] underline hover:text-[#14213D]/80"
               >
                 {targetEmail}
               </a>

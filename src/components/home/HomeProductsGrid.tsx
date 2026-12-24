@@ -25,13 +25,13 @@ function ProductCard({
     mouseY.set(e.clientY - top);
   };
 
-  const spotlightBg = useMotionTemplate`radial-gradient(320px circle at ${mouseX}px ${mouseY}px, rgba(0, 0, 0, 0.05), transparent 80%)`;
+  const spotlightBg = useMotionTemplate`radial-gradient(320px circle at ${mouseX}px ${mouseY}px, rgba(20, 33, 61, 0.06), transparent 80%)`;
 
   return (
     <motion.div
       ref={cardRef}
       onMouseMove={handleMouseMove}
-      className="group relative h-full flex flex-col rounded-2xl bg-white border border-neutral-200 shadow-sm hover:shadow-2xl hover:border-black/50 transition-all duration-500 overflow-hidden touch-pan-y"
+      className="group relative h-full flex flex-col rounded-2xl bg-[#F5F5F0] border border-[#14213D]/15 shadow-sm hover:shadow-2xl hover:border-[#14213D]/50 transition-all duration-500 overflow-hidden touch-pan-y"
       whileHover={isMobile ? undefined : { y: -8 }}
       transition={{ type: 'spring', stiffness: 350, damping: 25 }}
     >
@@ -42,15 +42,15 @@ function ProductCard({
       />
 
       {/* Floating Badge */}
-      <div className="absolute top-3 left-3 z-20 flex items-center gap-1 bg-black/80 backdrop-blur-md text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
-        <Zap size={10} className="text-amber-400 fill-amber-400" />
+      <div className="absolute top-3 left-3 z-20 flex items-center gap-1 bg-[#14213D]/90 backdrop-blur-md text-[#F5F5F0] text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
+        <Zap size={10} className="text-[#DFFF4F] fill-[#DFFF4F]" />
         <span>Industrial Grade</span>
       </div>
 
       {/* Image Area with hover zoom effect */}
-      <div className="relative h-56 sm:h-64 w-full overflow-hidden bg-neutral-50/90 p-6 flex items-center justify-center border-b border-neutral-100">
+      <div className="relative h-56 sm:h-64 w-full overflow-hidden bg-white/80 p-6 flex items-center justify-center border-b border-[#14213D]/10">
         {/* Subtle grid background pattern */}
-        <div className="absolute inset-0 opacity-[0.03] bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:16px_16px]" />
+        <div className="absolute inset-0 opacity-[0.04] bg-[radial-gradient(#14213D_1px,transparent_1px)] [background-size:16px_16px]" />
 
         <Link href={`/${product.slug}/`} className="relative z-10 block w-full h-full flex items-center justify-center">
           <motion.img
@@ -68,7 +68,7 @@ function ProductCard({
         >
           <Link
             href={`/${product.slug}/`}
-            className="flex items-center gap-1.5 bg-black text-white text-xs font-semibold px-4 py-1.5 rounded-full shadow-xl hover:bg-neutral-800 transition-colors"
+            className="flex items-center gap-1.5 bg-[#14213D] text-[#DFFF4F] text-xs font-semibold px-4 py-1.5 rounded-full shadow-xl hover:bg-[#DFFF4F] hover:text-[#14213D] transition-colors"
           >
             <span>Explore Specs</span>
             <ArrowUpRight size={13} />
@@ -77,14 +77,14 @@ function ProductCard({
       </div>
 
       {/* Card Body */}
-      <div className="p-5 flex flex-col flex-1 justify-between relative z-10 bg-white">
+      <div className="p-5 flex flex-col flex-1 justify-between relative z-10 bg-[#F5F5F0]">
         <div>
           {/* Category Label */}
-          <p className="text-[11px] sm:text-xs font-bold text-neutral-400 uppercase tracking-wider mb-1 line-clamp-1">
+          <p className="text-[11px] sm:text-xs font-bold text-[#14213D]/60 uppercase tracking-wider mb-1 line-clamp-1">
             Pavitra Industrial Motors
           </p>
           {/* Product Title Link */}
-          <h3 className="text-sm sm:text-base font-extrabold text-black group-hover:text-neutral-700 transition-colors line-clamp-2 min-h-[44px] leading-snug">
+          <h3 className="text-sm sm:text-base font-extrabold text-[#14213D] group-hover:text-[#14213D]/80 transition-colors line-clamp-2 min-h-[44px] leading-snug">
             <Link href={`/${product.slug}/`}>
               {product.title}
             </Link>
@@ -92,14 +92,14 @@ function ProductCard({
         </div>
 
         {/* Action Row */}
-        <div className="mt-5 pt-3.5 border-t border-neutral-100 flex items-center justify-between gap-2">
+        <div className="mt-5 pt-3.5 border-t border-[#14213D]/10 flex items-center justify-between gap-2">
           {/* Skewed View Details button with animated sweep */}
           <Link
             href={`/${product.slug}/`}
-            className="group/btn relative inline-flex items-center justify-center px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-white bg-black -skew-x-[15deg] overflow-hidden transition-all duration-300 hover:shadow-lg active:scale-95"
+            className="group/btn relative inline-flex items-center justify-center px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#F5F5F0] bg-[#14213D] -skew-x-[15deg] overflow-hidden transition-all duration-300 hover:shadow-lg active:scale-95"
           >
-            <span className="absolute inset-0 bg-neutral-800 translate-y-full group-hover/btn:translate-y-0 transition-transform duration-200" />
-            <span className="skew-x-[15deg] inline-block relative z-10">
+            <span className="absolute inset-0 bg-[#DFFF4F] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-200" />
+            <span className="skew-x-[15deg] inline-block relative z-10 group-hover/btn:text-[#14213D] transition-colors duration-200">
               View Details
             </span>
           </Link>
@@ -109,7 +109,7 @@ function ProductCard({
             <Link
               href="/contact-us/"
               title="Inquire Product"
-              className="flex h-9 w-9 items-center justify-center rounded-lg bg-neutral-100 hover:bg-black text-neutral-800 hover:text-white transition-colors duration-200 shadow-xs"
+              className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#14213D]/10 hover:bg-[#14213D] text-[#14213D] hover:text-[#DFFF4F] transition-colors duration-200 shadow-xs"
             >
               <ShoppingCart size={16} />
             </Link>
@@ -191,13 +191,13 @@ export function HomeProductsGrid() {
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6 }}
         >
-          <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-black/70 mb-1.5">
+          <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#14213D]/70 mb-1.5">
             Our Products
           </p>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-extrabold uppercase tracking-tight text-black">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-extrabold uppercase tracking-tight text-[#14213D]">
             Powering Industries with Precision & Performance
           </h2>
-          <p className="mt-3 text-xs sm:text-sm md:text-base text-[#666] leading-relaxed">
+          <p className="mt-3 text-xs sm:text-sm md:text-base text-[#14213D]/70 leading-relaxed">
             At Pavitra Industries, we offer a wide range of highly efficient and durable vibratory motors designed to serve multiple industrial applications — from material handling to screening and compaction.
           </p>
         </motion.div>
@@ -209,8 +209,8 @@ export function HomeProductsGrid() {
             type="button"
             onClick={prevSlide}
             aria-label="Previous products"
-            className="absolute -left-2 sm:-left-5 top-1/2 -translate-y-1/2 z-30 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-black text-white shadow-xl cursor-pointer"
-            whileHover={{ scale: 1.15, backgroundColor: '#171717' }}
+            className="absolute -left-2 sm:-left-5 top-1/2 -translate-y-1/2 z-30 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-[#14213D] text-[#F5F5F0] shadow-xl cursor-pointer"
+            whileHover={{ scale: 1.15, backgroundColor: '#DFFF4F', color: '#14213D' }}
             whileTap={{ scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 400, damping: 20 }}
           >
@@ -220,8 +220,8 @@ export function HomeProductsGrid() {
             type="button"
             onClick={nextSlide}
             aria-label="Next products"
-            className="absolute -right-2 sm:-right-5 top-1/2 -translate-y-1/2 z-30 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-black text-white shadow-xl cursor-pointer"
-            whileHover={{ scale: 1.15, backgroundColor: '#171717' }}
+            className="absolute -right-2 sm:-right-5 top-1/2 -translate-y-1/2 z-30 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-[#14213D] text-[#F5F5F0] shadow-xl cursor-pointer"
+            whileHover={{ scale: 1.15, backgroundColor: '#DFFF4F', color: '#14213D' }}
             whileTap={{ scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 400, damping: 20 }}
           >
@@ -268,7 +268,7 @@ export function HomeProductsGrid() {
                 className="p-1 cursor-pointer focus:outline-none"
               >
                 <motion.div
-                  className="h-2 rounded-full bg-black transition-colors"
+                  className="h-2 rounded-full bg-[#14213D] transition-colors"
                   animate={{
                     width: safeStartIndex === idx ? 24 : 8,
                     opacity: safeStartIndex === idx ? 1 : 0.25,
@@ -284,14 +284,14 @@ export function HomeProductsGrid() {
         <div className="mt-12 sm:mt-16 text-center">
           <Link
             href="/three-phase-induction-motor/"
-            className="group relative inline-flex items-center justify-center font-extrabold text-xs sm:text-sm md:text-base tracking-wide uppercase text-black hover:text-white px-7 sm:px-8 py-3.5 sm:py-4 transition-colors duration-300"
+            className="group relative inline-flex items-center justify-center font-extrabold text-xs sm:text-sm md:text-base tracking-wide uppercase text-[#14213D] hover:text-[#DFFF4F] px-7 sm:px-8 py-3.5 sm:py-4 transition-colors duration-300"
           >
             <span
-              className="absolute inset-0 -skew-x-[23deg] border-[3px] border-[#9e9e9e] border-r-[#ddd] group-hover:border-black transition-colors duration-300 pointer-events-none"
+              className="absolute inset-0 -skew-x-[23deg] border-[3px] border-[#14213D]/40 border-r-[#14213D] group-hover:border-[#14213D] transition-colors duration-300 pointer-events-none"
               aria-hidden="true"
             />
             <span
-              className="absolute inset-0 -skew-x-[23deg] bg-black origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out pointer-events-none"
+              className="absolute inset-0 -skew-x-[23deg] bg-[#14213D] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out pointer-events-none"
               aria-hidden="true"
             />
             <span className="relative z-10 flex items-center gap-2">

@@ -14,25 +14,25 @@ export function ProductCtaBanner({
   return (
     <section className="site-container py-12 md:py-20 overflow-hidden">
       <motion.div
-        className="relative overflow-hidden rounded-2xl bg-neutral-900 px-6 py-12 text-white shadow-xl md:px-12 md:py-16"
+        className="relative overflow-hidden rounded-2xl bg-[#14213D] px-6 py-12 text-[#F5F5F0] shadow-xl md:px-12 md:py-16"
         initial={{ opacity: 0, y: 25 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.6, ease: 'easeOut' }}
       >
         {/* Subtle decorative background pattern */}
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(255,255,255,0.08),transparent_50%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(223,255,79,0.12),transparent_50%)]" />
 
         <div className="relative grid items-center gap-10 lg:grid-cols-12 lg:gap-8">
           {/* Left Text */}
           <div className="lg:col-span-7">
-            <p className="text-xs font-semibold uppercase tracking-wider text-neutral-400">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#DFFF4F]">
               Technical Consultation & Support
             </p>
-            <h2 className="mt-2 font-serif text-2xl font-bold tracking-tight text-white sm:text-3xl md:text-4xl">
+            <h2 className="mt-2 font-serif text-2xl font-bold tracking-tight text-[#F5F5F0] sm:text-3xl md:text-4xl">
               {title}
             </h2>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-neutral-300 sm:text-base">
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#F5F5F0]/80 sm:text-base">
               {description}
             </p>
 
@@ -40,13 +40,13 @@ export function ProductCtaBanner({
               <a
                 href="tel:+919724925394"
                 data-testid="product-call-now"
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-white px-6 py-3 text-sm font-semibold text-neutral-900 shadow-sm transition hover:bg-neutral-100 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-neutral-900"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#DFFF4F] px-6 py-3 text-sm font-semibold text-[#14213D] shadow-sm transition hover:bg-[#F5F5F0] focus:outline-none focus:ring-2 focus:ring-[#DFFF4F] focus:ring-offset-2 focus:ring-offset-[#14213D]"
               >
                 <Phone className="h-4 w-4" /> Call Now
               </a>
               <a
                 href={`mailto:${email}`}
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-neutral-700 bg-neutral-800/80 px-6 py-3 text-sm font-semibold text-white transition hover:bg-neutral-800 hover:border-neutral-500 focus:outline-none focus:ring-2 focus:ring-white"
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-[#F5F5F0]/30 bg-[#F5F5F0]/10 px-6 py-3 text-sm font-semibold text-[#F5F5F0] transition hover:bg-[#F5F5F0]/20 hover:border-[#DFFF4F] focus:outline-none focus:ring-2 focus:ring-[#DFFF4F]"
               >
                 <Mail className="h-4 w-4" /> Email Us <ArrowRight className="h-4 w-4" />
               </a>
@@ -55,17 +55,17 @@ export function ProductCtaBanner({
 
           {/* Right Direct Contact List */}
           <div className="lg:col-span-5">
-            <div className="rounded-xl border border-neutral-800 bg-neutral-950/70 p-6 backdrop-blur-sm">
-              <p className="text-xs font-semibold uppercase tracking-wider text-neutral-400">
+            <div className="rounded-xl border border-[#F5F5F0]/15 bg-[#0f192e]/85 p-6 backdrop-blur-sm">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#DFFF4F]">
                 Direct Contact Lines
               </p>
               <ul className="mt-4 space-y-3 text-sm">
                 <li>
                   <a
                     href="tel:+919724925394"
-                    className="flex items-center gap-3 text-neutral-200 transition hover:text-white"
+                    className="flex items-center gap-3 text-[#F5F5F0]/85 transition hover:text-[#DFFF4F]"
                   >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-800 text-white">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#DFFF4F]/15 text-[#DFFF4F]">
                       <Phone className="h-3.5 w-3.5" />
                     </span>
                     <span className="font-medium">+91 97249 25394</span>
@@ -74,9 +74,9 @@ export function ProductCtaBanner({
                 <li>
                   <a
                     href="tel:+919904860464"
-                    className="flex items-center gap-3 text-neutral-200 transition hover:text-white"
+                    className="flex items-center gap-3 text-[#F5F5F0]/85 transition hover:text-[#DFFF4F]"
                   >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-800 text-white">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#DFFF4F]/15 text-[#DFFF4F]">
                       <Phone className="h-3.5 w-3.5" />
                     </span>
                     <span className="font-medium">+91 99048 60464</span>
@@ -85,18 +85,18 @@ export function ProductCtaBanner({
                 <li>
                   <a
                     href="tel:+919925779053"
-                    className="flex items-center gap-3 text-neutral-200 transition hover:text-white"
+                    className="flex items-center gap-3 text-[#F5F5F0]/85 transition hover:text-[#DFFF4F]"
                   >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-800 text-white">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#DFFF4F]/15 text-[#DFFF4F]">
                       <Phone className="h-3.5 w-3.5" />
                     </span>
                     <span className="font-medium">+91 99257 79053</span>
                   </a>
                 </li>
-                <li className="pt-2 border-t border-neutral-800">
+                <li className="pt-2 border-t border-[#F5F5F0]/15">
                   <a
                     href={`mailto:${email}`}
-                    className="flex items-center gap-3 text-neutral-200 transition hover:text-white"
+                    className="flex items-center gap-3 text-[#F5F5F0]/85 transition hover:text-[#DFFF4F]"
                   >
                     <span className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-800 text-white">
                       <Mail className="h-3.5 w-3.5" />

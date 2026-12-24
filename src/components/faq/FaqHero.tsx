@@ -7,7 +7,7 @@ import { img } from '@/data/site-data';
 
 export function FaqHero() {
   return (
-    <section className="relative w-full overflow-hidden bg-neutral-900 text-white min-h-[340px] sm:min-h-[400px] flex items-center justify-center">
+    <section className="relative w-full overflow-hidden bg-[#14213D] text-[#F5F5F0] min-h-[340px] sm:min-h-[400px] flex items-center justify-center">
       {/* Background Graphic */}
       <div className="absolute inset-0 z-0">
         <motion.img
@@ -18,24 +18,24 @@ export function FaqHero() {
           alt="Pavitra Industries Electric & Vibratory Motor Manufacturing"
           className="h-full w-full object-cover object-center lg:object-bottom"
         />
-        <div className="absolute inset-0 bg-black/60 sm:bg-black/55 backdrop-blur-[1px]" />
+        <div className="absolute inset-0 bg-[#14213D]/70 sm:bg-[#14213D]/65 backdrop-blur-[1px]" />
       </div>
 
       <div className="site-container relative z-10 py-16 sm:py-20 text-center">
         {/* Breadcrumb Navigation */}
-        <nav aria-label="Breadcrumb" className="flex items-center justify-center gap-2 text-xs sm:text-sm text-neutral-300 mb-4">
-          <Link href="/" className="hover:text-white transition-colors">Home</Link>
-          <ChevronRight size={14} className="text-neutral-400" />
-          <span className="text-white font-medium">FAQs</span>
+        <nav aria-label="Breadcrumb" className="flex items-center justify-center gap-2 text-xs sm:text-sm text-[#F5F5F0]/75 mb-4">
+          <Link href="/" className="hover:text-[#DFFF4F] transition-colors">Home</Link>
+          <ChevronRight size={14} className="text-[#F5F5F0]/50" />
+          <span className="text-[#DFFF4F] font-medium">FAQs</span>
         </nav>
 
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
-          className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1 text-xs font-semibold tracking-wider uppercase text-neutral-200 mb-3 border border-white/10"
+          className="inline-flex items-center gap-2 rounded-full bg-[#F5F5F0]/10 px-3.5 py-1 text-xs font-semibold tracking-wider uppercase text-[#F5F5F0] mb-3 border border-[#DFFF4F]/30"
         >
-          <HelpCircle size={14} className="text-[#e0aa32]" />
+          <HelpCircle size={14} className="text-[#DFFF4F]" />
           <span>Knowledge & Technical Support Hub</span>
         </motion.div>
 
@@ -43,7 +43,7 @@ export function FaqHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1, ease: 'easeOut' }}
-          className="font-extrabold text-3xl sm:text-4xl md:text-5xl tracking-tight text-white drop-shadow-lg"
+          className="font-extrabold text-3xl sm:text-4xl md:text-5xl tracking-tight text-[#F5F5F0] drop-shadow-lg"
         >
           Frequently Asked Questions
         </motion.h1>
@@ -52,7 +52,7 @@ export function FaqHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2, ease: 'easeOut' }}
-          className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-neutral-200 leading-relaxed font-medium"
+          className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-[#F5F5F0]/85 leading-relaxed font-medium"
         >
           Expert technical answers to common questions about industrial electric motors, unbalance vibratory motors, cooling tower motors, brake motors, selection formulas, and preventive maintenance.
         </motion.p>

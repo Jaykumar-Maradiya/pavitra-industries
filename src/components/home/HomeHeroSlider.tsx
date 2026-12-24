@@ -54,7 +54,7 @@ export function HomeHeroSlider() {
     <section
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
-      className="relative min-h-[500px] sm:min-h-[520px] md:min-h-[560px] lg:min-h-[620px] lg:aspect-[1600/680] flex items-center overflow-hidden bg-[#181515] text-white"
+      className="relative min-h-[500px] sm:min-h-[520px] md:min-h-[560px] lg:min-h-[620px] lg:aspect-[1600/680] flex items-center overflow-hidden bg-[#14213D] text-[#F5F5F0]"
     >
       {/* Background slide images with Ken Burns subtle cinematic zoom */}
       <AnimatePresence mode="wait">
@@ -75,8 +75,8 @@ export function HomeHeroSlider() {
         </motion.div>
       </AnimatePresence>
 
-      {/* Cinematic dark gradient overlay */}
-      <div className="absolute inset-0 z-20 pointer-events-none bg-gradient-to-t from-black/95 via-black/75 to-black/40 sm:bg-gradient-to-r sm:from-black/90 sm:via-black/65 sm:to-black/25" />
+      {/* Cinematic navy gradient overlay */}
+      <div className="absolute inset-0 z-20 pointer-events-none bg-gradient-to-t from-[#14213D]/95 via-[#14213D]/75 to-[#14213D]/40 sm:bg-gradient-to-r sm:from-[#14213D]/95 sm:via-[#14213D]/70 sm:to-[#14213D]/30" />
 
       {/* Slide Content Caption with Framer Motion staggered animations */}
       <div className="relative z-30 w-full py-16 sm:py-20 md:py-24">
@@ -119,17 +119,17 @@ export function HomeHeroSlider() {
                 >
                   <Link
                     href="/three-phase-induction-motor/"
-                    className="group relative inline-flex items-center justify-center font-bold sm:font-extrabold text-xs sm:text-sm md:text-base tracking-wider uppercase text-white px-5 sm:px-7 py-2.5 sm:py-3.5 transition-all duration-300"
+                    className="group relative inline-flex items-center justify-center font-bold sm:font-extrabold text-xs sm:text-sm md:text-base tracking-wider uppercase text-[#F5F5F0] px-5 sm:px-7 py-2.5 sm:py-3.5 transition-all duration-300"
                   >
                     <span
-                      className="absolute inset-0 -skew-x-[20deg] sm:-skew-x-[22deg] border-2 sm:border-[3px] border-white/90 group-hover:border-white transition-colors duration-300 pointer-events-none"
+                      className="absolute inset-0 -skew-x-[20deg] sm:-skew-x-[22deg] border-2 sm:border-[3px] border-[#DFFF4F] group-hover:border-[#DFFF4F] transition-colors duration-300 pointer-events-none"
                       aria-hidden="true"
                     />
                     <span
-                      className="absolute inset-0 -skew-x-[20deg] sm:-skew-x-[22deg] bg-white origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out pointer-events-none"
+                      className="absolute inset-0 -skew-x-[20deg] sm:-skew-x-[22deg] bg-[#DFFF4F] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out pointer-events-none"
                       aria-hidden="true"
                     />
-                    <span className="relative z-10 flex items-center gap-2 group-hover:text-black transition-colors duration-300">
+                    <span className="relative z-10 flex items-center gap-2 group-hover:text-[#14213D] transition-colors duration-300">
                       Explore More
                       <span className="inline-block transition-transform duration-300 group-hover:translate-x-1">
                         &rarr;
@@ -153,20 +153,20 @@ export function HomeHeroSlider() {
             aria-label={`Go to slide ${index + 1}`}
             className="p-1 cursor-pointer focus:outline-none"
           >
-            <div className="relative overflow-hidden h-2 sm:h-2.5 rounded-full bg-white/30 transition-all duration-300"
+            <div className="relative overflow-hidden h-2 sm:h-2.5 rounded-full bg-[#F5F5F0]/30 transition-all duration-300"
               style={{ width: index === slide ? '36px' : '10px' }}
             >
               {index === slide && !isPaused && (
                 <motion.div
                   key={`progress-${slide}`}
-                  className="absolute inset-0 bg-white"
+                  className="absolute inset-0 bg-[#DFFF4F]"
                   initial={{ width: '0%' }}
                   animate={{ width: '100%' }}
                   transition={{ duration: 5, ease: 'linear' }}
                 />
               )}
               {index === slide && isPaused && (
-                <div className="absolute inset-0 bg-white" />
+                <div className="absolute inset-0 bg-[#DFFF4F]" />
               )}
             </div>
           </button>
@@ -179,8 +179,8 @@ export function HomeHeroSlider() {
           data-testid="button-hero-prev"
           type="button"
           onClick={prevSlide}
-          className="flex h-8 w-8 sm:h-10 sm:w-10 md:h-11 md:w-11 items-center justify-center rounded-full bg-black/60 border border-white/20 text-white backdrop-blur-sm cursor-pointer"
-          whileHover={{ scale: 1.15, backgroundColor: '#ffffff', color: '#000000', borderColor: '#ffffff' }}
+          className="flex h-8 w-8 sm:h-10 sm:w-10 md:h-11 md:w-11 items-center justify-center rounded-full bg-[#14213D]/70 border border-[#F5F5F0]/25 text-[#F5F5F0] backdrop-blur-sm cursor-pointer"
+          whileHover={{ scale: 1.15, backgroundColor: '#DFFF4F', color: '#14213D', borderColor: '#DFFF4F' }}
           whileTap={{ scale: 0.9 }}
           transition={{ type: 'spring', stiffness: 400, damping: 20 }}
           aria-label="Previous slide"
@@ -191,8 +191,8 @@ export function HomeHeroSlider() {
           data-testid="button-hero-next"
           type="button"
           onClick={nextSlide}
-          className="flex h-8 w-8 sm:h-10 sm:w-10 md:h-11 md:w-11 items-center justify-center rounded-full bg-black/60 border border-white/20 text-white backdrop-blur-sm cursor-pointer"
-          whileHover={{ scale: 1.15, backgroundColor: '#ffffff', color: '#000000', borderColor: '#ffffff' }}
+          className="flex h-8 w-8 sm:h-10 sm:w-10 md:h-11 md:w-11 items-center justify-center rounded-full bg-[#14213D]/70 border border-[#F5F5F0]/25 text-[#F5F5F0] backdrop-blur-sm cursor-pointer"
+          whileHover={{ scale: 1.15, backgroundColor: '#DFFF4F', color: '#14213D', borderColor: '#DFFF4F' }}
           whileTap={{ scale: 0.9 }}
           transition={{ type: 'spring', stiffness: 400, damping: 20 }}
           aria-label="Next slide"

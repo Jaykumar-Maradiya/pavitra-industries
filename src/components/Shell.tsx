@@ -96,7 +96,7 @@ export function Shell({ children }: { children: ReactNode }) {
                     delay: (socialItems.length - 1 - idx) * 0.04,
                     ease: 'easeOut',
                   }}
-                  className={`flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-white text-black shadow-[0_2px_8px_rgba(0,0,0,0.15)] transition-all duration-300 hover:scale-110 ${item.hoverClass}`}
+                  className={`flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-[#F5F5F0] text-[#14213D] shadow-[0_2px_8px_rgba(20,33,61,0.2)] transition-all duration-300 hover:scale-110 ${item.hoverClass}`}
                 >
                   {item.icon}
                 </motion.a>
@@ -112,7 +112,7 @@ export function Shell({ children }: { children: ReactNode }) {
           aria-expanded={isSocialOpen}
           aria-label={isSocialOpen ? 'Hide social media links' : 'Show social media links'}
           title={isSocialOpen ? 'Hide social media links' : 'Show social media links'}
-          className="flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-white text-neutral-800 shadow-[0_2px_10px_rgba(0,0,0,0.18)] hover:bg-[#1b4332] hover:text-[#ffc107] transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer border border-neutral-100 group"
+          className="flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-[#F5F5F0] text-[#14213D] shadow-[0_2px_10px_rgba(20,33,61,0.2)] hover:bg-[#14213D] hover:text-[#DFFF4F] transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer border border-[#14213D]/15 group"
         >
           <motion.div
             animate={{ rotate: isSocialOpen ? 180 : 0 }}
@@ -146,7 +146,7 @@ export function Shell({ children }: { children: ReactNode }) {
           type="button"
           onClick={scrollToTop}
           aria-label="Scroll to top"
-          className="fixed bottom-5 right-5 z-40 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded bg-[#1b4332] text-[#ffc107] shadow-lg transition-transform hover:scale-110 active:scale-95 cursor-pointer"
+          className="fixed bottom-5 right-5 z-40 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded bg-[#14213D] text-[#DFFF4F] border border-[#DFFF4F]/40 shadow-lg transition-transform hover:scale-110 active:scale-95 cursor-pointer"
         >
           <ArrowUp size={20} strokeWidth={2.5} />
         </button>

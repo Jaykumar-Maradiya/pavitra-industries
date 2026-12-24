@@ -26,7 +26,7 @@ export function AboutMissionVision() {
   ];
 
   return (
-    <section className="bg-neutral-50 py-16 sm:py-20 lg:py-24 border-b border-neutral-200">
+    <section className="bg-[#F5F5F0] py-16 sm:py-20 lg:py-24 border-b border-[#14213D]/10">
       <div className="site-container">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
           {cards.map((card, index) => {
@@ -34,7 +34,7 @@ export function AboutMissionVision() {
             return (
               <motion.div
                 key={card.title}
-                className="group relative bg-white border border-neutral-200 p-8 sm:p-9 rounded-md shadow-sm hover:shadow-xl hover:border-black transition-all duration-300 flex flex-col justify-between"
+                className="group relative bg-white border border-[#14213D]/15 p-8 sm:p-9 rounded-md shadow-sm hover:shadow-xl hover:border-[#14213D] transition-all duration-300 flex flex-col justify-between"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
@@ -46,17 +46,17 @@ export function AboutMissionVision() {
                 whileHover={{ y: -6, transition: { duration: 0.25 } }}
               >
                 <div>
-                  <div className="inline-flex h-14 w-14 items-center justify-center rounded-md bg-black text-white mb-6 group-hover:scale-105 transition-transform duration-300">
-                    <Icon size={26} className="text-white" />
+                  <div className="inline-flex h-14 w-14 items-center justify-center rounded-md bg-[#14213D] text-[#DFFF4F] mb-6 group-hover:scale-105 transition-transform duration-300">
+                    <Icon size={26} className="text-[#DFFF4F]" />
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-extrabold uppercase tracking-wide text-black mb-3">
+                  <h3 className="text-xl sm:text-2xl font-extrabold uppercase tracking-wide text-[#14213D] mb-3">
                     {card.title}
                   </h3>
-                  <p className="text-sm leading-relaxed text-neutral-600">
+                  <p className="text-sm leading-relaxed text-[#14213D]/75">
                     {card.description}
                   </p>
                 </div>
-                <div className="mt-6 h-1 w-12 bg-neutral-300 group-hover:w-full group-hover:bg-black transition-all duration-300" />
+                <div className="mt-6 h-1 w-12 bg-[#14213D]/25 group-hover:w-full group-hover:bg-[#DFFF4F] transition-all duration-300" />
               </motion.div>
             );
           })}

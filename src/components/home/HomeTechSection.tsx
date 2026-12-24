@@ -32,7 +32,7 @@ export function HomeTechSection() {
   ];
 
   return (
-    <section className="bg-white py-20 md:py-28 border-t border-[#f0f0f0] overflow-hidden">
+    <section className="bg-white py-20 md:py-28 border-t border-[#14213D]/10 overflow-hidden">
       <div className="site-container">
         {/* Animated Section Header */}
         <motion.div
@@ -43,7 +43,7 @@ export function HomeTechSection() {
           transition={{ duration: 0.6, ease: 'easeOut' }}
         >
           <motion.p
-            className="section-kicker !text-black/70"
+            className="section-kicker !text-[#14213D]/70"
             initial={{ opacity: 0, x: -10 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -52,7 +52,7 @@ export function HomeTechSection() {
             Research & technology
           </motion.p>
           <motion.h2
-            className="section-title !text-black"
+            className="section-title !text-[#14213D]"
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -61,7 +61,7 @@ export function HomeTechSection() {
             Backed by Research & Technology
           </motion.h2>
           <motion.p
-            className="body-copy !text-[#555]"
+            className="body-copy !text-[#14213D]/75"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
@@ -76,7 +76,7 @@ export function HomeTechSection() {
           {techFeatures.map(({ title, text, Icon, tag }, index) => (
             <motion.div
               key={title}
-              className="group relative rounded-2xl border border-neutral-200 bg-neutral-50/70 p-7 hover:border-black hover:bg-black hover:text-white transition-colors duration-400 cursor-pointer flex flex-col justify-between overflow-hidden shadow-xs hover:shadow-2xl"
+              className="group relative rounded-2xl border border-[#14213D]/15 bg-[#F5F5F0] p-7 hover:border-[#14213D] hover:bg-[#14213D] hover:text-[#F5F5F0] transition-colors duration-400 cursor-pointer flex flex-col justify-between overflow-hidden shadow-xs hover:shadow-2xl"
               initial={{ opacity: 0, y: 35 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
@@ -90,27 +90,27 @@ export function HomeTechSection() {
               {/* Top Row: Icon and Step Number */}
               <div>
                 <div className="flex items-center justify-between mb-7">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-black shadow-xs border border-neutral-200/80 group-hover:bg-neutral-900 group-hover:text-white group-hover:border-neutral-800 transition-colors duration-300">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#14213D] shadow-xs border border-[#14213D]/15 group-hover:bg-[#DFFF4F] group-hover:text-[#14213D] group-hover:border-[#DFFF4F] transition-colors duration-300">
                     <Icon
                       size={24}
                       className="transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"
                     />
                   </div>
-                  <span className="font-mono text-xs font-bold text-neutral-400 group-hover:text-neutral-500 transition-colors">
+                  <span className="font-mono text-xs font-bold text-[#14213D]/40 group-hover:text-[#DFFF4F] transition-colors">
                     {tag}
                   </span>
                 </div>
 
-                <h3 className="font-serif text-xl font-bold text-black group-hover:text-white transition-colors duration-300 leading-snug">
+                <h3 className="font-serif text-xl font-bold text-[#14213D] group-hover:text-[#F5F5F0] transition-colors duration-300 leading-snug">
                   {title}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-neutral-600 group-hover:text-neutral-300 transition-colors duration-300">
+                <p className="mt-3 text-sm leading-relaxed text-[#14213D]/75 group-hover:text-[#F5F5F0]/80 transition-colors duration-300">
                   {text}
                 </p>
               </div>
 
               {/* Bottom Subtle Indicator Arrow */}
-              <div className="mt-8 pt-4 border-t border-neutral-200/80 group-hover:border-neutral-800 flex items-center justify-between text-xs font-semibold text-neutral-400 group-hover:text-white transition-colors duration-300">
+              <div className="mt-8 pt-4 border-t border-[#14213D]/10 group-hover:border-[#F5F5F0]/15 flex items-center justify-between text-xs font-semibold text-[#14213D]/60 group-hover:text-[#DFFF4F] transition-colors duration-300">
                 <span className="uppercase tracking-wider text-[11px]">Certified R&D</span>
                 <ArrowRight
                   size={15}

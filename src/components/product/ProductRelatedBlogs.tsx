@@ -19,31 +19,31 @@ export function ProductRelatedBlogs({
   return (
     <section
       id="product-related-blogs"
-      className="border-t border-neutral-200 bg-white py-14 sm:py-18 lg:py-20"
+      className="border-t border-[#14213D]/15 bg-white py-14 sm:py-18 lg:py-20"
       aria-labelledby="product-related-blogs-heading"
     >
       <div className="site-container">
         {/* Section Heading */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 pb-4 border-b border-neutral-200 gap-4">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 pb-4 border-b border-[#14213D]/15 gap-4">
           <div>
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-neutral-100 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-neutral-800 mb-2">
-              <BookOpen size={13} className="text-[#9c0e0e]" />
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-[#14213D] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#DFFF4F] mb-2">
+              <BookOpen size={13} className="text-[#DFFF4F]" />
               <span>Engineering Guides & Resources</span>
             </div>
             <h2
               id="product-related-blogs-heading"
-              className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-neutral-900"
+              className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-[#14213D]"
             >
               Related Technical Articles
             </h2>
-            <p className="mt-1 text-sm text-neutral-600">
+            <p className="mt-1 text-sm text-[#14213D]/70">
               Deep-dive engineering articles, sizing guides, and technical insights related to {productTitle}.
             </p>
           </div>
 
           <Link
             href="/blog/"
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold uppercase tracking-wider text-black hover:text-[#9c0e0e] transition-colors shrink-0"
+            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#14213D] hover:underline transition-colors shrink-0"
           >
             <span>View All Articles</span>
             <ArrowRight size={15} />
@@ -57,13 +57,13 @@ export function ProductRelatedBlogs({
             return (
               <article
                 key={blog.slug}
-                className={`group flex flex-col justify-between rounded-lg border border-neutral-200 bg-white shadow-xs hover:shadow-xl hover:border-black transition-all duration-300 overflow-hidden ${
+                className={`group flex flex-col justify-between rounded-lg border border-[#14213D]/15 bg-[#F5F5F0] shadow-xs hover:shadow-xl hover:border-[#14213D] transition-all duration-300 overflow-hidden ${
                   idx === 4 ? 'md:col-span-2 lg:col-span-1' : ''
                 }`}
               >
                 <div>
                   {/* Article Thumbnail */}
-                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-neutral-100 border-b border-neutral-200">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-white border-b border-[#14213D]/10">
                     <Link href={blogUrl} className="block h-full w-full">
                       <img
                         src={img(blog.image)}
@@ -71,20 +71,20 @@ export function ProductRelatedBlogs({
                         className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                     </Link>
-                    <span className="absolute top-3 left-3 bg-black/80 backdrop-blur-xs text-white text-[11px] font-semibold px-2.5 py-1 rounded-sm uppercase tracking-wider">
+                    <span className="absolute top-3 left-3 bg-[#14213D]/90 backdrop-blur-xs text-[#DFFF4F] text-[11px] font-semibold px-2.5 py-1 rounded-sm uppercase tracking-wider">
                       {blog.category}
                     </span>
                   </div>
 
                   {/* Body Content */}
                   <div className="p-5 sm:p-6">
-                    <div className="flex items-center gap-3 text-xs text-neutral-400 mb-2 font-medium">
+                    <div className="flex items-center gap-3 text-xs text-[#14213D]/60 mb-2 font-medium">
                       <span>{blog.publishedAt}</span>
                       <span>•</span>
                       <span>{blog.readTime}</span>
                     </div>
 
-                    <h3 className="text-base sm:text-lg font-bold text-neutral-900 group-hover:text-[#9c0e0e] transition-colors line-clamp-2 leading-snug">
+                    <h3 className="text-base sm:text-lg font-bold text-[#14213D] group-hover:text-[#14213D]/80 transition-colors line-clamp-2 leading-snug">
                       <Link href={blogUrl} className="hover:underline">
                         {blog.title}
                       </Link>

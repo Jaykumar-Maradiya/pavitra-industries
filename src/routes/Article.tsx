@@ -29,21 +29,21 @@ export function Article({ article }: { article: ArticleData }) {
                 {block.items && (
                   <ul className="mt-6 space-y-3">
                     {block.items.map((item) => (
-                      <li key={item} className="flex gap-3 text-[15px] leading-7 text-[#5d5955]">
-                        <Check size={17} className="mt-1 shrink-0 text-[#9c0e0e]" />
+                      <li key={item} className="flex gap-3 text-[15px] leading-7 text-[#14213D]/80">
+                        <Check size={17} className="mt-1 shrink-0 text-[#14213D] bg-[#DFFF4F] rounded-full p-0.5" />
                         {item}
                       </li>
                     ))}
                   </ul>
                 )}
                 {block.specs && (
-                  <div className="mt-6 overflow-x-auto border border-[#e6ddd5]">
+                  <div className="mt-6 overflow-x-auto border border-[#14213D]/15">
                     <table className="w-full text-sm">
                       <tbody>
                         {block.specs.map(([key, value]) => (
-                          <tr key={key} className="border-b border-[#e6ddd5] last:border-0">
-                            <th className="bg-[#fbf4eb] px-4 py-3 text-left">{key}</th>
-                            <td className="px-4 py-3">{value}</td>
+                          <tr key={key} className="border-b border-[#14213D]/15 last:border-0">
+                            <th className="bg-[#F5F5F0] px-4 py-3 text-left text-[#14213D]">{key}</th>
+                            <td className="px-4 py-3 text-[#14213D]/85">{value}</td>
                           </tr>
                         ))}
                       </tbody>
