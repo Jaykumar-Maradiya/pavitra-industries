@@ -16,14 +16,14 @@ export function ContactHero() {
         >
           <Link
             href="/"
-            className="flex items-center gap-1.5 hover:text-[#CFE3F7] transition-colors"
+            className="flex items-center gap-1.5 hover:text-[#3DDC97] transition-colors"
             title="Home"
           >
             <Home size={16} />
             <span>Home</span>
           </Link>
           <ChevronRight size={14} className="text-[#FFFFFF]/40" />
-          <span className="text-[#CFE3F7]">Contact Us</span>
+          <span className="text-[#3DDC97]">Contact Us</span>
         </motion.div>
         <motion.h1
           className="mt-4 text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-tight text-[#FFFFFF]"

@@ -26,8 +26,8 @@ export function ProductRelatedBlogs({
         {/* Section Heading */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 pb-4 border-b border-[#1E293B]/15 gap-4">
           <div>
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-[#1E293B] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#CFE3F7] mb-2">
-              <BookOpen size={13} className="text-[#CFE3F7]" />
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-[#1E293B] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#3DDC97] mb-2">
+              <BookOpen size={13} className="text-[#3DDC97]" />
               <span>Engineering Guides & Resources</span>
             </div>
             <h2
@@ -57,7 +57,7 @@ export function ProductRelatedBlogs({
             return (
               <article
                 key={blog.slug}
-                className={`group flex flex-col justify-between rounded-lg border border-[#1E293B]/15 bg-[#FFFFFF] shadow-xs hover:shadow-xl hover:border-[#1E293B] transition-all duration-300 overflow-hidden ${
+                className={`group flex flex-col justify-between rounded-lg border border-[#1E293B]/15 bg-[#CFE3F7] shadow-xs hover:shadow-xl hover:border-[#1E293B] transition-all duration-300 overflow-hidden ${
                   idx === 4 ? 'md:col-span-2 lg:col-span-1' : ''
                 }`}
               >
@@ -71,7 +71,7 @@ export function ProductRelatedBlogs({
                         className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                     </Link>
-                    <span className="absolute top-3 left-3 bg-[#1E293B]/90 backdrop-blur-xs text-[#CFE3F7] text-[11px] font-semibold px-2.5 py-1 rounded-sm uppercase tracking-wider">
+                    <span className="absolute top-3 left-3 bg-[#1E293B]/90 backdrop-blur-xs text-[#3DDC97] text-[11px] font-semibold px-2.5 py-1 rounded-sm uppercase tracking-wider">
                       {blog.category}
                     </span>
                   </div>

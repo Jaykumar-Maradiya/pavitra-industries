@@ -80,19 +80,19 @@ export function AboutVideoStats() {
               type="button"
               onClick={() => setVideoOpen(true)}
               aria-label="Play Corporate Video"
-              className="group relative flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center rounded-full bg-[#CFE3F7] text-[#1E293B] shadow-[0_0_35px_rgba(207,227,247,0.45)] cursor-pointer"
+              className="group relative flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center rounded-full bg-[#3DDC97] text-[#1E293B] shadow-[0_0_35px_rgba(61,220,151,0.45)] cursor-pointer"
               whileHover={{ scale: 1.12 }}
               whileTap={{ scale: 0.94 }}
               transition={{ type: 'spring', stiffness: 350, damping: 20 }}
             >
-              <span className="absolute -inset-3 rounded-full border border-[#CFE3F7]/50 animate-ping pointer-events-none" />
-              <span className="absolute -inset-6 rounded-full border border-[#CFE3F7]/20 pointer-events-none" />
+              <span className="absolute -inset-3 rounded-full border border-[#3DDC97]/50 animate-ping pointer-events-none" />
+              <span className="absolute -inset-6 rounded-full border border-[#3DDC97]/20 pointer-events-none" />
               <Play size={32} className="ml-1 fill-[#1E293B] text-[#1E293B] group-hover:scale-110 transition-transform duration-200" />
             </motion.button>
           </div>
 
           <motion.p
-            className="text-xs sm:text-sm text-[#CFE3F7] uppercase tracking-widest font-semibold"
+            className="text-xs sm:text-sm text-[#3DDC97] uppercase tracking-widest font-semibold"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
@@ -107,7 +107,7 @@ export function AboutVideoStats() {
           {stats.map((st, index) => (
             <motion.div
               key={st.label}
-              className="text-center p-6 bg-[#0F172A] border border-[#FFFFFF]/15 rounded-md shadow-md hover:border-[#CFE3F7]/60 transition-colors duration-300"
+              className="text-center p-6 bg-[#0F172A] border border-[#FFFFFF]/15 rounded-md shadow-md hover:border-[#3DDC97]/60 transition-colors duration-300"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -118,7 +118,7 @@ export function AboutVideoStats() {
               }}
               whileHover={{ y: -4, transition: { duration: 0.2 } }}
             >
-              <div className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#CFE3F7] tracking-tight font-mono">
+              <div className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#3DDC97] tracking-tight font-mono">
                 <StatCounter
                   value={st.numericValue}
                   suffix={st.suffix}
@@ -148,7 +148,7 @@ export function AboutVideoStats() {
             onClick={() => setVideoOpen(false)}
           >
             <motion.div
-              className="relative w-full max-w-4xl bg-[#1E293B] rounded-lg overflow-hidden border border-[#CFE3F7]/30 shadow-2xl"
+              className="relative w-full max-w-4xl bg-[#1E293B] rounded-lg overflow-hidden border border-[#3DDC97]/30 shadow-2xl"
               initial={{ opacity: 0, scale: 0.92, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 10 }}
@@ -159,7 +159,7 @@ export function AboutVideoStats() {
                 type="button"
                 onClick={() => setVideoOpen(false)}
                 aria-label="Close video"
-                className="absolute top-3 right-3 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-[#FFFFFF]/20 text-[#FFFFFF] hover:bg-[#CFE3F7] hover:text-[#1E293B] transition-colors cursor-pointer"
+                className="absolute top-3 right-3 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-[#FFFFFF]/20 text-[#FFFFFF] hover:bg-[#3DDC97] hover:text-[#1E293B] transition-colors cursor-pointer"
               >
                 <X size={20} />
               </button>

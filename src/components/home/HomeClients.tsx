@@ -56,7 +56,7 @@ export function HomeClients() {
           transition={{ duration: 0.6, ease: 'easeOut' }}
         >
           <motion.p
-            className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#CFE3F7] mb-1.5"
+            className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#3DDC97] mb-1.5"
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -97,8 +97,8 @@ export function HomeClients() {
             type="button"
             onClick={prevSlide}
             aria-label="Previous client logos"
-            className="absolute -left-2 sm:-left-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#FFFFFF] text-[#1E293B] shadow-lg cursor-pointer"
-            whileHover={{ scale: 1.15, backgroundColor: '#CFE3F7', color: '#1E293B' }}
+            className="absolute -left-2 sm:-left-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#CFE3F7] text-[#1E293B] shadow-lg cursor-pointer"
+            whileHover={{ scale: 1.15, backgroundColor: '#3DDC97', color: '#1E293B' }}
             whileTap={{ scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 400, damping: 22 }}
           >
@@ -108,7 +108,7 @@ export function HomeClients() {
             type="button"
             onClick={nextSlide}
             aria-label="Next client logos"
-            className="absolute -right-2 sm:-right-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#CFE3F7] text-[#1E293B] shadow-lg cursor-pointer"
+            className="absolute -right-2 sm:-right-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#3DDC97] text-[#1E293B] shadow-lg cursor-pointer"
             whileHover={{ scale: 1.15, backgroundColor: '#FFFFFF', color: '#1E293B' }}
             whileTap={{ scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 400, damping: 22 }}

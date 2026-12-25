@@ -24,7 +24,7 @@ export function ContactInfo() {
         <div className="relative mt-8 pl-8 sm:pl-9 before:content-[''] before:absolute before:left-3 before:top-2 before:bottom-2 before:w-[3px] before:bg-[#1E293B] space-y-7">
           {/* Company Name */}
           <div className="relative">
-            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#CFE3F7] ring-4 ring-[#FFFFFF]" />
+            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
             <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#1E293B]">
               Company Name :
             </h3>
@@ -35,7 +35,7 @@ export function ContactInfo() {
 
           {/* Phone No */}
           <div className="relative">
-            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#CFE3F7] ring-4 ring-[#FFFFFF]" />
+            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
             <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#1E293B]">
               Phone No :
             </h3>
@@ -66,7 +66,7 @@ export function ContactInfo() {
 
           {/* Address */}
           <div className="relative">
-            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#CFE3F7] ring-4 ring-[#FFFFFF]" />
+            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
             <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#1E293B]">
               Address :
             </h3>
@@ -77,7 +77,7 @@ export function ContactInfo() {
 
           {/* Email ID */}
           <div className="relative">
-            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#CFE3F7] ring-4 ring-[#FFFFFF]" />
+            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
             <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#1E293B]">
               Email ID :
             </h3>

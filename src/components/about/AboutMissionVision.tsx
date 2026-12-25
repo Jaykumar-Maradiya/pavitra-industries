@@ -26,7 +26,7 @@ export function AboutMissionVision() {
   ];
 
   return (
-    <section className="bg-[#FFFFFF] py-16 sm:py-20 lg:py-24 border-b border-[#1E293B]/10">
+    <section className="bg-[#CFE3F7] py-16 sm:py-20 lg:py-24 border-b border-[#1E293B]/10">
       <div className="site-container">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
           {cards.map((card, index) => {
@@ -46,8 +46,8 @@ export function AboutMissionVision() {
                 whileHover={{ y: -6, transition: { duration: 0.25 } }}
               >
                 <div>
-                  <div className="inline-flex h-14 w-14 items-center justify-center rounded-md bg-[#1E293B] text-[#CFE3F7] mb-6 group-hover:scale-105 transition-transform duration-300">
-                    <Icon size={26} className="text-[#CFE3F7]" />
+                  <div className="inline-flex h-14 w-14 items-center justify-center rounded-md bg-[#1E293B] text-[#3DDC97] mb-6 group-hover:scale-105 transition-transform duration-300">
+                    <Icon size={26} className="text-[#3DDC97]" />
                   </div>
                   <h3 className="text-xl sm:text-2xl font-extrabold uppercase tracking-wide text-[#1E293B] mb-3">
                     {card.title}
@@ -56,7 +56,7 @@ export function AboutMissionVision() {
                     {card.description}
                   </p>
                 </div>
-                <div className="mt-6 h-1 w-12 bg-[#1E293B]/25 group-hover:w-full group-hover:bg-[#CFE3F7] transition-all duration-300" />
+                <div className="mt-6 h-1 w-12 bg-[#1E293B]/25 group-hover:w-full group-hover:bg-[#3DDC97] transition-all duration-300" />
               </motion.div>
             );
           })}

@@ -58,7 +58,7 @@ export function HomeSocialWall() {
   const displayImages = [...images, ...images];
 
   return (
-    <section className="bg-[#FFFFFF] py-20 md:py-28 border-t border-[#1E293B]/10 overflow-hidden">
+    <section className="bg-[#CFE3F7] py-20 md:py-28 border-t border-[#1E293B]/10 overflow-hidden">
       <div className="site-container">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-8">
           <motion.div
@@ -85,7 +85,7 @@ export function HomeSocialWall() {
               type="button"
               onClick={() => scroll('left')}
               aria-label="Scroll left"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#1E293B] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#CFE3F7] hover:text-[#1E293B] active:scale-95 cursor-pointer"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#1E293B] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#3DDC97] hover:text-[#1E293B] active:scale-95 cursor-pointer"
             >
               <ChevronLeft size={20} />
             </button>
@@ -93,7 +93,7 @@ export function HomeSocialWall() {
               type="button"
               onClick={() => scroll('right')}
               aria-label="Scroll right"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#1E293B] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#CFE3F7] hover:text-[#1E293B] active:scale-95 cursor-pointer"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#1E293B] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#3DDC97] hover:text-[#1E293B] active:scale-95 cursor-pointer"
             >
               <ChevronRight size={20} />
             </button>

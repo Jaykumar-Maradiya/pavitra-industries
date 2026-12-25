@@ -30,7 +30,7 @@ export function Article({ article }: { article: ArticleData }) {
                   <ul className="mt-6 space-y-3">
                     {block.items.map((item) => (
                       <li key={item} className="flex gap-3 text-[15px] leading-7 text-[#1E293B]/80">
-                        <Check size={17} className="mt-1 shrink-0 text-[#1E293B] bg-[#CFE3F7] rounded-full p-0.5" />
+                        <Check size={17} className="mt-1 shrink-0 text-[#1E293B] bg-[#3DDC97] rounded-full p-0.5" />
                         {item}
                       </li>
                     ))}
@@ -42,7 +42,7 @@ export function Article({ article }: { article: ArticleData }) {
                       <tbody>
                         {block.specs.map(([key, value]) => (
                           <tr key={key} className="border-b border-[#1E293B]/15 last:border-0">
-                            <th className="bg-[#FFFFFF] px-4 py-3 text-left text-[#1E293B]">{key}</th>
+                            <th className="bg-[#CFE3F7] px-4 py-3 text-left text-[#1E293B]">{key}</th>
                             <td className="px-4 py-3 text-[#1E293B]/85">{value}</td>
                           </tr>
                         ))}

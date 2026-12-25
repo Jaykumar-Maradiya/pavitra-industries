@@ -45,7 +45,7 @@ export function ProductFaqSection({
   return (
     <section
       id="product-faqs"
-      className="border-t border-[#1E293B]/15 bg-[#FFFFFF] py-14 sm:py-18 lg:py-20"
+      className="border-t border-[#1E293B]/15 bg-[#CFE3F7] py-14 sm:py-18 lg:py-20"
       aria-labelledby="product-faqs-heading"
     >
       <script
@@ -56,8 +56,8 @@ export function ProductFaqSection({
       <div className="site-container max-w-4xl">
         {/* Section Heading */}
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#1E293B] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#CFE3F7] mb-2">
-            <HelpCircle size={13} className="text-[#CFE3F7]" />
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#1E293B] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#3DDC97] mb-2">
+            <HelpCircle size={13} className="text-[#3DDC97]" />
             <span>Product FAQs</span>
           </div>
           <h2
@@ -81,7 +81,7 @@ export function ProductFaqSection({
             >
               <AccordionTrigger className="py-4 sm:py-5 text-left text-base sm:text-lg font-bold text-[#1E293B] hover:no-underline group">
                 <div className="flex items-start gap-3 pr-4 text-left">
-                  <span className="shrink-0 mt-0.5 flex h-6 w-6 items-center justify-center rounded-full bg-[#1E293B] text-xs font-extrabold text-[#CFE3F7]">
+                  <span className="shrink-0 mt-0.5 flex h-6 w-6 items-center justify-center rounded-full bg-[#1E293B] text-xs font-extrabold text-[#3DDC97]">
                     {idx + 1}
                   </span>
                   <span className="group-hover:text-[#1E293B]/80 transition-colors leading-snug">

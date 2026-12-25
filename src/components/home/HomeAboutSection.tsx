@@ -7,7 +7,7 @@ import { img } from '@/data/site-data';
 
 export function HomeAboutSection() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#FFFFFF]">
+    <section className="relative w-full overflow-hidden bg-[#CFE3F7]">
       {/* Background graphic using /images/source/2025-05--2-4.png */}
       <div
         className="hidden lg:block absolute inset-0 z-0 bg-cover bg-left bg-no-repeat"
@@ -90,7 +90,7 @@ export function HomeAboutSection() {
                   viewport={{ once: true }}
                   transition={{ duration: 0.4, delay: 0.2 + idx * 0.08 }}
                 >
-                  <Check className="shrink-0 text-[#1E293B] bg-[#CFE3F7] rounded-full p-0.5" size={16} />
+                  <Check className="shrink-0 text-[#1E293B] bg-[#3DDC97] rounded-full p-0.5" size={16} />
                   <span>{item}</span>
                 </motion.div>
               ))}
@@ -101,7 +101,7 @@ export function HomeAboutSection() {
               <Link
                 href="/about-us/"
                 data-testid="home-about-link"
-                className="group relative inline-flex items-center justify-center font-extrabold text-xs sm:text-sm md:text-base tracking-wide uppercase text-[#1E293B] hover:text-[#CFE3F7] px-7 sm:px-8 py-3.5 sm:py-4 transition-colors duration-300"
+                className="group relative inline-flex items-center justify-center font-extrabold text-xs sm:text-sm md:text-base tracking-wide uppercase text-[#1E293B] hover:text-[#3DDC97] px-7 sm:px-8 py-3.5 sm:py-4 transition-colors duration-300"
               >
                 {/* Skewed outline border box */}
                 <span

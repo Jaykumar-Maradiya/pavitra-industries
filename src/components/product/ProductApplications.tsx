@@ -50,14 +50,14 @@ export function ProductApplications({
             Our three-phase squirrel cage induction motors power heavy-duty applications across diverse industrial sectors:
           </p>
 
-          <div className="mt-6 rounded-lg border border-[#1E293B]/15 bg-[#FFFFFF] p-6 shadow-sm sm:p-8">
+          <div className="mt-6 rounded-lg border border-[#1E293B]/15 bg-[#CFE3F7] p-6 shadow-sm sm:p-8">
             <ul className="grid gap-4 sm:grid-cols-1">
               {applications.map((app) => (
                 <li
                   key={app}
                   className="flex items-start gap-3.5 border-b border-[#1E293B]/10 pb-3 text-sm font-medium text-[#1E293B] last:border-b-0 last:pb-0 sm:text-base"
                 >
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#1E293B] text-[#CFE3F7] shadow-sm">
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#1E293B] text-[#3DDC97] shadow-sm">
                     <ArrowRight className="h-3.5 w-3.5" />
                   </span>
                   <span className="pt-0.5 leading-snug">{app}</span>

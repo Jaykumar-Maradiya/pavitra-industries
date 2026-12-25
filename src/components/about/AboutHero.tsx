@@ -32,7 +32,7 @@ export function AboutHero() {
           initial={{ opacity: 0, scaleX: 0 }}
           animate={{ opacity: 1, scaleX: 1 }}
           transition={{ duration: 0.6, delay: 0.25, ease: 'easeOut' }}
-          className="mx-auto mt-4 h-1 w-20 bg-[#CFE3F7] rounded-full origin-center"
+          className="mx-auto mt-4 h-1 w-20 bg-[#3DDC97] rounded-full origin-center"
         />
       </div>
     </section>

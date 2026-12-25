@@ -18,7 +18,7 @@ export function AboutCertifications() {
   ];
 
   return (
-    <section className="bg-[#FFFFFF] py-16 sm:py-20 lg:py-24 border-b border-[#1E293B]/10 overflow-hidden">
+    <section className="bg-[#CFE3F7] py-16 sm:py-20 lg:py-24 border-b border-[#1E293B]/10 overflow-hidden">
       <div className="site-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Left Column: Heading, description, certification badges, and checklist */}
@@ -84,7 +84,7 @@ export function AboutCertifications() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: 0.3 }}
               >
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#1E293B] text-[#CFE3F7] shrink-0">
+                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#1E293B] text-[#3DDC97] shrink-0">
                   <Check size={14} />
                 </span>
                 <span>Export Ready</span>
@@ -96,7 +96,7 @@ export function AboutCertifications() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: 0.4 }}
               >
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#1E293B] text-[#CFE3F7] shrink-0">
+                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#1E293B] text-[#3DDC97] shrink-0">
                   <Check size={14} />
                 </span>
                 <span>Overload & Voltage Compatibility</span>

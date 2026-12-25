@@ -161,7 +161,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
           {/* 2. Article Hero Banner */}
           <section className="site-container max-w-4xl pt-10 sm:pt-14 pb-8">
             <div className="flex flex-wrap items-center gap-3 text-xs mb-4">
-              <span className="inline-flex items-center gap-1 rounded-full bg-[#1E293B] px-3 py-1 font-semibold uppercase tracking-wider text-[#CFE3F7]">
+              <span className="inline-flex items-center gap-1 rounded-full bg-[#1E293B] px-3 py-1 font-semibold uppercase tracking-wider text-[#3DDC97]">
                 <Tag size={12} />
                 {post.category}
               </span>
@@ -246,7 +246,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                       )}
 
                       {block.callout && (
-                        <div className="my-5 rounded-lg border-l-4 border-[#1E293B] bg-[#CFE3F7]/25 p-4 text-sm text-[#1E293B] font-medium leading-relaxed">
+                        <div className="my-5 rounded-lg border-l-4 border-[#1E293B] bg-[#3DDC97]/25 p-4 text-sm text-[#1E293B] font-medium leading-relaxed">
                           {block.callout}
                         </div>
                       )}
@@ -261,7 +261,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                         <ul className="mt-5 space-y-2.5">
                           {block.items.map((item, iIdx) => (
                             <li key={iIdx} className="flex items-start gap-2.5 text-sm sm:text-base text-neutral-700 leading-relaxed">
-                              <Check size={18} className="mt-0.5 shrink-0 text-[#1E293B] bg-[#CFE3F7] rounded-full p-0.5" />
+                              <Check size={18} className="mt-0.5 shrink-0 text-[#1E293B] bg-[#3DDC97] rounded-full p-0.5" />
                               <span>{item}</span>
                             </li>
                           ))}
@@ -348,7 +348,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                 )}
 
                 {/* Factory Manufacturer Info Card */}
-                <div className="rounded-lg border border-[#1E293B]/15 bg-[#FFFFFF] p-5 shadow-xs">
+                <div className="rounded-lg border border-[#1E293B]/15 bg-[#CFE3F7] p-5 shadow-xs">
                   <span className="text-[11px] font-bold uppercase tracking-wider text-[#1E293B]/75">
                     About Pavitra Industries
                   </span>
@@ -361,7 +361,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                   <div className="mt-4 pt-3 border-t border-[#1E293B]/10 flex flex-col gap-2">
                     <Link
                       href="/contact-us/"
-                      className="inline-flex items-center justify-center rounded bg-[#1E293B] py-2 text-xs font-bold uppercase tracking-wider text-[#CFE3F7] hover:bg-[#CFE3F7] hover:text-[#1E293B] transition-colors"
+                      className="inline-flex items-center justify-center rounded bg-[#1E293B] py-2 text-xs font-bold uppercase tracking-wider text-[#3DDC97] hover:bg-[#3DDC97] hover:text-[#1E293B] transition-colors"
                     >
                       Request Quotation
                     </Link>
@@ -382,8 +382,8 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
             <section id="frequently-asked-questions" className="border-t border-neutral-200 bg-neutral-50/70 py-14 sm:py-18">
               <div className="site-container max-w-4xl">
                 <div className="text-center mb-8">
-                  <div className="inline-flex items-center gap-1.5 rounded-full bg-[#1E293B] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#CFE3F7] mb-2">
-                    <HelpCircle size={13} className="text-[#CFE3F7]" />
+                  <div className="inline-flex items-center gap-1.5 rounded-full bg-[#1E293B] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#3DDC97] mb-2">
+                    <HelpCircle size={13} className="text-[#3DDC97]" />
                     <span>Frequently Asked Questions</span>
                   </div>
                   <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-900">
@@ -487,7 +487,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
           {/* 6. Direct Enquiry CTA Banner */}
           <section className="bg-[#1E293B] text-[#FFFFFF] py-12 sm:py-16">
             <div className="site-container max-w-4xl text-center">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#CFE3F7]">
+              <span className="text-xs font-bold uppercase tracking-widest text-[#3DDC97]">
                 Industrial Motor Quotation & Technical Support
               </span>
               <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#FFFFFF]">
@@ -499,13 +499,13 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
               <div className="mt-6 flex flex-wrap justify-center gap-3">
                 <Link
                   href="/contact-us/"
-                  className="rounded-md bg-[#CFE3F7] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#1E293B] hover:bg-[#FFFFFF] transition-colors shadow-sm"
+                  className="rounded-md bg-[#3DDC97] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#1E293B] hover:bg-[#CFE3F7] transition-colors shadow-sm"
                 >
                   Send Technical Enquiry
                 </Link>
                 <a
                   href="tel:+919724925394"
-                  className="rounded-md border border-[#FFFFFF]/30 bg-[#FFFFFF]/10 px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#FFFFFF]/20 hover:border-[#CFE3F7] transition-colors"
+                  className="rounded-md border border-[#FFFFFF]/30 bg-[#FFFFFF]/10 px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#FFFFFF]/20 hover:border-[#3DDC97] transition-colors"
                 >
                   Call +91 97249 25394
                 </a>

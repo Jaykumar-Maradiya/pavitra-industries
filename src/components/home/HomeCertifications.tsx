@@ -6,7 +6,7 @@ import { img } from '@/data/site-data';
 
 export function HomeCertifications() {
   return (
-    <section className="bg-[#FFFFFF] py-20 md:py-24 border-t border-[#1E293B]/10 overflow-hidden">
+    <section className="bg-[#CFE3F7] py-20 md:py-24 border-t border-[#1E293B]/10 overflow-hidden">
       <div className="site-container grid gap-10 md:grid-cols-[.8fr_1.2fr] md:items-center">
         <motion.div
           initial={{ opacity: 0, x: -30 }}
@@ -21,10 +21,10 @@ export function HomeCertifications() {
           </p>
           <div className="mt-7 flex flex-wrap gap-3 text-sm font-semibold">
             <span className="inline-flex items-center gap-2 border border-[#1E293B]/25 bg-white px-4 py-2.5 rounded text-xs sm:text-sm text-[#1E293B]">
-              <Check size={15} className="text-[#1E293B] bg-[#CFE3F7] rounded-full p-0.5" /> Export Ready
+              <Check size={15} className="text-[#1E293B] bg-[#3DDC97] rounded-full p-0.5" /> Export Ready
             </span>
             <span className="inline-flex items-center gap-2 border border-[#1E293B]/25 bg-white px-4 py-2.5 rounded text-xs sm:text-sm text-[#1E293B]">
-              <Check size={15} className="text-[#1E293B] bg-[#CFE3F7] rounded-full p-0.5" /> Overload & Voltage Compatibility
+              <Check size={15} className="text-[#1E293B] bg-[#3DDC97] rounded-full p-0.5" /> Overload & Voltage Compatibility
             </span>
           </div>
         </motion.div>

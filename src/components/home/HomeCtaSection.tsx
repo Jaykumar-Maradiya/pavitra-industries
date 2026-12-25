@@ -14,7 +14,7 @@ export function HomeCtaSection() {
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
         >
-          <p className="section-kicker !text-[#CFE3F7]">Need help selecting the right motor?</p>
+          <p className="section-kicker !text-[#3DDC97]">Need help selecting the right motor?</p>
           <h2 className="mt-3 font-serif text-3xl font-semibold md:text-4xl text-[#FFFFFF]">
             Tell us what your application needs.
           </h2>
@@ -28,7 +28,7 @@ export function HomeCtaSection() {
           <Link
             href="/contact-us/"
             data-testid="home-contact-cta"
-            className="button-light !border-[#CFE3F7] !bg-[#CFE3F7] !text-[#1E293B] hover:!bg-[#FFFFFF] hover:!border-[#FFFFFF] transition-colors"
+            className="button-light !border-[#3DDC97] !bg-[#3DDC97] !text-[#1E293B] hover:!bg-[#CFE3F7] hover:!border-[#FFFFFF] transition-colors"
           >
             Contact Pavitra <ArrowRight size={16} />
           </Link>

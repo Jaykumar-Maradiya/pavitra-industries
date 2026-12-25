@@ -76,7 +76,7 @@ export function HomeTechSection() {
           {techFeatures.map(({ title, text, Icon, tag }, index) => (
             <motion.div
               key={title}
-              className="group relative rounded-2xl border border-[#1E293B]/15 bg-[#FFFFFF] p-7 hover:border-[#1E293B] hover:bg-[#1E293B] hover:text-[#FFFFFF] transition-colors duration-400 cursor-pointer flex flex-col justify-between overflow-hidden shadow-xs hover:shadow-2xl"
+              className="group relative rounded-2xl border border-[#1E293B]/15 bg-[#CFE3F7] p-7 hover:border-[#1E293B] hover:bg-[#1E293B] hover:text-[#FFFFFF] transition-colors duration-400 cursor-pointer flex flex-col justify-between overflow-hidden shadow-xs hover:shadow-2xl"
               initial={{ opacity: 0, y: 35 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
@@ -90,13 +90,13 @@ export function HomeTechSection() {
               {/* Top Row: Icon and Step Number */}
               <div>
                 <div className="flex items-center justify-between mb-7">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#1E293B] shadow-xs border border-[#1E293B]/15 group-hover:bg-[#CFE3F7] group-hover:text-[#1E293B] group-hover:border-[#CFE3F7] transition-colors duration-300">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#1E293B] shadow-xs border border-[#1E293B]/15 group-hover:bg-[#3DDC97] group-hover:text-[#1E293B] group-hover:border-[#3DDC97] transition-colors duration-300">
                     <Icon
                       size={24}
                       className="transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"
                     />
                   </div>
-                  <span className="font-mono text-xs font-bold text-[#1E293B]/40 group-hover:text-[#CFE3F7] transition-colors">
+                  <span className="font-mono text-xs font-bold text-[#1E293B]/40 group-hover:text-[#3DDC97] transition-colors">
                     {tag}
                   </span>
                 </div>
@@ -110,7 +110,7 @@ export function HomeTechSection() {
               </div>
 
               {/* Bottom Subtle Indicator Arrow */}
-              <div className="mt-8 pt-4 border-t border-[#1E293B]/10 group-hover:border-[#FFFFFF]/15 flex items-center justify-between text-xs font-semibold text-[#1E293B]/60 group-hover:text-[#CFE3F7] transition-colors duration-300">
+              <div className="mt-8 pt-4 border-t border-[#1E293B]/10 group-hover:border-[#FFFFFF]/15 flex items-center justify-between text-xs font-semibold text-[#1E293B]/60 group-hover:text-[#3DDC97] transition-colors duration-300">
                 <span className="uppercase tracking-wider text-[11px]">Certified R&D</span>
                 <ArrowRight
                   size={15}

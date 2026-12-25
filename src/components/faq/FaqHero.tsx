@@ -24,18 +24,18 @@ export function FaqHero() {
       <div className="site-container relative z-10 py-16 sm:py-20 text-center">
         {/* Breadcrumb Navigation */}
         <nav aria-label="Breadcrumb" className="flex items-center justify-center gap-2 text-xs sm:text-sm text-[#FFFFFF]/75 mb-4">
-          <Link href="/" className="hover:text-[#CFE3F7] transition-colors">Home</Link>
+          <Link href="/" className="hover:text-[#3DDC97] transition-colors">Home</Link>
           <ChevronRight size={14} className="text-[#FFFFFF]/50" />
-          <span className="text-[#CFE3F7] font-medium">FAQs</span>
+          <span className="text-[#3DDC97] font-medium">FAQs</span>
         </nav>
 
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
-          className="inline-flex items-center gap-2 rounded-full bg-[#FFFFFF]/10 px-3.5 py-1 text-xs font-semibold tracking-wider uppercase text-[#FFFFFF] mb-3 border border-[#CFE3F7]/30"
+          className="inline-flex items-center gap-2 rounded-full bg-[#FFFFFF]/10 px-3.5 py-1 text-xs font-semibold tracking-wider uppercase text-[#FFFFFF] mb-3 border border-[#3DDC97]/30"
         >
-          <HelpCircle size={14} className="text-[#CFE3F7]" />
+          <HelpCircle size={14} className="text-[#3DDC97]" />
           <span>Knowledge & Technical Support Hub</span>
         </motion.div>
 

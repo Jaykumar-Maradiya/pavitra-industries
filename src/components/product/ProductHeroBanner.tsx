@@ -32,7 +32,7 @@ export function ProductHeroBanner({
       {/* Floating Bottom-Left Card */}
       <div className="site-container relative flex h-full min-h-[340px] items-end pb-0 sm:min-h-[400px] md:min-h-[460px] lg:min-h-[500px]">
         <motion.div
-          className="w-full max-w-[340px] rounded-t-[20px] bg-[#FFFFFF] border-t-4 border-[#CFE3F7] p-5 shadow-lg sm:p-6 md:max-w-[360px]"
+          className="w-full max-w-[340px] rounded-t-[20px] bg-[#CFE3F7] border-t-4 border-[#3DDC97] p-5 shadow-lg sm:p-6 md:max-w-[360px]"
           initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1, ease: 'easeOut' }}

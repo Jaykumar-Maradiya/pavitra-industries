@@ -61,7 +61,7 @@ export function Footer() {
                 onClick={() => toggleSection('products')}
                 className="w-full flex items-center justify-between text-left lg:pointer-events-none pb-2 lg:pb-0"
               >
-                <h3 className="text-[15px] font-bold tracking-wider text-[#CFE3F7] uppercase">
+                <h3 className="text-[15px] font-bold tracking-wider text-[#3DDC97] uppercase">
                   Our Products
                 </h3>
                 <FaChevronDown
@@ -78,7 +78,7 @@ export function Footer() {
                   <li key={item.slug}>
                     <Link
                       href={item.slug === 'all-products' ? '/#products' : `/${item.slug}/`}
-                      className={`hover:text-[#CFE3F7] transition-colors duration-200 block ${idx === productList.length - 1 ? 'font-bold text-[#CFE3F7] pt-1' : ''
+                      className={`hover:text-[#3DDC97] transition-colors duration-200 block ${idx === productList.length - 1 ? 'font-bold text-[#3DDC97] pt-1' : ''
                         }`}
                     >
                       {item.title}
@@ -95,7 +95,7 @@ export function Footer() {
                 onClick={() => toggleSection('links')}
                 className="w-full flex items-center justify-between text-left lg:pointer-events-none pb-2 lg:pb-0"
               >
-                <h3 className="text-[15px] font-bold tracking-wider text-[#CFE3F7] uppercase">
+                <h3 className="text-[15px] font-bold tracking-wider text-[#3DDC97] uppercase">
                   Quick Links
                 </h3>
                 <FaChevronDown
@@ -200,7 +200,7 @@ export function Footer() {
                   onClick={() => toggleSection('office')}
                   className="w-full flex items-center justify-between text-left lg:pointer-events-none pb-2 lg:pb-0"
                 >
-                  <h3 className="text-[15px] font-bold tracking-wider text-[#CFE3F7] uppercase">
+                  <h3 className="text-[15px] font-bold tracking-wider text-[#3DDC97] uppercase">
                     PAVITRA INDUSTRIES, HEAD OFFICE
                   </h3>
                   <FaChevronDown
@@ -214,7 +214,7 @@ export function Footer() {
                     }`}
                 >
                   <div className="flex gap-2.5 text-[13px] text-[#FFFFFF]/80 leading-relaxed">
-                    <FaMapMarkerAlt className="shrink-0 text-[#CFE3F7] mt-1 text-sm" />
+                    <FaMapMarkerAlt className="shrink-0 text-[#3DDC97] mt-1 text-sm" />
                     <div>
                       <strong className="text-[#FFFFFF] block font-semibold mb-0.5">Address:</strong>
                       {locations.headOffice.address}
@@ -223,7 +223,7 @@ export function Footer() {
                           href={locations.headOffice.mapUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 text-xs text-[#CFE3F7] hover:text-[#FFFFFF] hover:underline transition-colors font-medium"
+                          className="inline-flex items-center gap-1.5 text-xs text-[#3DDC97] hover:text-[#FFFFFF] hover:underline transition-colors font-medium"
                           title="Open Head Office location in Google Maps"
                         >
                           <FaMapMarkerAlt className="text-[11px]" />
@@ -240,7 +240,7 @@ export function Footer() {
                       rel="noopener noreferrer"
                       title="Scan with phone or click to open Head Office on Google Maps"
                       aria-label="Head Office Location Google Maps QR Code - Click or Scan"
-                      className="group/qr block bg-[#FFFFFF] p-2 rounded-lg shadow-md hover:shadow-xl transition-all duration-200 border-2 border-transparent hover:border-[#CFE3F7] focus:outline-none focus:ring-2 focus:ring-[#CFE3F7] text-center"
+                      className="group/qr block bg-[#CFE3F7] p-2 rounded-lg shadow-md hover:shadow-xl transition-all duration-200 border-2 border-transparent hover:border-[#3DDC97] focus:outline-none focus:ring-2 focus:ring-[#3DDC97] text-center"
                     >
                       <img
                         src={locations.headOffice.qrSvg}
@@ -264,7 +264,7 @@ export function Footer() {
                   onClick={() => toggleSection('factory')}
                   className="w-full flex items-center justify-between text-left lg:pointer-events-none pb-2 lg:pb-0"
                 >
-                  <h3 className="text-[15px] font-bold tracking-wider text-[#CFE3F7] uppercase">
+                  <h3 className="text-[15px] font-bold tracking-wider text-[#3DDC97] uppercase">
                     PAVITRA INDUSTRIES, WORKS & FACTORY
                   </h3>
                   <FaChevronDown
@@ -278,7 +278,7 @@ export function Footer() {
                     }`}
                 >
                   <div className="flex gap-2.5 text-[13px] text-[#FFFFFF]/80 leading-relaxed">
-                    <FaMapMarkerAlt className="shrink-0 text-[#CFE3F7] mt-1 text-sm" />
+                    <FaMapMarkerAlt className="shrink-0 text-[#3DDC97] mt-1 text-sm" />
                     <div>
                       <strong className="text-[#FFFFFF] block font-semibold mb-0.5">Address:</strong>
                       {locations.works.address}
@@ -287,7 +287,7 @@ export function Footer() {
                           href={locations.works.mapUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 text-xs text-[#CFE3F7] hover:text-[#FFFFFF] hover:underline transition-colors font-medium"
+                          className="inline-flex items-center gap-1.5 text-xs text-[#3DDC97] hover:text-[#FFFFFF] hover:underline transition-colors font-medium"
                           title="Open Works & Factory location in Google Maps"
                         >
                           <FaMapMarkerAlt className="text-[11px]" />
@@ -304,7 +304,7 @@ export function Footer() {
                       rel="noopener noreferrer"
                       title="Scan with phone or click to open Works & Factory on Google Maps"
                       aria-label="Works & Factory Location Google Maps QR Code - Click or Scan"
-                      className="group/qr block bg-[#FFFFFF] p-2 rounded-lg shadow-md hover:shadow-xl transition-all duration-200 border-2 border-transparent hover:border-[#CFE3F7] focus:outline-none focus:ring-2 focus:ring-[#CFE3F7] text-center"
+                      className="group/qr block bg-[#CFE3F7] p-2 rounded-lg shadow-md hover:shadow-xl transition-all duration-200 border-2 border-transparent hover:border-[#3DDC97] focus:outline-none focus:ring-2 focus:ring-[#3DDC97] text-center"
                     >
                       <img
                         src={locations.works.qrSvg}
@@ -327,7 +327,7 @@ export function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pt-8 items-start">
             {/* Follow Us On (md: 6 cols / lg: 7 cols) */}
             <div className="md:col-span-6 lg:col-span-7">
-              <h4 className="text-[14px] font-bold tracking-wider text-[#CFE3F7] uppercase mb-3">
+              <h4 className="text-[14px] font-bold tracking-wider text-[#3DDC97] uppercase mb-3">
                 Follow Us On
               </h4>
               <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
@@ -337,7 +337,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Facebook"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#CFE3F7] hover:text-[#1E293B] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#3DDC97] hover:text-[#1E293B] transition-all duration-300"
                 >
                   <FaFacebookF size={15} />
                 </a>
@@ -348,7 +348,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="X (formerly Twitter)"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#CFE3F7] hover:text-[#1E293B] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#3DDC97] hover:text-[#1E293B] transition-all duration-300"
                 >
                   <FaXTwitter size={15} />
                 </a>
@@ -359,7 +359,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="YouTube"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#CFE3F7] hover:text-[#1E293B] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#3DDC97] hover:text-[#1E293B] transition-all duration-300"
                 >
                   <FaYoutube size={16} />
                 </a>
@@ -370,7 +370,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Instagram"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#CFE3F7] hover:text-[#1E293B] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#3DDC97] hover:text-[#1E293B] transition-all duration-300"
                 >
                   <FaInstagram size={16} />
                 </a>
@@ -381,7 +381,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="LinkedIn"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#CFE3F7] hover:text-[#1E293B] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#3DDC97] hover:text-[#1E293B] transition-all duration-300"
                 >
                   <FaLinkedinIn size={15} />
                 </a>
@@ -392,7 +392,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="RSS Feed"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#CFE3F7] hover:text-[#1E293B] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/10 text-[#FFFFFF] hover:bg-[#3DDC97] hover:text-[#1E293B] transition-all duration-300"
                 >
                   <FaRss size={14} />
                 </a>
@@ -401,7 +401,7 @@ export function Footer() {
 
             {/* Our Contact (md: 6 cols / lg: 5 cols) */}
             <div className="md:col-span-6 lg:col-span-5">
-              <h4 className="text-[14px] font-bold tracking-wider text-[#CFE3F7] uppercase mb-3">
+              <h4 className="text-[14px] font-bold tracking-wider text-[#3DDC97] uppercase mb-3">
                 Our Contact
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-[13px]">
@@ -409,16 +409,16 @@ export function Footer() {
                 <div>
                   <a
                     href="tel:+919724925394"
-                    className="flex items-center gap-2 text-[#FFFFFF] font-bold hover:text-[#CFE3F7] transition-colors"
+                    className="flex items-center gap-2 text-[#FFFFFF] font-bold hover:text-[#3DDC97] transition-colors"
                   >
-                    <FaPhoneAlt className="text-[#CFE3F7] text-xs shrink-0" />
+                    <FaPhoneAlt className="text-[#3DDC97] text-xs shrink-0" />
                     <span>+91 97249 25394</span>
                   </a>
                   <a
                     href="tel:+919904860464"
-                    className="flex items-center gap-2 text-[#FFFFFF] font-bold hover:text-[#CFE3F7] transition-colors mt-1.5"
+                    className="flex items-center gap-2 text-[#FFFFFF] font-bold hover:text-[#3DDC97] transition-colors mt-1.5"
                   >
-                    <FaPhoneAlt className="text-[#CFE3F7] text-xs shrink-0" />
+                    <FaPhoneAlt className="text-[#3DDC97] text-xs shrink-0" />
                     <span>+91 99048 60464</span>
                   </a>
                 </div>
@@ -427,16 +427,16 @@ export function Footer() {
                 <div>
                   <a
                     href={`mailto:${email}`}
-                    className="flex items-center gap-2 text-[#FFFFFF] font-bold hover:text-[#CFE3F7] transition-colors"
+                    className="flex items-center gap-2 text-[#FFFFFF] font-bold hover:text-[#3DDC97] transition-colors"
                   >
-                    <FaEnvelope className="text-[#CFE3F7] text-xs shrink-0" />
+                    <FaEnvelope className="text-[#3DDC97] text-xs shrink-0" />
                     <span className="truncate">{email}</span>
                   </a>
                   <a
                     href="tel:+919724925394"
-                    className="flex items-center gap-2 text-[#FFFFFF] font-bold hover:text-[#CFE3F7] transition-colors mt-1.5"
+                    className="flex items-center gap-2 text-[#FFFFFF] font-bold hover:text-[#3DDC97] transition-colors mt-1.5"
                   >
-                    <FaFax className="text-[#CFE3F7] text-xs shrink-0" />
+                    <FaFax className="text-[#3DDC97] text-xs shrink-0" />
                     <span>+91 97249 25394</span>
                   </a>
                 </div>
@@ -446,7 +446,7 @@ export function Footer() {
 
           {/* SEO Focus Keywords & Manufacturing Range Index */}
           <div className="pt-8 pb-4 border-t border-[#FFFFFF]/15 text-[#FFFFFF]/80">
-            <h4 className="text-xs uppercase tracking-wider font-bold text-[#CFE3F7] mb-3">
+            <h4 className="text-xs uppercase tracking-wider font-bold text-[#3DDC97] mb-3">
               Leading Electric Motor & Vibratory Motor Manufacturer in India:
             </h4>
             <div className="flex flex-wrap gap-2 text-[12px] leading-relaxed text-[#FFFFFF]/70">
@@ -502,7 +502,7 @@ export function Footer() {
               <img
                 src={img('2025-05--pavitra-logo.png')}
                 alt="Pavitra Industries"
-                className="h-9 w-auto bg-[#FFFFFF] rounded px-2 py-0.5 object-contain"
+                className="h-9 w-auto bg-[#CFE3F7] rounded px-2 py-0.5 object-contain"
               />
             </Link>
             <div>
@@ -512,10 +512,10 @@ export function Footer() {
           </div>
 
           <div className="flex items-center gap-4">
-            <span className="px-2.5 py-1 rounded bg-[#1E293B] border border-[#CFE3F7]/30 text-[11px] font-semibold tracking-wider text-[#CFE3F7]">
+            <span className="px-2.5 py-1 rounded bg-[#1E293B] border border-[#3DDC97]/30 text-[11px] font-semibold tracking-wider text-[#3DDC97]">
               ISO 9001:2015 CERTIFIED
             </span>
-            <span className="px-2.5 py-1 rounded bg-[#1E293B] border border-[#CFE3F7]/30 text-[11px] font-semibold tracking-wider text-[#CFE3F7]">
+            <span className="px-2.5 py-1 rounded bg-[#1E293B] border border-[#3DDC97]/30 text-[11px] font-semibold tracking-wider text-[#3DDC97]">
               CE COMPLIANT
             </span>
           </div>

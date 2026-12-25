@@ -78,40 +78,40 @@
   --elevate-1: rgba(0, 0, 0, 0.03);
   --elevate-2: rgba(0, 0, 0, 0.08);
 
-  --background: 0 0% 100%;
+  --background: 210 71% 89%;
   --foreground: 217 33% 17%;
-  --border: 214 25% 88%;
+  --border: 214 30% 78%;
   --card: 0 0% 100%;
   --card-foreground: 217 33% 17%;
-  --card-border: 214 25% 88%;
+  --card-border: 214 30% 82%;
   --sidebar: 217 33% 17%;
   --sidebar-foreground: 0 0% 100%;
   --sidebar-border: 217 28% 25%;
-  --sidebar-primary: 210 71% 89%;
+  --sidebar-primary: 154 69% 55%;
   --sidebar-primary-foreground: 217 33% 17%;
-  --sidebar-accent: 149 38% 82%;
-  --sidebar-accent-foreground: 217 33% 17%;
-  --sidebar-ring: 149 38% 82%;
+  --sidebar-accent: 217 30% 24%;
+  --sidebar-accent-foreground: 0 0% 100%;
+  --sidebar-ring: 154 69% 55%;
   --popover: 0 0% 100%;
   --popover-foreground: 217 33% 17%;
-  --popover-border: 214 25% 88%;
-  --primary: 210 71% 89%;
-  --primary-foreground: 217 33% 17%;
-  --secondary: 149 38% 82%;
+  --popover-border: 214 30% 82%;
+  --primary: 217 33% 17%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 71% 89%;
   --secondary-foreground: 217 33% 17%;
-  --muted: 210 30% 96%;
-  --muted-foreground: 215 20% 42%;
-  --accent: 149 38% 82%;
+  --muted: 210 50% 84%;
+  --muted-foreground: 215 25% 35%;
+  --accent: 154 69% 55%;
   --accent-foreground: 217 33% 17%;
   --destructive: 0 72% 47%;
   --destructive-foreground: 0 0% 100%;
-  --input: 214 25% 85%;
-  --ring: 210 71% 89%;
+  --input: 214 30% 80%;
+  --ring: 154 69% 55%;
   --chart-1: 210 71% 89%;
-  --chart-2: 149 38% 82%;
-  --chart-3: 217 33% 17%;
-  --chart-4: 210 50% 78%;
-  --chart-5: 149 30% 70%;
+  --chart-2: 0 0% 100%;
+  --chart-3: 154 69% 55%;
+  --chart-4: 217 33% 17%;
+  --chart-5: 154 55% 42%;
 
   --app-font-sans: 'Lato', sans-serif;
   --app-font-serif: 'Lato', sans-serif;
@@ -204,33 +204,33 @@
   --sidebar: 222 47% 11%;
   --sidebar-foreground: 0 0% 100%;
   --sidebar-border: 217 28% 24%;
-  --sidebar-primary: 210 71% 89%;
+  --sidebar-primary: 154 69% 55%;
   --sidebar-primary-foreground: 217 33% 17%;
-  --sidebar-accent: 149 38% 82%;
-  --sidebar-accent-foreground: 217 33% 17%;
-  --sidebar-ring: 149 38% 82%;
+  --sidebar-accent: 217 30% 24%;
+  --sidebar-accent-foreground: 0 0% 100%;
+  --sidebar-ring: 154 69% 55%;
   --popover: 217 30% 20%;
   --popover-foreground: 0 0% 100%;
   --popover-border: 217 28% 26%;
-  --primary: 210 71% 89%;
+  --primary: 154 69% 55%;
   --primary-foreground: 217 33% 17%;
-  --secondary: 149 38% 82%;
+  --secondary: 210 71% 89%;
   --secondary-foreground: 217 33% 17%;
   --muted: 217 28% 24%;
   --muted-foreground: 210 20% 80%;
-  --accent: 149 38% 82%;
+  --accent: 154 69% 55%;
   --accent-foreground: 217 33% 17%;
   --destructive: 0 72% 47%;
   --destructive-foreground: 0 0% 100%;
 
   /* Used as the border around inputs. Dark mode: Should be a border that is light enough to have high contrast when rendered on a --card background. More contrast than standard --border */
   --input: 217 26% 32%;
-  --ring: 210 71% 89%;
-  --chart-1: 210 71% 89%;
-  --chart-2: 149 38% 82%;
+  --ring: 154 69% 55%;
+  --chart-1: 154 69% 55%;
+  --chart-2: 210 71% 89%;
   --chart-3: 0 0% 100%;
-  --chart-4: 210 50% 78%;
-  --chart-5: 149 30% 70%;
+  --chart-4: 154 55% 42%;
+  --chart-5: 210 50% 78%;
 
   --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
   --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
@@ -280,25 +280,25 @@ body { overflow-x: clip; }
 .section-title { margin-top: 1rem; font-family: var(--app-font-serif); font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 600; line-height: 1.08; letter-spacing: -.04em; color: #1E293B; }
 .body-copy { color: #334155; font-size: .95rem; line-height: 1.9; }
 .button-primary, .button-light, .button-ghost, .link-arrow { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; font-size: .78rem; font-weight: 700; letter-spacing: .04em; transition: transform .2s ease, background-color .2s ease, color .2s ease, border-color .2s ease; }
-.button-primary { background: #CFE3F7; color: #1E293B; padding: .9rem 1.25rem; }
-.button-primary:hover { transform: translateY(-2px); background: #C1E2D1; color: #1E293B; }
-.button-light { background: #FFFFFF; color: #1E293B; border: 1px solid #CFE3F7; padding: .95rem 1.3rem; }
-.button-light:hover { transform: translateY(-2px); background: #C1E2D1; color: #1E293B; border-color: #C1E2D1; }
+.button-primary { background: #1E293B; color: #FFFFFF; padding: .9rem 1.25rem; }
+.button-primary:hover { transform: translateY(-2px); background: #3DDC97; color: #1E293B; }
+.button-light { background: #FFFFFF; color: #1E293B; border: 1px solid #1E293B; padding: .95rem 1.3rem; }
+.button-light:hover { transform: translateY(-2px); background: #3DDC97; color: #1E293B; border-color: #3DDC97; }
 .button-ghost { border: 1px solid rgba(255,255,255,.45); color: #FFFFFF; padding: .85rem 1.25rem; }
-.button-ghost:hover { border-color: #C1E2D1; color: #C1E2D1; background: rgba(193,226,209,.12); transform: translateY(-2px); }
-.link-arrow { color: #1E293B; border-bottom: 1px solid #CFE3F7; padding-bottom: .35rem; }
-.link-arrow:hover { color: #1E293B; border-color: #C1E2D1; }
-.product-card { display: block; overflow: hidden; border: 1px solid rgba(30,41,59,.12); background: #FFFFFF; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
-.product-card:hover { transform: translateY(-6px); border-color: #CFE3F7; box-shadow: 0 18px 32px -18px rgba(30,41,59,.18); }
+.button-ghost:hover { border-color: #3DDC97; color: #3DDC97; background: rgba(61,220,151,.12); transform: translateY(-2px); }
+.link-arrow { color: #1E293B; border-bottom: 1px solid rgba(30,41,59,.45); padding-bottom: .35rem; }
+.link-arrow:hover { color: #1E293B; border-color: #3DDC97; }
+.product-card { display: block; overflow: hidden; border: 1px solid rgba(30,41,59,.14); background: #FFFFFF; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.product-card:hover { transform: translateY(-6px); border-color: #3DDC97; box-shadow: 0 18px 32px -18px rgba(30,41,59,.18); }
 .hero-arrow { position: absolute; top: 50%; display: flex; height: 38px; width: 38px; transform: translateY(-50%); align-items: center; justify-content: center; border-radius: 999px; background: rgba(30,41,59,.8); color: #FFFFFF; transition: background .2s ease, color .2s ease; }
-.hero-arrow:hover { background: #C1E2D1; color: #1E293B; }
-.badge { display: inline-flex; align-items: center; gap: .45rem; background: #CFE3F7; color: #1E293B; padding: .65rem .8rem; font-size: .8rem; }
+.hero-arrow:hover { background: #3DDC97; color: #1E293B; }
+.badge { display: inline-flex; align-items: center; gap: .45rem; background: #FFFFFF; color: #1E293B; padding: .65rem .8rem; font-size: .8rem; }
 .field-label { display: flex; flex-direction: column; gap: .55rem; color: #1E293B; font-size: .78rem; font-weight: 700; }
 .field-input { width: 100%; border: 1px solid rgba(30,41,59,.2); background: #FFFFFF; padding: .85rem .95rem; color: #1E293B; font-size: .9rem; font-weight: 400; outline: none; }
-.field-input:focus { border-color: #CFE3F7; box-shadow: 0 0 0 3px rgba(193,226,209,.55); }
-.footer-heading { margin-bottom: 1.2rem; color: #C1E2D1; font-family: var(--app-font-mono); font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.field-input:focus { border-color: #1E293B; box-shadow: 0 0 0 3px rgba(61,220,151,.45); }
+.footer-heading { margin-bottom: 1.2rem; color: #3DDC97; font-family: var(--app-font-mono); font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .footer-social { display: flex; height: 32px; width: 32px; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; transition: background .2s ease, color .2s ease, border-color .2s ease; }
-.footer-social:hover { background: #C1E2D1; color: #1E293B; border-color: #C1E2D1; }
+.footer-social:hover { background: #3DDC97; color: #1E293B; border-color: #3DDC97; }
 @media (max-width: 767px) { .site-container { width: min(100% - 28px, 1160px); } }
 @media (max-width: 767px) { .hero-arrow { top: auto; bottom: 18px; transform: none; } }
 

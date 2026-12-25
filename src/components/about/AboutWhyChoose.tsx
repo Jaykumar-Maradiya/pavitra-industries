@@ -62,7 +62,7 @@ export function AboutWhyChoose() {
               {points.map((pt, idx) => (
                 <motion.div
                   key={pt.title}
-                  className="flex gap-4 sm:gap-5 items-start p-4 sm:p-5 rounded-md border border-[#1E293B]/15 bg-[#FFFFFF] hover:bg-white hover:border-[#1E293B] transition-all duration-200"
+                  className="flex gap-4 sm:gap-5 items-start p-4 sm:p-5 rounded-md border border-[#1E293B]/15 bg-[#CFE3F7] hover:bg-white hover:border-[#1E293B] transition-all duration-200"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -73,7 +73,7 @@ export function AboutWhyChoose() {
                   }}
                   whileHover={{ x: 4, transition: { duration: 0.2 } }}
                 >
-                  <div className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded bg-[#1E293B] text-[#CFE3F7] font-mono font-bold text-xs sm:text-sm shrink-0">
+                  <div className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded bg-[#1E293B] text-[#3DDC97] font-mono font-bold text-xs sm:text-sm shrink-0">
                     0{idx + 1}
                   </div>
                   <div>
@@ -98,7 +98,7 @@ export function AboutWhyChoose() {
             transition={{ duration: 0.6, ease: 'easeOut' }}
           >
             <motion.div
-              className="relative overflow-hidden rounded-md border-4 border-[#1E293B] shadow-2xl bg-[#FFFFFF] group"
+              className="relative overflow-hidden rounded-md border-4 border-[#1E293B] shadow-2xl bg-[#CFE3F7] group"
               whileHover={{ scale: 1.02 }}
               transition={{ duration: 0.3 }}
             >

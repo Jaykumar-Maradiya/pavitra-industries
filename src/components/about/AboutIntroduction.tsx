@@ -64,7 +64,7 @@ export function AboutIntroduction() {
           >
             <div className="relative mx-auto max-w-[460px] lg:max-w-none">
               <motion.div
-                className="relative overflow-hidden rounded-md border-4 border-[#1E293B] shadow-2xl bg-[#FFFFFF] group"
+                className="relative overflow-hidden rounded-md border-4 border-[#1E293B] shadow-2xl bg-[#CFE3F7] group"
                 whileHover={{ scale: 1.02 }}
                 transition={{ duration: 0.3 }}
               >
@@ -77,18 +77,18 @@ export function AboutIntroduction() {
 
               {/* Floating Years of Experience Badge */}
               <motion.div
-                className="absolute -bottom-6 -right-4 sm:-bottom-7 sm:-right-6 bg-[#1E293B] text-[#FFFFFF] px-5 py-4 sm:px-6 sm:py-5 rounded-md shadow-2xl border-2 border-[#CFE3F7]/40 flex items-center gap-4"
+                className="absolute -bottom-6 -right-4 sm:-bottom-7 sm:-right-6 bg-[#1E293B] text-[#FFFFFF] px-5 py-4 sm:px-6 sm:py-5 rounded-md shadow-2xl border-2 border-[#3DDC97]/40 flex items-center gap-4"
                 initial={{ opacity: 0, scale: 0.8, y: 20 }}
                 whileInView={{ opacity: 1, scale: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.3, ease: 'easeOut' }}
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
               >
-                <div className="flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-[#CFE3F7] text-[#1E293B] shrink-0">
+                <div className="flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-[#3DDC97] text-[#1E293B] shrink-0">
                   <Award size={28} className="text-[#1E293B]" />
                 </div>
                 <div>
-                  <div className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#CFE3F7] leading-none">
+                  <div className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#3DDC97] leading-none">
                     <AnimatedCounter value={15} suffix="+" delay={0.4} duration={1.2} />
                   </div>
                   <div className="text-[11px] sm:text-xs font-semibold tracking-wider uppercase text-[#FFFFFF]/80 mt-1">
@@ -146,7 +146,7 @@ export function AboutIntroduction() {
                     <span>{skill.label}</span>
                     <AnimatedCounter value={skill.percentage} delay={0.2 + index * 0.15} />
                   </div>
-                  <div className="h-2.5 w-full bg-[#FFFFFF] rounded-full overflow-hidden p-0.5 border border-[#1E293B]/20">
+                  <div className="h-2.5 w-full bg-[#CFE3F7] rounded-full overflow-hidden p-0.5 border border-[#1E293B]/20">
                     <motion.div
                       className="h-full bg-[#1E293B] rounded-full"
                       initial={{ width: 0 }}

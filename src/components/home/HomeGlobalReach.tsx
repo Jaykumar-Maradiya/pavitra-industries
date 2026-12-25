@@ -6,7 +6,7 @@ import { img } from '@/data/site-data';
 
 export function HomeGlobalReach() {
   return (
-    <section className="industrial-grid bg-[#FFFFFF] py-20 text-[#1E293B] md:py-28 border-t border-[#1E293B]/10 overflow-hidden">
+    <section className="industrial-grid bg-[#CFE3F7] py-20 text-[#1E293B] md:py-28 border-t border-[#1E293B]/10 overflow-hidden">
       <div className="site-container grid gap-14 md:grid-cols-2 md:items-center">
         <motion.div
           initial={{ opacity: 0, x: -30 }}
@@ -23,7 +23,7 @@ export function HomeGlobalReach() {
             {['Europe', 'Africa', 'Russia'].map((item, idx) => (
               <motion.span
                 key={item}
-                className="border border-[#1E293B]/25 bg-white hover:bg-[#1E293B] hover:text-[#CFE3F7] hover:border-[#1E293B] px-5 py-3 text-sm font-semibold transition-colors duration-200 cursor-default"
+                className="border border-[#1E293B]/25 bg-white hover:bg-[#1E293B] hover:text-[#3DDC97] hover:border-[#1E293B] px-5 py-3 text-sm font-semibold transition-colors duration-200 cursor-default"
                 initial={{ opacity: 0, y: 15 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

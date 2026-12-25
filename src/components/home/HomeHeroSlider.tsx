@@ -122,11 +122,11 @@ export function HomeHeroSlider() {
                     className="group relative inline-flex items-center justify-center font-bold sm:font-extrabold text-xs sm:text-sm md:text-base tracking-wider uppercase text-[#FFFFFF] px-5 sm:px-7 py-2.5 sm:py-3.5 transition-all duration-300"
                   >
                     <span
-                      className="absolute inset-0 -skew-x-[20deg] sm:-skew-x-[22deg] border-2 sm:border-[3px] border-[#CFE3F7] group-hover:border-[#CFE3F7] transition-colors duration-300 pointer-events-none"
+                      className="absolute inset-0 -skew-x-[20deg] sm:-skew-x-[22deg] border-2 sm:border-[3px] border-[#3DDC97] group-hover:border-[#3DDC97] transition-colors duration-300 pointer-events-none"
                       aria-hidden="true"
                     />
                     <span
-                      className="absolute inset-0 -skew-x-[20deg] sm:-skew-x-[22deg] bg-[#CFE3F7] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out pointer-events-none"
+                      className="absolute inset-0 -skew-x-[20deg] sm:-skew-x-[22deg] bg-[#3DDC97] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out pointer-events-none"
                       aria-hidden="true"
                     />
                     <span className="relative z-10 flex items-center gap-2 group-hover:text-[#1E293B] transition-colors duration-300">
@@ -159,14 +159,14 @@ export function HomeHeroSlider() {
               {index === slide && !isPaused && (
                 <motion.div
                   key={`progress-${slide}`}
-                  className="absolute inset-0 bg-[#CFE3F7]"
+                  className="absolute inset-0 bg-[#3DDC97]"
                   initial={{ width: '0%' }}
                   animate={{ width: '100%' }}
                   transition={{ duration: 5, ease: 'linear' }}
                 />
               )}
               {index === slide && isPaused && (
-                <div className="absolute inset-0 bg-[#CFE3F7]" />
+                <div className="absolute inset-0 bg-[#3DDC97]" />
               )}
             </div>
           </button>
@@ -180,7 +180,7 @@ export function HomeHeroSlider() {
           type="button"
           onClick={prevSlide}
           className="flex h-8 w-8 sm:h-10 sm:w-10 md:h-11 md:w-11 items-center justify-center rounded-full bg-[#1E293B]/70 border border-[#FFFFFF]/25 text-[#FFFFFF] backdrop-blur-sm cursor-pointer"
-          whileHover={{ scale: 1.15, backgroundColor: '#CFE3F7', color: '#1E293B', borderColor: '#CFE3F7' }}
+          whileHover={{ scale: 1.15, backgroundColor: '#3DDC97', color: '#1E293B', borderColor: '#3DDC97' }}
           whileTap={{ scale: 0.9 }}
           transition={{ type: 'spring', stiffness: 400, damping: 20 }}
           aria-label="Previous slide"
@@ -192,7 +192,7 @@ export function HomeHeroSlider() {
           type="button"
           onClick={nextSlide}
           className="flex h-8 w-8 sm:h-10 sm:w-10 md:h-11 md:w-11 items-center justify-center rounded-full bg-[#1E293B]/70 border border-[#FFFFFF]/25 text-[#FFFFFF] backdrop-blur-sm cursor-pointer"
-          whileHover={{ scale: 1.15, backgroundColor: '#CFE3F7', color: '#1E293B', borderColor: '#CFE3F7' }}
+          whileHover={{ scale: 1.15, backgroundColor: '#3DDC97', color: '#1E293B', borderColor: '#3DDC97' }}
           whileTap={{ scale: 0.9 }}
           transition={{ type: 'spring', stiffness: 400, damping: 20 }}
           aria-label="Next slide"
