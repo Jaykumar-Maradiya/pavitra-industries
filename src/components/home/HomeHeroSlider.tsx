@@ -56,24 +56,19 @@ export function HomeHeroSlider() {
       onMouseLeave={() => setIsPaused(false)}
       className="relative min-h-[500px] sm:min-h-[520px] md:min-h-[560px] lg:min-h-[620px] lg:aspect-[1600/680] flex items-center overflow-hidden bg-[#CFE3F7] text-[#111111]"
     >
-      {/* Background slide images with Ken Burns subtle cinematic zoom */}
-      <AnimatePresence mode="wait">
-        <motion.div
-          key={heroSlides[slide].image}
-          className="absolute inset-0 z-0"
-          initial={{ opacity: 0, scale: 1.08 }}
-          animate={{ opacity: 1, scale: 1 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: 1, ease: 'easeOut' }}
-        >
-          <img
-            src={img(heroSlides[slide].image)}
-            alt=""
-            aria-hidden="true"
-            className="h-full w-full object-cover object-center"
-          />
-        </motion.div>
-      </AnimatePresence>
+      {/* Full-bleed background video (ABB-style autoplay, muted, loop, playsInline) */}
+      <div className="absolute inset-0 z-0">
+        <video
+          className="h-full w-full object-cover object-center"
+          src="/videos/clipped-for-web.mp4"
+          poster={img(heroSlides[0].image)}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+        />
+      </div>
 
       {/* Soft blue gradient overlay */}
       <div className="absolute inset-0 z-20 pointer-events-none bg-gradient-to-t from-[#CFE3F7]/95 via-[#CFE3F7]/80 to-[#CFE3F7]/45 sm:bg-gradient-to-r sm:from-[#CFE3F7]/95 sm:via-[#CFE3F7]/80 sm:to-[#CFE3F7]/35" />
