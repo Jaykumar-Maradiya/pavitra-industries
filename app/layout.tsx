@@ -73,7 +73,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#0F1E36',
+  themeColor: '#CFE3F7',
 };
 
 const jsonLdOrg = {

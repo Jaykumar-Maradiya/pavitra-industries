@@ -66,8 +66,8 @@ export function BlogGrid({ posts }: { posts: BlogPostItem[] }) {
       <div className="site-container" ref={gridTopRef}>
         {/* Introductory Paragraph */}
         <div className="max-w-3xl mb-10">
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#0F1E36] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#D97706] mb-3">
-            <BookOpen size={13} className="text-[#D97706]" />
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#1E293B] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#CFE3F7] mb-3">
+            <BookOpen size={13} className="text-[#CFE3F7]" />
             <span>Industrial Knowledge Base</span>
           </div>
           <p className="text-base sm:text-lg text-neutral-700 leading-relaxed">
@@ -109,8 +109,8 @@ export function BlogGrid({ posts }: { posts: BlogPostItem[] }) {
               onClick={() => handleCategoryChange('All')}
               className={`rounded-full px-4 py-2 text-xs font-semibold transition-all ${
                 selectedCategory === 'All'
-                  ? 'bg-[#0F1E36] text-[#D97706] shadow-xs'
-                  : 'bg-[#F8F9FA] text-[#0F1E36] hover:bg-[#0F1E36]/10'
+                  ? 'bg-[#1E293B] text-[#CFE3F7] shadow-xs'
+                  : 'bg-[#FFFFFF] text-[#1E293B] hover:bg-[#1E293B]/10'
               }`}
             >
               All Articles ({posts.length})
@@ -124,8 +124,8 @@ export function BlogGrid({ posts }: { posts: BlogPostItem[] }) {
                   onClick={() => handleCategoryChange(cat)}
                   className={`rounded-full px-4 py-2 text-xs font-semibold transition-all ${
                     selectedCategory === cat
-                      ? 'bg-[#0F1E36] text-[#D97706] shadow-xs'
-                      : 'bg-[#F8F9FA] text-[#0F1E36] hover:bg-[#0F1E36]/10'
+                      ? 'bg-[#1E293B] text-[#CFE3F7] shadow-xs'
+                      : 'bg-[#FFFFFF] text-[#1E293B] hover:bg-[#1E293B]/10'
                   }`}
                 >
                   {cat} ({count})
@@ -191,8 +191,8 @@ export function BlogGrid({ posts }: { posts: BlogPostItem[] }) {
                       data-testid={`blog-pagination-page-${page}`}
                       className={`min-w-[36px] h-9 rounded-md text-xs font-semibold transition-colors ${
                         currentPage === page
-                          ? 'bg-[#0F1E36] text-[#D97706] shadow-xs'
-                          : 'border border-[#0F1E36]/20 bg-white text-[#0F1E36] hover:bg-[#F8F9FA]'
+                          ? 'bg-[#1E293B] text-[#CFE3F7] shadow-xs'
+                          : 'border border-[#1E293B]/20 bg-white text-[#1E293B] hover:bg-[#FFFFFF]'
                       }`}
                     >
                       {page}
@@ -235,25 +235,25 @@ export function BlogGrid({ posts }: { posts: BlogPostItem[] }) {
         )}
 
         {/* Bottom Technical Consultation Banner */}
-        <div className="mt-16 rounded-xl border border-[#0F1E36]/15 bg-[#F8F9FA] p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="mt-16 rounded-xl border border-[#1E293B]/15 bg-[#FFFFFF] p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <h3 className="text-lg font-bold text-[#0F1E36]">
+            <h3 className="text-lg font-bold text-[#1E293B]">
               Need Engineering Consultation or Custom Motor Sizing?
             </h3>
-            <p className="mt-1 text-xs sm:text-sm text-[#0F1E36]/75 max-w-xl">
+            <p className="mt-1 text-xs sm:text-sm text-[#1E293B]/75 max-w-xl">
               Our factory engineers assist OEMs and plant managers across India with centrifugal force sizing, VFD duty specifications, and custom mounting drawings.
             </p>
           </div>
           <div className="flex shrink-0 gap-3">
             <Link
               href="/contact-us/"
-              className="inline-flex items-center justify-center rounded-md bg-[#0F1E36] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#D97706] hover:bg-[#D97706] hover:text-[#0F1E36] transition-colors shadow-xs"
+              className="inline-flex items-center justify-center rounded-md bg-[#1E293B] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#CFE3F7] hover:bg-[#CFE3F7] hover:text-[#1E293B] transition-colors shadow-xs"
             >
               Get in Touch
             </Link>
             <Link
               href="/faqs/"
-              className="inline-flex items-center justify-center rounded-md border border-[#0F1E36]/25 bg-white px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#0F1E36] hover:bg-[#0F1E36] hover:text-[#F8F9FA] transition-colors"
+              className="inline-flex items-center justify-center rounded-md border border-[#1E293B]/25 bg-white px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#1E293B] hover:bg-[#1E293B] hover:text-[#FFFFFF] transition-colors"
             >
               Browse FAQs
             </Link>

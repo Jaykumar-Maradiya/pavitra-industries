@@ -18,7 +18,7 @@ export function AboutCertifications() {
   ];
 
   return (
-    <section className="bg-[#F8F9FA] py-16 sm:py-20 lg:py-24 border-b border-[#0F1E36]/10 overflow-hidden">
+    <section className="bg-[#FFFFFF] py-16 sm:py-20 lg:py-24 border-b border-[#1E293B]/10 overflow-hidden">
       <div className="site-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Left Column: Heading, description, certification badges, and checklist */}
@@ -30,7 +30,7 @@ export function AboutCertifications() {
             transition={{ duration: 0.6, ease: 'easeOut' }}
           >
             <motion.h2
-              className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-[#0F1E36] leading-tight uppercase"
+              className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-[#1E293B] leading-tight uppercase"
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -40,14 +40,14 @@ export function AboutCertifications() {
             </motion.h2>
 
             <motion.p
-              className="mt-4 text-sm sm:text-base leading-relaxed text-[#0F1E36]/80"
+              className="mt-4 text-sm sm:text-base leading-relaxed text-[#1E293B]/80"
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.15 }}
             >
-              We are proud to be <strong className="text-[#0F1E36]">ISO 9001:2015 certified</strong> and{' '}
-              <strong className="text-[#0F1E36]">CE-compliant</strong>. Every Pavitra motor is a Make-in-India product with international performance standards.
+              We are proud to be <strong className="text-[#1E293B]">ISO 9001:2015 certified</strong> and{' '}
+              <strong className="text-[#1E293B]">CE-compliant</strong>. Every Pavitra motor is a Make-in-India product with international performance standards.
             </motion.p>
 
             {/* 3 Certification Logo Badges */}
@@ -55,7 +55,7 @@ export function AboutCertifications() {
               {certLogos.map((c, idx) => (
                 <motion.div
                   key={c.name}
-                  className="flex items-center justify-center p-3 rounded-md border border-[#0F1E36]/15 bg-white shadow-sm hover:border-[#0F1E36] transition-colors"
+                  className="flex items-center justify-center p-3 rounded-md border border-[#1E293B]/15 bg-white shadow-sm hover:border-[#1E293B] transition-colors"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -78,25 +78,25 @@ export function AboutCertifications() {
             {/* Check points */}
             <div className="mt-8 space-y-3">
               <motion.div
-                className="flex items-center gap-3 text-sm font-bold uppercase tracking-wide text-[#0F1E36]"
+                className="flex items-center gap-3 text-sm font-bold uppercase tracking-wide text-[#1E293B]"
                 initial={{ opacity: 0, x: -15 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: 0.3 }}
               >
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#0F1E36] text-[#D97706] shrink-0">
+                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#1E293B] text-[#CFE3F7] shrink-0">
                   <Check size={14} />
                 </span>
                 <span>Export Ready</span>
               </motion.div>
               <motion.div
-                className="flex items-center gap-3 text-sm font-bold uppercase tracking-wide text-[#0F1E36]"
+                className="flex items-center gap-3 text-sm font-bold uppercase tracking-wide text-[#1E293B]"
                 initial={{ opacity: 0, x: -15 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: 0.4 }}
               >
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#0F1E36] text-[#D97706] shrink-0">
+                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#1E293B] text-[#CFE3F7] shrink-0">
                   <Check size={14} />
                 </span>
                 <span>Overload & Voltage Compatibility</span>
@@ -116,7 +116,7 @@ export function AboutCertifications() {
               {galleryImages.map((item, idx) => (
                 <motion.div
                   key={item.name}
-                  className={`group relative overflow-hidden rounded-md border-2 border-[#0F1E36]/15 bg-white p-2 shadow-sm hover:border-[#0F1E36] hover:shadow-lg transition-all ${
+                  className={`group relative overflow-hidden rounded-md border-2 border-[#1E293B]/15 bg-white p-2 shadow-sm hover:border-[#1E293B] hover:shadow-lg transition-all ${
                     idx === 2 ? 'sm:col-span-3 lg:col-span-2' : ''
                   }`}
                   initial={{ opacity: 0, scale: 0.95 }}

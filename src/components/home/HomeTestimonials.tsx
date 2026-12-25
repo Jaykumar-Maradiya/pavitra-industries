@@ -64,13 +64,13 @@ function TestimonialCard({
         rotateY,
         transformStyle: 'preserve-3d',
       }}
-      className="group relative rounded-2xl border border-[#0F1E36]/15 bg-[#F8F9FA] p-8 shadow-[0_10px_30px_rgba(15,30,54,0.06)] hover:shadow-[0_25px_50px_rgba(15,30,54,0.14)] hover:border-[#0F1E36]/50 transition-shadow duration-500 cursor-pointer overflow-hidden flex flex-col justify-between"
+      className="group relative rounded-2xl border border-[#1E293B]/15 bg-[#FFFFFF] p-8 shadow-[0_10px_30px_rgba(30,41,59,0.06)] hover:shadow-[0_25px_50px_rgba(30,41,59,0.14)] hover:border-[#1E293B]/50 transition-shadow duration-500 cursor-pointer overflow-hidden flex flex-col justify-between"
     >
       {/* Decorative gradient glow on hover */}
-      <div className="pointer-events-none absolute -inset-px opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-radial from-[#D97706]/25 via-transparent to-transparent -z-10" />
+      <div className="pointer-events-none absolute -inset-px opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-radial from-[#CFE3F7]/25 via-transparent to-transparent -z-10" />
 
       {/* Floating Quote watermark */}
-      <div className="absolute top-5 right-6 text-[#0F1E36]/10 group-hover:text-[#0F1E36]/20 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 pointer-events-none">
+      <div className="absolute top-5 right-6 text-[#1E293B]/10 group-hover:text-[#1E293B]/20 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 pointer-events-none">
         <Quote size={52} strokeWidth={1} />
       </div>
 
@@ -81,7 +81,7 @@ function TestimonialCard({
             <Star
               key={i}
               size={14}
-              className="fill-[#D97706] text-[#0F1E36] transition-transform duration-300 group-hover:scale-110"
+              className="fill-[#CFE3F7] text-[#1E293B] transition-transform duration-300 group-hover:scale-110"
               style={{ transitionDelay: `${i * 40}ms` }}
             />
           ))}
@@ -99,22 +99,22 @@ function TestimonialCard({
         </div>
 
         {/* Testimonial Quote */}
-        <p className="text-[15px] leading-relaxed text-[#0F1E36]/85 italic relative z-10">
+        <p className="text-[15px] leading-relaxed text-[#1E293B]/85 italic relative z-10">
           “{quote}”
         </p>
       </div>
 
       {/* Author info with spring line */}
-      <div className="mt-8 border-t border-[#0F1E36]/15 pt-5 flex items-center justify-between">
+      <div className="mt-8 border-t border-[#1E293B]/15 pt-5 flex items-center justify-between">
         <div>
-          <strong className="block font-serif text-lg text-[#0F1E36] group-hover:text-[#0F1E36] transition-colors">
+          <strong className="block font-serif text-lg text-[#1E293B] group-hover:text-[#1E293B] transition-colors">
             {name}
           </strong>
-          <span className="text-xs text-[#0F1E36]/60 tracking-wide">
+          <span className="text-xs text-[#1E293B]/60 tracking-wide">
             Purchase Manager
           </span>
         </div>
-        <span className="text-[10px] uppercase font-bold tracking-widest text-[#0F1E36] bg-[#D97706] px-2.5 py-1 rounded-full border border-[#0F1E36]/20">
+        <span className="text-[10px] uppercase font-bold tracking-widest text-[#1E293B] bg-[#CFE3F7] px-2.5 py-1 rounded-full border border-[#1E293B]/20">
           Verified
         </span>
       </div>
@@ -145,7 +145,7 @@ export function HomeTestimonials() {
   ];
 
   return (
-    <section className="bg-white py-20 md:py-28 border-t border-[#0F1E36]/10 overflow-hidden">
+    <section className="bg-white py-20 md:py-28 border-t border-[#1E293B]/10 overflow-hidden">
       <div className="site-container">
         {/* Animated Header */}
         <motion.div
@@ -155,8 +155,8 @@ export function HomeTestimonials() {
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6 }}
         >
-          <p className="section-kicker !text-[#0F1E36]/70">What our clients say</p>
-          <h2 className="section-title !text-[#0F1E36]">What Our Clients Say</h2>
+          <p className="section-kicker !text-[#1E293B]/70">What our clients say</p>
+          <h2 className="section-title !text-[#1E293B]">What Our Clients Say</h2>
         </motion.div>
 
         {/* 3D Dynamic Cards */}

@@ -54,7 +54,7 @@ export function AboutVideoStats() {
   ];
 
   return (
-    <section className="bg-[#0F1E36] text-[#F8F9FA] py-16 sm:py-20 lg:py-24 border-b border-[#F8F9FA]/10 relative overflow-hidden">
+    <section className="bg-[#1E293B] text-[#FFFFFF] py-16 sm:py-20 lg:py-24 border-b border-[#FFFFFF]/10 relative overflow-hidden">
       <div className="site-container">
         {/* Banner with Video Play Trigger */}
         <motion.div
@@ -65,7 +65,7 @@ export function AboutVideoStats() {
           transition={{ duration: 0.7, ease: 'easeOut' }}
         >
           <motion.h2
-            className="text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-tight text-[#F8F9FA] mb-6"
+            className="text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-tight text-[#FFFFFF] mb-6"
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -80,19 +80,19 @@ export function AboutVideoStats() {
               type="button"
               onClick={() => setVideoOpen(true)}
               aria-label="Play Corporate Video"
-              className="group relative flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center rounded-full bg-[#D97706] text-[#0F1E36] shadow-[0_0_35px_rgba(217,119,6,0.45)] cursor-pointer"
+              className="group relative flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center rounded-full bg-[#CFE3F7] text-[#1E293B] shadow-[0_0_35px_rgba(207,227,247,0.45)] cursor-pointer"
               whileHover={{ scale: 1.12 }}
               whileTap={{ scale: 0.94 }}
               transition={{ type: 'spring', stiffness: 350, damping: 20 }}
             >
-              <span className="absolute -inset-3 rounded-full border border-[#D97706]/50 animate-ping pointer-events-none" />
-              <span className="absolute -inset-6 rounded-full border border-[#D97706]/20 pointer-events-none" />
-              <Play size={32} className="ml-1 fill-[#0F1E36] text-[#0F1E36] group-hover:scale-110 transition-transform duration-200" />
+              <span className="absolute -inset-3 rounded-full border border-[#CFE3F7]/50 animate-ping pointer-events-none" />
+              <span className="absolute -inset-6 rounded-full border border-[#CFE3F7]/20 pointer-events-none" />
+              <Play size={32} className="ml-1 fill-[#1E293B] text-[#1E293B] group-hover:scale-110 transition-transform duration-200" />
             </motion.button>
           </div>
 
           <motion.p
-            className="text-xs sm:text-sm text-[#D97706] uppercase tracking-widest font-semibold"
+            className="text-xs sm:text-sm text-[#CFE3F7] uppercase tracking-widest font-semibold"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
@@ -103,11 +103,11 @@ export function AboutVideoStats() {
         </motion.div>
 
         {/* 4 Counter Metrics */}
-        <div className="mt-14 sm:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 pt-10 border-t border-[#F8F9FA]/15">
+        <div className="mt-14 sm:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 pt-10 border-t border-[#FFFFFF]/15">
           {stats.map((st, index) => (
             <motion.div
               key={st.label}
-              className="text-center p-6 bg-[#091324] border border-[#F8F9FA]/15 rounded-md shadow-md hover:border-[#D97706]/60 transition-colors duration-300"
+              className="text-center p-6 bg-[#0F172A] border border-[#FFFFFF]/15 rounded-md shadow-md hover:border-[#CFE3F7]/60 transition-colors duration-300"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -118,7 +118,7 @@ export function AboutVideoStats() {
               }}
               whileHover={{ y: -4, transition: { duration: 0.2 } }}
             >
-              <div className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#D97706] tracking-tight font-mono">
+              <div className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#CFE3F7] tracking-tight font-mono">
                 <StatCounter
                   value={st.numericValue}
                   suffix={st.suffix}
@@ -126,7 +126,7 @@ export function AboutVideoStats() {
                   duration={1.4}
                 />
               </div>
-              <div className="mt-2 text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#F8F9FA]/80">
+              <div className="mt-2 text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#FFFFFF]/80">
                 {st.label}
               </div>
             </motion.div>
@@ -140,7 +140,7 @@ export function AboutVideoStats() {
           <motion.div
             role="dialog"
             aria-modal="true"
-            className="fixed inset-0 z-50 flex items-center justify-center bg-[#0F1E36]/90 backdrop-blur-md p-4"
+            className="fixed inset-0 z-50 flex items-center justify-center bg-[#1E293B]/90 backdrop-blur-md p-4"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -148,7 +148,7 @@ export function AboutVideoStats() {
             onClick={() => setVideoOpen(false)}
           >
             <motion.div
-              className="relative w-full max-w-4xl bg-[#0F1E36] rounded-lg overflow-hidden border border-[#D97706]/30 shadow-2xl"
+              className="relative w-full max-w-4xl bg-[#1E293B] rounded-lg overflow-hidden border border-[#CFE3F7]/30 shadow-2xl"
               initial={{ opacity: 0, scale: 0.92, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 10 }}
@@ -159,7 +159,7 @@ export function AboutVideoStats() {
                 type="button"
                 onClick={() => setVideoOpen(false)}
                 aria-label="Close video"
-                className="absolute top-3 right-3 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-[#F8F9FA]/20 text-[#F8F9FA] hover:bg-[#D97706] hover:text-[#0F1E36] transition-colors cursor-pointer"
+                className="absolute top-3 right-3 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-[#FFFFFF]/20 text-[#FFFFFF] hover:bg-[#CFE3F7] hover:text-[#1E293B] transition-colors cursor-pointer"
               >
                 <X size={20} />
               </button>

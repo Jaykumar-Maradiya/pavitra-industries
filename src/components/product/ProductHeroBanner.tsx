@@ -26,13 +26,13 @@ export function ProductHeroBanner({
           alt="Three Phase Induction Motor banner"
           className="h-full w-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-[#0F1E36]/25 backdrop-brightness-[0.98]" />
+        <div className="absolute inset-0 bg-[#1E293B]/25 backdrop-brightness-[0.98]" />
       </div>
 
       {/* Floating Bottom-Left Card */}
       <div className="site-container relative flex h-full min-h-[340px] items-end pb-0 sm:min-h-[400px] md:min-h-[460px] lg:min-h-[500px]">
         <motion.div
-          className="w-full max-w-[340px] rounded-t-[20px] bg-[#F8F9FA] border-t-4 border-[#D97706] p-5 shadow-lg sm:p-6 md:max-w-[360px]"
+          className="w-full max-w-[340px] rounded-t-[20px] bg-[#FFFFFF] border-t-4 border-[#CFE3F7] p-5 shadow-lg sm:p-6 md:max-w-[360px]"
           initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1, ease: 'easeOut' }}
@@ -42,7 +42,7 @@ export function ProductHeroBanner({
             <div>
               <Link
                 href="/"
-                className="inline-flex items-center text-[#0F1E36]/70 transition hover:text-[#0F1E36] focus:outline-none"
+                className="inline-flex items-center text-[#1E293B]/70 transition hover:text-[#1E293B] focus:outline-none"
                 aria-label="Home"
               >
                 <Home className="h-4 w-4" />
@@ -51,8 +51,8 @@ export function ProductHeroBanner({
 
             {/* Breadcrumb row: Double Right Chevron + Title */}
             <div className="flex items-start gap-2.5 pt-1">
-              <ChevronsRight className="mt-1 h-4 w-4 shrink-0 text-[#0F1E36]" />
-              <span className="font-sans text-base font-semibold leading-snug tracking-tight text-[#0F1E36] sm:text-lg">
+              <ChevronsRight className="mt-1 h-4 w-4 shrink-0 text-[#1E293B]" />
+              <span className="font-sans text-base font-semibold leading-snug tracking-tight text-[#1E293B] sm:text-lg">
                 {title}
               </span>
             </div>

@@ -45,7 +45,7 @@ export function HomeClients() {
   }, [isPaused, nextSlide]);
 
   return (
-    <section className="relative w-full overflow-hidden bg-[#0F1E36] py-14 sm:py-16 md:py-20">
+    <section className="relative w-full overflow-hidden bg-[#1E293B] py-14 sm:py-16 md:py-20">
       <div className="site-container">
         {/* Section Heading with staggered scroll animation */}
         <motion.div
@@ -56,7 +56,7 @@ export function HomeClients() {
           transition={{ duration: 0.6, ease: 'easeOut' }}
         >
           <motion.p
-            className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#D97706] mb-1.5"
+            className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#CFE3F7] mb-1.5"
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -65,7 +65,7 @@ export function HomeClients() {
             Our most valuable client
           </motion.p>
           <motion.h2
-            className="text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-tight text-[#F8F9FA]"
+            className="text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-tight text-[#FFFFFF]"
             initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -74,7 +74,7 @@ export function HomeClients() {
             Our Clienteles
           </motion.h2>
           <motion.p
-            className="mt-2 text-xs sm:text-sm text-[#F8F9FA]/75"
+            className="mt-2 text-xs sm:text-sm text-[#FFFFFF]/75"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
@@ -97,8 +97,8 @@ export function HomeClients() {
             type="button"
             onClick={prevSlide}
             aria-label="Previous client logos"
-            className="absolute -left-2 sm:-left-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#F8F9FA] text-[#0F1E36] shadow-lg cursor-pointer"
-            whileHover={{ scale: 1.15, backgroundColor: '#D97706', color: '#0F1E36' }}
+            className="absolute -left-2 sm:-left-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#FFFFFF] text-[#1E293B] shadow-lg cursor-pointer"
+            whileHover={{ scale: 1.15, backgroundColor: '#CFE3F7', color: '#1E293B' }}
             whileTap={{ scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 400, damping: 22 }}
           >
@@ -108,8 +108,8 @@ export function HomeClients() {
             type="button"
             onClick={nextSlide}
             aria-label="Next client logos"
-            className="absolute -right-2 sm:-right-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#D97706] text-[#0F1E36] shadow-lg cursor-pointer"
-            whileHover={{ scale: 1.15, backgroundColor: '#F8F9FA', color: '#0F1E36' }}
+            className="absolute -right-2 sm:-right-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#CFE3F7] text-[#1E293B] shadow-lg cursor-pointer"
+            whileHover={{ scale: 1.15, backgroundColor: '#FFFFFF', color: '#1E293B' }}
             whileTap={{ scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 400, damping: 22 }}
           >
