@@ -5,7 +5,7 @@ import { img } from '@/data/site-data';
 
 export function BlogHero() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#111111] text-[#FFFFFF] min-h-[380px] sm:min-h-[460px] lg:min-h-[531px] flex items-center justify-center">
+    <section className="relative w-full overflow-hidden bg-[#CFE3F7] text-[#111111] min-h-[380px] sm:min-h-[460px] lg:min-h-[531px] flex items-center justify-center">
       {/* Original Pavitra Industries Blog Hero Banner with integrated motor cards in graphic */}
       <div className="absolute inset-0 z-0">
         <motion.img
@@ -17,7 +17,7 @@ export function BlogHero() {
           className="h-full w-full object-cover object-center lg:object-bottom"
         />
         {/* Subtle navy gradient overlay to ensure text contrast */}
-        <div className="absolute inset-0 bg-[#111111]/55 sm:bg-[#111111]/50" />
+        <div className="absolute inset-0 bg-[#CFE3F7]/80 sm:bg-[#CFE3F7]/75" />
       </div>
 
       <div className="site-container relative z-10 py-20 sm:py-24 text-center">
@@ -25,7 +25,7 @@ export function BlogHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
-          className="font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-[50px] tracking-tight text-[#FFFFFF] drop-shadow-lg"
+          className="font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-[50px] tracking-tight text-[#111111] "
         >
           Blog
         </motion.h1>

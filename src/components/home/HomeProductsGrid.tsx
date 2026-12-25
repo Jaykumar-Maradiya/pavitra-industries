@@ -31,7 +31,7 @@ function ProductCard({
     <motion.div
       ref={cardRef}
       onMouseMove={handleMouseMove}
-      className="group relative h-full flex flex-col rounded-2xl bg-[#FFFFFF] border border-[#111111]/15 shadow-sm hover:shadow-2xl hover:border-[#111111]/50 transition-all duration-500 overflow-hidden touch-pan-y"
+      className="group relative h-full flex flex-col rounded-2xl bg-[#FFFFFF] border border-[#111111]/15 shadow-sm hover:shadow-2xl hover:border-[#3DDC97] transition-all duration-500 overflow-hidden touch-pan-y"
       whileHover={isMobile ? undefined : { y: -8 }}
       transition={{ type: 'spring', stiffness: 350, damping: 25 }}
     >
@@ -77,7 +77,7 @@ function ProductCard({
       </div>
 
       {/* Card Body */}
-      <div className="p-5 flex flex-col flex-1 justify-between relative z-10 bg-[#FFFFFF]">
+      <div className="p-5 flex flex-col flex-1 justify-between relative z-10 bg-[#FFFFFF] group-hover:bg-[#CFE3F7]/35 transition-colors duration-300">
         <div>
           {/* Category Label */}
           <p className="text-[11px] sm:text-xs font-bold text-[#111111]/60 uppercase tracking-wider mb-1 line-clamp-1">
@@ -109,7 +109,7 @@ function ProductCard({
             <Link
               href="/contact-us/"
               title="Inquire Product"
-              className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#111111]/10 hover:bg-[#111111] text-[#111111] hover:text-[#3DDC97] transition-colors duration-200 shadow-xs"
+              className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#CFE3F7] hover:bg-[#3DDC97] text-[#111111] transition-colors duration-200 shadow-xs"
             >
               <ShoppingCart size={16} />
             </Link>

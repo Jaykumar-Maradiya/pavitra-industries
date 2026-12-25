@@ -76,7 +76,7 @@ export function HomeTechSection() {
           {techFeatures.map(({ title, text, Icon, tag }, index) => (
             <motion.div
               key={title}
-              className="group relative rounded-2xl border border-[#111111]/15 bg-[#FFFFFF] p-7 hover:border-[#111111] hover:bg-[#111111] hover:text-[#FFFFFF] transition-colors duration-400 cursor-pointer flex flex-col justify-between overflow-hidden shadow-xs hover:shadow-2xl"
+              className="group relative rounded-2xl border border-[#111111]/15 bg-[#FFFFFF] p-7 hover:border-[#3DDC97] hover:bg-[#CFE3F7] hover:text-[#111111] transition-colors duration-400 cursor-pointer flex flex-col justify-between overflow-hidden shadow-xs hover:shadow-2xl"
               initial={{ opacity: 0, y: 35 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
@@ -96,21 +96,21 @@ export function HomeTechSection() {
                       className="transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"
                     />
                   </div>
-                  <span className="font-mono text-xs font-bold text-[#111111]/40 group-hover:text-[#3DDC97] transition-colors">
+                  <span className="font-mono text-xs font-bold text-[#111111]/40 group-hover:text-[#111111] transition-colors">
                     {tag}
                   </span>
                 </div>
 
-                <h3 className="font-serif text-xl font-bold text-[#111111] group-hover:text-[#FFFFFF] transition-colors duration-300 leading-snug">
+                <h3 className="font-serif text-xl font-bold text-[#111111] group-hover:text-[#111111] transition-colors duration-300 leading-snug">
                   {title}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#111111]/75 group-hover:text-[#FFFFFF]/80 transition-colors duration-300">
+                <p className="mt-3 text-sm leading-relaxed text-[#111111]/75 group-hover:text-[#111111]/85 transition-colors duration-300">
                   {text}
                 </p>
               </div>
 
               {/* Bottom Subtle Indicator Arrow */}
-              <div className="mt-8 pt-4 border-t border-[#111111]/10 group-hover:border-[#FFFFFF]/15 flex items-center justify-between text-xs font-semibold text-[#111111]/60 group-hover:text-[#3DDC97] transition-colors duration-300">
+              <div className="mt-8 pt-4 border-t border-[#111111]/10 group-hover:border-[#111111]/15 flex items-center justify-between text-xs font-semibold text-[#111111]/60 group-hover:text-[#111111] transition-colors duration-300">
                 <span className="uppercase tracking-wider text-[11px]">Certified R&D</span>
                 <ArrowRight
                   size={15}

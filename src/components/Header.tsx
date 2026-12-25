@@ -57,7 +57,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full transition-all duration-300">
       {/* Top Bar with Contact Info */}
-      <div className="bg-[#CFE3F7] text-[#111111]/85 text-[12px] sm:text-[12.5px] font-medium border-b border-[#111111]/10 transition-colors">
+      <div className="bg-[#CFE3F7] text-[#111111]/85 text-[13px] sm:text-[13.5px] font-semibold border-b border-[#111111]/10 transition-colors">
         <div className="site-container flex min-h-9 items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-1 py-1.5">
             <a
@@ -65,17 +65,17 @@ export function Header() {
               href="tel:+919724925394"
               className="inline-flex items-center gap-2 font-semibold text-[#111111] hover:text-[#3DDC97] transition-colors"
             >
-              <Phone size={13} className="text-[#111111] shrink-0" /> {phone}
+              <Phone size={14} className="text-[#111111] shrink-0" /> {phone}
             </a>
             <a
               data-testid="link-header-email"
               href={`mailto:${email}`}
               className="inline-flex items-center gap-2 font-semibold text-[#111111] hover:text-[#3DDC97] transition-colors"
             >
-              <Mail size={13} className="text-[#111111] shrink-0" /> {email}
+              <Mail size={14} className="text-[#111111] shrink-0" /> {email}
             </a>
-            <span className="hidden lg:inline-flex items-center gap-2 font-medium text-[#111111]/75">
-              <MapPin size={13} className="text-[#111111] shrink-0" /> Shed No. 09, Anukul Industrial Estate, Ambika Nagar Rd, Odhav, Ahmedabad
+            <span className="hidden lg:inline-flex items-center gap-2 font-semibold text-[#111111]/85">
+              <MapPin size={14} className="text-[#111111] shrink-0" /> Shed No. 09, Anukul Industrial Estate, Ambika Nagar Rd, Odhav, Ahmedabad
             </span>
           </div>
           <div className="hidden shrink-0 items-center gap-3.5 sm:flex">
@@ -120,8 +120,8 @@ export function Header() {
             <Link
               href="/"
               data-testid="link-nav-home"
-              className={`relative py-5 text-[13.5px] font-medium tracking-wide transition-colors ${
-                isActive('/') ? 'text-[#111111] font-bold' : 'text-[#111111]/75 hover:text-[#111111]'
+              className={`relative py-5 text-[15px] font-semibold tracking-wide transition-colors ${
+                isActive('/') ? 'text-[#111111]' : 'text-[#111111]/80 hover:text-[#111111]'
               }`}
             >
               Home
@@ -134,8 +134,8 @@ export function Header() {
             <Link
               href="/about-us/"
               data-testid="link-nav-about"
-              className={`relative py-5 text-[13.5px] font-medium tracking-wide transition-colors ${
-                isActive('/about-us') ? 'text-[#111111] font-bold' : 'text-[#111111]/75 hover:text-[#111111]'
+              className={`relative py-5 text-[15px] font-semibold tracking-wide transition-colors ${
+                isActive('/about-us') ? 'text-[#111111]' : 'text-[#111111]/80 hover:text-[#111111]'
               }`}
             >
               About Us
@@ -154,8 +154,8 @@ export function Header() {
                 type="button"
                 data-testid="button-product-menu"
                 onClick={() => setProductsOpen((v) => !v)}
-                className={`relative py-5 flex items-center gap-1 text-[13.5px] font-medium tracking-wide transition-colors cursor-pointer ${
-                  isProductActive ? 'text-[#111111] font-bold' : 'text-[#111111]/75 hover:text-[#111111]'
+                className={`relative py-5 flex items-center gap-1 text-[15px] font-semibold tracking-wide transition-colors cursor-pointer ${
+                  isProductActive ? 'text-[#111111]' : 'text-[#111111]/80 hover:text-[#111111]'
                 }`}
               >
                 <span>Product</span>
@@ -176,7 +176,7 @@ export function Header() {
                         key={product.slug}
                         href={`/${product.slug}/`}
                         data-testid={`link-product-menu-${product.slug}`}
-                        className="block px-3 py-2 text-xs font-medium text-[#111111]/85 hover:bg-[#3DDC97] hover:text-[#111111] rounded transition-colors"
+                        className="block px-3 py-2 text-[13.5px] font-semibold text-[#111111] hover:bg-[#3DDC97] hover:text-[#111111] rounded transition-colors"
                         onClick={() => {
                           setProductsOpen(false);
                           setOpen(false);
@@ -194,8 +194,8 @@ export function Header() {
             <Link
               href="/blog/"
               data-testid="link-nav-blog"
-              className={`relative py-5 text-[13.5px] font-medium tracking-wide transition-colors ${
-                isActive('/blog') ? 'text-[#111111] font-bold' : 'text-[#111111]/75 hover:text-[#111111]'
+              className={`relative py-5 text-[15px] font-semibold tracking-wide transition-colors ${
+                isActive('/blog') ? 'text-[#111111]' : 'text-[#111111]/80 hover:text-[#111111]'
               }`}
             >
               Blog
@@ -208,8 +208,8 @@ export function Header() {
             <Link
               href="/contact-us/"
               data-testid="link-nav-contact"
-              className={`relative py-5 text-[13.5px] font-medium tracking-wide transition-colors ${
-                isActive('/contact-us') ? 'text-[#111111] font-bold' : 'text-[#111111]/75 hover:text-[#111111]'
+              className={`relative py-5 text-[15px] font-semibold tracking-wide transition-colors ${
+                isActive('/contact-us') ? 'text-[#111111]' : 'text-[#111111]/80 hover:text-[#111111]'
               }`}
             >
               Contact Us
@@ -217,9 +217,6 @@ export function Header() {
                 <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#3DDC97] rounded-full shadow-[0_0_8px_rgba(61,220,151,0.5)]" />
               )}
             </Link>
-
-            {/* Slanted divider line before center logo */}
-            <div className="hidden lg:block h-7 w-[1.5px] bg-[#111111]/20 -skew-x-[20deg] ml-2 xl:ml-3 shrink-0" />
           </div>
 
           {/* Center: Brand Logo (Increased Size) */}

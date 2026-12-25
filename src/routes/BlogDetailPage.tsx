@@ -485,27 +485,27 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
           )}
 
           {/* 6. Direct Enquiry CTA Banner */}
-          <section className="bg-[#111111] text-[#FFFFFF] py-12 sm:py-16">
+          <section className="bg-[#CFE3F7] text-[#111111] py-12 sm:py-16 border-t border-[#111111]/10">
             <div className="site-container max-w-4xl text-center">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#3DDC97]">
+              <span className="inline-block px-3 py-0.5 rounded-full bg-[#3DDC97] text-xs font-bold uppercase tracking-widest text-[#111111]">
                 Industrial Motor Quotation & Technical Support
               </span>
-              <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#FFFFFF]">
+              <h2 className="mt-3 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#111111]">
                 Looking for Reliable Electric or Vibratory Motors?
               </h2>
-              <p className="mt-3 text-sm sm:text-base text-[#FFFFFF]/80 max-w-xl mx-auto">
+              <p className="mt-3 text-sm sm:text-base text-[#111111]/80 max-w-xl mx-auto">
                 Connect with Pavitra Industries engineers for exact motor sizing, torque calculations, 3D CAD models, and rapid delivery quotations.
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-3">
                 <Link
                   href="/contact-us/"
-                  className="rounded-md bg-[#3DDC97] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#111111] hover:bg-[#FFFFFF] transition-colors shadow-sm"
+                  className="rounded-md bg-[#3DDC97] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#111111] hover:bg-[#111111] hover:text-[#FFFFFF] transition-colors shadow-sm"
                 >
                   Send Technical Enquiry
                 </Link>
                 <a
                   href="tel:+919724925394"
-                  className="rounded-md border border-[#FFFFFF]/30 bg-[#FFFFFF]/10 px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#FFFFFF]/20 hover:border-[#3DDC97] transition-colors"
+                  className="rounded-md border border-[#111111]/25 bg-[#FFFFFF] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#111111] hover:bg-[#3DDC97] hover:border-[#3DDC97] transition-colors"
                 >
                   Call +91 97249 25394
                 </a>

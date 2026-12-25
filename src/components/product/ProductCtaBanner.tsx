@@ -14,7 +14,7 @@ export function ProductCtaBanner({
   return (
     <section className="site-container py-12 md:py-20 overflow-hidden">
       <motion.div
-        className="relative overflow-hidden rounded-2xl bg-[#111111] px-6 py-12 text-[#FFFFFF] shadow-xl md:px-12 md:py-16"
+        className="relative overflow-hidden rounded-2xl bg-[#CFE3F7] px-6 py-12 text-[#111111] shadow-xl md:px-12 md:py-16"
         initial={{ opacity: 0, y: 25 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2 }}
@@ -29,10 +29,10 @@ export function ProductCtaBanner({
             <p className="text-xs font-semibold uppercase tracking-wider text-[#3DDC97]">
               Technical Consultation & Support
             </p>
-            <h2 className="mt-2 font-serif text-2xl font-bold tracking-tight text-[#FFFFFF] sm:text-3xl md:text-4xl">
+            <h2 className="mt-2 font-serif text-2xl font-bold tracking-tight text-[#111111] sm:text-3xl md:text-4xl">
               {title}
             </h2>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#FFFFFF]/80 sm:text-base">
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#111111]/80 sm:text-base">
               {description}
             </p>
 
@@ -40,13 +40,13 @@ export function ProductCtaBanner({
               <a
                 href="tel:+919724925394"
                 data-testid="product-call-now"
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#3DDC97] px-6 py-3 text-sm font-semibold text-[#111111] shadow-sm transition hover:bg-[#FFFFFF] focus:outline-none focus:ring-2 focus:ring-[#3DDC97] focus:ring-offset-2 focus:ring-offset-[#111111]"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#3DDC97] px-6 py-3 text-sm font-semibold text-[#111111] shadow-sm transition hover:bg-[#111111] hover:text-[#FFFFFF] focus:outline-none focus:ring-2 focus:ring-[#3DDC97] focus:ring-offset-2 focus:ring-offset-[#CFE3F7]"
               >
                 <Phone className="h-4 w-4" /> Call Now
               </a>
               <a
                 href={`mailto:${email}`}
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-[#FFFFFF]/30 bg-[#FFFFFF]/10 px-6 py-3 text-sm font-semibold text-[#FFFFFF] transition hover:bg-[#FFFFFF]/20 hover:border-[#3DDC97] focus:outline-none focus:ring-2 focus:ring-[#3DDC97]"
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-[#111111]/30 bg-[#FFFFFF]/75 px-6 py-3 text-sm font-semibold text-[#111111] transition hover:bg-[#111111] hover:text-[#FFFFFF]/80 hover:border-[#3DDC97] focus:outline-none focus:ring-2 focus:ring-[#3DDC97]"
               >
                 <Mail className="h-4 w-4" /> Email Us <ArrowRight className="h-4 w-4" />
               </a>
@@ -55,7 +55,7 @@ export function ProductCtaBanner({
 
           {/* Right Direct Contact List */}
           <div className="lg:col-span-5">
-            <div className="rounded-xl border border-[#FFFFFF]/15 bg-[#000000]/85 p-6 backdrop-blur-sm">
+            <div className="rounded-xl border border-[#111111]/15 bg-[#FFFFFF]/90 p-6 backdrop-blur-sm">
               <p className="text-xs font-semibold uppercase tracking-wider text-[#3DDC97]">
                 Direct Contact Lines
               </p>
@@ -63,9 +63,9 @@ export function ProductCtaBanner({
                 <li>
                   <a
                     href="tel:+919724925394"
-                    className="flex items-center gap-3 text-[#FFFFFF]/85 transition hover:text-[#3DDC97]"
+                    className="flex items-center gap-3 text-[#111111]/85 transition hover:text-[#111111] hover:underline"
                   >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#3DDC97]/15 text-[#3DDC97]">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#3DDC97]/25 text-[#111111]">
                       <Phone className="h-3.5 w-3.5" />
                     </span>
                     <span className="font-medium">+91 97249 25394</span>
@@ -74,9 +74,9 @@ export function ProductCtaBanner({
                 <li>
                   <a
                     href="tel:+919904860464"
-                    className="flex items-center gap-3 text-[#FFFFFF]/85 transition hover:text-[#3DDC97]"
+                    className="flex items-center gap-3 text-[#111111]/85 transition hover:text-[#111111] hover:underline"
                   >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#3DDC97]/15 text-[#3DDC97]">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#3DDC97]/25 text-[#111111]">
                       <Phone className="h-3.5 w-3.5" />
                     </span>
                     <span className="font-medium">+91 99048 60464</span>
@@ -85,20 +85,20 @@ export function ProductCtaBanner({
                 <li>
                   <a
                     href="tel:+919925779053"
-                    className="flex items-center gap-3 text-[#FFFFFF]/85 transition hover:text-[#3DDC97]"
+                    className="flex items-center gap-3 text-[#111111]/85 transition hover:text-[#111111] hover:underline"
                   >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#3DDC97]/15 text-[#3DDC97]">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#3DDC97]/25 text-[#111111]">
                       <Phone className="h-3.5 w-3.5" />
                     </span>
                     <span className="font-medium">+91 99257 79053</span>
                   </a>
                 </li>
-                <li className="pt-2 border-t border-[#FFFFFF]/15">
+                <li className="pt-2 border-t border-[#111111]/15">
                   <a
                     href={`mailto:${email}`}
-                    className="flex items-center gap-3 text-[#FFFFFF]/85 transition hover:text-[#3DDC97]"
+                    className="flex items-center gap-3 text-[#111111]/85 transition hover:text-[#111111] hover:underline"
                   >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-neutral-800 text-white">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#3DDC97]/25 text-[#111111]">
                       <Mail className="h-3.5 w-3.5" />
                     </span>
                     <span className="font-medium truncate">{email}</span>

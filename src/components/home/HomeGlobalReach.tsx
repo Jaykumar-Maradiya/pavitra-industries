@@ -23,7 +23,7 @@ export function HomeGlobalReach() {
             {['Europe', 'Africa', 'Russia'].map((item, idx) => (
               <motion.span
                 key={item}
-                className="border border-[#111111]/25 bg-white hover:bg-[#111111] hover:text-[#3DDC97] hover:border-[#111111] px-5 py-3 text-sm font-semibold transition-colors duration-200 cursor-default"
+                className="border border-[#111111]/25 bg-white hover:bg-[#CFE3F7] hover:text-[#111111] hover:border-[#3DDC97] px-5 py-3 text-sm font-semibold transition-colors duration-200 cursor-default"
                 initial={{ opacity: 0, y: 15 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
