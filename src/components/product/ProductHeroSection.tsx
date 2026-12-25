@@ -43,7 +43,7 @@ export function ProductHeroSection({
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
         >
-          <h1 className="font-serif text-3xl font-bold tracking-tight text-[#1E293B] sm:text-4xl md:text-5xl">
+          <h1 className="font-serif text-3xl font-bold tracking-tight text-[#111111] sm:text-4xl md:text-5xl">
             {title}
           </h1>
 
@@ -67,13 +67,13 @@ export function ProductHeroSection({
             <Link
               href="/contact-us/"
               data-testid="product-hero-enquire-btn"
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#1E293B] px-6 py-3 text-sm font-semibold text-[#FFFFFF] shadow-sm transition hover:bg-[#3DDC97] hover:text-[#1E293B] focus:outline-none focus:ring-2 focus:ring-[#1E293B] focus:ring-offset-2"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#111111] px-6 py-3 text-sm font-semibold text-[#FFFFFF] shadow-sm transition hover:bg-[#3DDC97] hover:text-[#111111] focus:outline-none focus:ring-2 focus:ring-[#111111] focus:ring-offset-2"
             >
               Enquire About This Motor <ArrowRight className="h-4 w-4" />
             </Link>
             <a
               href="tel:+919724925394"
-              className="inline-flex items-center justify-center gap-2 rounded-md border border-[#1E293B]/25 bg-[#CFE3F7] px-6 py-3 text-sm font-semibold text-[#1E293B] transition hover:bg-[#1E293B] hover:text-[#FFFFFF] focus:outline-none focus:ring-2 focus:ring-[#1E293B]"
+              className="inline-flex items-center justify-center gap-2 rounded-md border border-[#111111]/25 bg-[#FFFFFF] px-6 py-3 text-sm font-semibold text-[#111111] transition hover:bg-[#111111] hover:text-[#FFFFFF] focus:outline-none focus:ring-2 focus:ring-[#111111]"
             >
               Call: +91 97249 25394
             </a>
@@ -94,8 +94,8 @@ export function ProductHeroSection({
                 onClick={() => setActiveTab('360')}
                 className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition ${
                   activeTab === '360'
-                    ? 'bg-[#1E293B] text-[#3DDC97] shadow-sm'
-                    : 'bg-[#CFE3F7] text-[#1E293B] hover:bg-[#1E293B]/10'
+                    ? 'bg-[#111111] text-[#3DDC97] shadow-sm'
+                    : 'bg-[#FFFFFF] text-[#111111] hover:bg-[#111111]/10'
                 }`}
               >
                 <Rotate3d className="h-3.5 w-3.5" />
@@ -106,8 +106,8 @@ export function ProductHeroSection({
                 onClick={() => setActiveTab('gallery')}
                 className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition ${
                   activeTab === 'gallery'
-                    ? 'bg-[#1E293B] text-[#3DDC97] shadow-sm'
-                    : 'bg-[#CFE3F7] text-[#1E293B] hover:bg-[#1E293B]/10'
+                    ? 'bg-[#111111] text-[#3DDC97] shadow-sm'
+                    : 'bg-[#FFFFFF] text-[#111111] hover:bg-[#111111]/10'
                 }`}
               >
                 <ImageIcon className="h-3.5 w-3.5" />
@@ -139,7 +139,7 @@ export function ProductHeroSection({
                   <button
                     type="button"
                     onClick={prevSlide}
-                    className="absolute left-6 top-1/2 -translate-y-1/2 rounded-full border border-[#1E293B]/20 bg-[#FFFFFF]/90 p-2 text-[#1E293B] shadow-md backdrop-blur-sm transition hover:bg-[#1E293B] hover:text-[#3DDC97] focus:outline-none"
+                    className="absolute left-6 top-1/2 -translate-y-1/2 rounded-full border border-[#111111]/20 bg-[#FFFFFF]/90 p-2 text-[#111111] shadow-md backdrop-blur-sm transition hover:bg-[#111111] hover:text-[#3DDC97] focus:outline-none"
                     aria-label="Previous slide"
                   >
                     <ChevronLeft className="h-5 w-5" />
@@ -147,7 +147,7 @@ export function ProductHeroSection({
                   <button
                     type="button"
                     onClick={nextSlide}
-                    className="absolute right-6 top-1/2 -translate-y-1/2 rounded-full border border-[#1E293B]/20 bg-[#FFFFFF]/90 p-2 text-[#1E293B] shadow-md backdrop-blur-sm transition hover:bg-[#1E293B] hover:text-[#3DDC97] focus:outline-none"
+                    className="absolute right-6 top-1/2 -translate-y-1/2 rounded-full border border-[#111111]/20 bg-[#FFFFFF]/90 p-2 text-[#111111] shadow-md backdrop-blur-sm transition hover:bg-[#111111] hover:text-[#3DDC97] focus:outline-none"
                     aria-label="Next slide"
                   >
                     <ChevronRight className="h-5 w-5" />

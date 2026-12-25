@@ -45,7 +45,7 @@ export function ProductFaqSection({
   return (
     <section
       id="product-faqs"
-      className="border-t border-[#1E293B]/15 bg-[#CFE3F7] py-14 sm:py-18 lg:py-20"
+      className="border-t border-[#111111]/15 bg-[#FFFFFF] py-14 sm:py-18 lg:py-20"
       aria-labelledby="product-faqs-heading"
     >
       <script
@@ -56,17 +56,17 @@ export function ProductFaqSection({
       <div className="site-container max-w-4xl">
         {/* Section Heading */}
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#1E293B] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#3DDC97] mb-2">
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#3DDC97] mb-2">
             <HelpCircle size={13} className="text-[#3DDC97]" />
             <span>Product FAQs</span>
           </div>
           <h2
             id="product-faqs-heading"
-            className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-[#1E293B]"
+            className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-[#111111]"
           >
             Frequently Asked Questions
           </h2>
-          <p className="mt-2 text-sm sm:text-base text-[#1E293B]/75 max-w-xl mx-auto">
+          <p className="mt-2 text-sm sm:text-base text-[#111111]/75 max-w-xl mx-auto">
             Technical specifications, application guidance, and operating information for Pavitra {productTitle}.
           </p>
         </div>
@@ -77,19 +77,19 @@ export function ProductFaqSection({
             <AccordionItem
               key={faq.id}
               value={faq.id}
-              className="rounded-lg border border-[#1E293B]/15 bg-white px-5 sm:px-6 shadow-xs hover:border-[#1E293B]/40 transition-colors"
+              className="rounded-lg border border-[#111111]/15 bg-white px-5 sm:px-6 shadow-xs hover:border-[#111111]/40 transition-colors"
             >
-              <AccordionTrigger className="py-4 sm:py-5 text-left text-base sm:text-lg font-bold text-[#1E293B] hover:no-underline group">
+              <AccordionTrigger className="py-4 sm:py-5 text-left text-base sm:text-lg font-bold text-[#111111] hover:no-underline group">
                 <div className="flex items-start gap-3 pr-4 text-left">
-                  <span className="shrink-0 mt-0.5 flex h-6 w-6 items-center justify-center rounded-full bg-[#1E293B] text-xs font-extrabold text-[#3DDC97]">
+                  <span className="shrink-0 mt-0.5 flex h-6 w-6 items-center justify-center rounded-full bg-[#111111] text-xs font-extrabold text-[#3DDC97]">
                     {idx + 1}
                   </span>
-                  <span className="group-hover:text-[#1E293B]/80 transition-colors leading-snug">
+                  <span className="group-hover:text-[#111111]/80 transition-colors leading-snug">
                     {faq.question}
                   </span>
                 </div>
               </AccordionTrigger>
-              <AccordionContent className="pb-5 pt-1 text-sm sm:text-base leading-relaxed text-[#1E293B]/80 border-t border-[#1E293B]/10 mt-1 pl-9">
+              <AccordionContent className="pb-5 pt-1 text-sm sm:text-base leading-relaxed text-[#111111]/80 border-t border-[#111111]/10 mt-1 pl-9">
                 <p>{faq.answer}</p>
               </AccordionContent>
             </AccordionItem>
@@ -100,7 +100,7 @@ export function ProductFaqSection({
         <div className="mt-8 text-center">
           <Link
             href="/faqs/"
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#1E293B] hover:underline transition-colors"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#111111] hover:underline transition-colors"
           >
             <span>View All Industrial Motor FAQs</span>
             <ArrowRight size={14} />

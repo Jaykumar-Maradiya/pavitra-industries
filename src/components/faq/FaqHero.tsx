@@ -7,7 +7,7 @@ import { img } from '@/data/site-data';
 
 export function FaqHero() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#1E293B] text-[#FFFFFF] min-h-[340px] sm:min-h-[400px] flex items-center justify-center">
+    <section className="relative w-full overflow-hidden bg-[#111111] text-[#FFFFFF] min-h-[340px] sm:min-h-[400px] flex items-center justify-center">
       {/* Background Graphic */}
       <div className="absolute inset-0 z-0">
         <motion.img
@@ -18,7 +18,7 @@ export function FaqHero() {
           alt="Pavitra Industries Electric & Vibratory Motor Manufacturing"
           className="h-full w-full object-cover object-center lg:object-bottom"
         />
-        <div className="absolute inset-0 bg-[#1E293B]/70 sm:bg-[#1E293B]/65 backdrop-blur-[1px]" />
+        <div className="absolute inset-0 bg-[#111111]/70 sm:bg-[#111111]/65 backdrop-blur-[1px]" />
       </div>
 
       <div className="site-container relative z-10 py-16 sm:py-20 text-center">

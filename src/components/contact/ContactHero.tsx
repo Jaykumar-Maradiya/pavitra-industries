@@ -6,7 +6,7 @@ import { Home, ChevronRight } from 'lucide-react';
 
 export function ContactHero() {
   return (
-    <section className="bg-[#1E293B] text-[#FFFFFF] py-10 sm:py-12 border-b border-[#FFFFFF]/10 overflow-hidden">
+    <section className="bg-[#111111] text-[#FFFFFF] py-10 sm:py-12 border-b border-[#FFFFFF]/10 overflow-hidden">
       <div className="site-container">
         <motion.div
           className="flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#FFFFFF]/70"

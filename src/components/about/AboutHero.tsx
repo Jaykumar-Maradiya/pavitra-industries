@@ -5,7 +5,7 @@ import { img } from '@/data/site-data';
 
 export function AboutHero() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#1E293B] text-[#FFFFFF]">
+    <section className="relative w-full overflow-hidden bg-[#111111] text-[#FFFFFF]">
       {/* Background Image with Crisp Navy Vignette Overlay */}
       <div className="absolute inset-0 z-0">
         <motion.img
@@ -16,7 +16,7 @@ export function AboutHero() {
           alt="Pavitra Industries About Us Banner"
           className="h-full w-full object-cover object-center grayscale contrast-125 brightness-50"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#1E293B]/95 via-[#1E293B]/80 to-[#1E293B]/90" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#111111]/95 via-[#111111]/80 to-[#111111]/90" />
       </div>
 
       <div className="site-container relative z-10 py-16 sm:py-20 md:py-24 text-center">

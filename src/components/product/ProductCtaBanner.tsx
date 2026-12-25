@@ -14,7 +14,7 @@ export function ProductCtaBanner({
   return (
     <section className="site-container py-12 md:py-20 overflow-hidden">
       <motion.div
-        className="relative overflow-hidden rounded-2xl bg-[#1E293B] px-6 py-12 text-[#FFFFFF] shadow-xl md:px-12 md:py-16"
+        className="relative overflow-hidden rounded-2xl bg-[#111111] px-6 py-12 text-[#FFFFFF] shadow-xl md:px-12 md:py-16"
         initial={{ opacity: 0, y: 25 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2 }}
@@ -40,7 +40,7 @@ export function ProductCtaBanner({
               <a
                 href="tel:+919724925394"
                 data-testid="product-call-now"
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#3DDC97] px-6 py-3 text-sm font-semibold text-[#1E293B] shadow-sm transition hover:bg-[#CFE3F7] focus:outline-none focus:ring-2 focus:ring-[#3DDC97] focus:ring-offset-2 focus:ring-offset-[#1E293B]"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#3DDC97] px-6 py-3 text-sm font-semibold text-[#111111] shadow-sm transition hover:bg-[#FFFFFF] focus:outline-none focus:ring-2 focus:ring-[#3DDC97] focus:ring-offset-2 focus:ring-offset-[#111111]"
               >
                 <Phone className="h-4 w-4" /> Call Now
               </a>
@@ -55,7 +55,7 @@ export function ProductCtaBanner({
 
           {/* Right Direct Contact List */}
           <div className="lg:col-span-5">
-            <div className="rounded-xl border border-[#FFFFFF]/15 bg-[#0F172A]/85 p-6 backdrop-blur-sm">
+            <div className="rounded-xl border border-[#FFFFFF]/15 bg-[#000000]/85 p-6 backdrop-blur-sm">
               <p className="text-xs font-semibold uppercase tracking-wider text-[#3DDC97]">
                 Direct Contact Lines
               </p>

@@ -161,7 +161,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
           {/* 2. Article Hero Banner */}
           <section className="site-container max-w-4xl pt-10 sm:pt-14 pb-8">
             <div className="flex flex-wrap items-center gap-3 text-xs mb-4">
-              <span className="inline-flex items-center gap-1 rounded-full bg-[#1E293B] px-3 py-1 font-semibold uppercase tracking-wider text-[#3DDC97]">
+              <span className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3 py-1 font-semibold uppercase tracking-wider text-[#3DDC97]">
                 <Tag size={12} />
                 {post.category}
               </span>
@@ -209,16 +209,16 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                 {/* Table of Contents Box (Mobile & Inline) */}
                 {post.tableOfContents && post.tableOfContents.length > 0 && (
                   <div className="mb-10 rounded-lg border border-neutral-200 bg-neutral-50/80 p-5 sm:p-6 not-prose">
-                    <p className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#1E293B] mb-3">
-                      <BookOpen size={16} className="text-[#1E293B]" />
+                    <p className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#111111] mb-3">
+                      <BookOpen size={16} className="text-[#111111]" />
                       <span>Table of Contents</span>
                     </p>
-                    <ol className="space-y-2 text-xs sm:text-sm text-[#1E293B]/75 list-decimal pl-5">
+                    <ol className="space-y-2 text-xs sm:text-sm text-[#111111]/75 list-decimal pl-5">
                       {post.tableOfContents.map((item) => (
                         <li key={item.id}>
                           <a
                             href={`#${item.id}`}
-                            className="hover:text-[#1E293B] hover:underline font-medium transition-colors"
+                            className="hover:text-[#111111] hover:underline font-medium transition-colors"
                           >
                             {item.title}
                           </a>
@@ -246,7 +246,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                       )}
 
                       {block.callout && (
-                        <div className="my-5 rounded-lg border-l-4 border-[#1E293B] bg-[#3DDC97]/25 p-4 text-sm text-[#1E293B] font-medium leading-relaxed">
+                        <div className="my-5 rounded-lg border-l-4 border-[#111111] bg-[#3DDC97]/25 p-4 text-sm text-[#111111] font-medium leading-relaxed">
                           {block.callout}
                         </div>
                       )}
@@ -261,7 +261,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                         <ul className="mt-5 space-y-2.5">
                           {block.items.map((item, iIdx) => (
                             <li key={iIdx} className="flex items-start gap-2.5 text-sm sm:text-base text-neutral-700 leading-relaxed">
-                              <Check size={18} className="mt-0.5 shrink-0 text-[#1E293B] bg-[#3DDC97] rounded-full p-0.5" />
+                              <Check size={18} className="mt-0.5 shrink-0 text-[#111111] bg-[#3DDC97] rounded-full p-0.5" />
                               <span>{item}</span>
                             </li>
                           ))}
@@ -301,7 +301,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                   <Link
                     href="/blog/"
                     data-testid="article-back-blog"
-                    className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1E293B] hover:underline transition-colors"
+                    className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#111111] hover:underline transition-colors"
                   >
                     <span>Back to all blog articles</span>
                     <ArrowRight size={14} />
@@ -333,7 +333,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                               className="h-12 w-12 object-cover rounded shrink-0 bg-neutral-100"
                             />
                             <div className="min-w-0 flex-1">
-                              <h4 className="text-xs font-bold text-[#1E293B] group-hover:underline truncate transition-colors">
+                              <h4 className="text-xs font-bold text-[#111111] group-hover:underline truncate transition-colors">
                                 {product.title}
                               </h4>
                               <span className="text-[11px] font-semibold text-neutral-500 uppercase tracking-wider inline-flex items-center gap-1 mt-0.5">
@@ -348,20 +348,20 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                 )}
 
                 {/* Factory Manufacturer Info Card */}
-                <div className="rounded-lg border border-[#1E293B]/15 bg-[#CFE3F7] p-5 shadow-xs">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#1E293B]/75">
+                <div className="rounded-lg border border-[#111111]/15 bg-[#FFFFFF] p-5 shadow-xs">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#111111]/75">
                     About Pavitra Industries
                   </span>
-                  <h3 className="text-sm font-extrabold text-[#1E293B] mt-1">
+                  <h3 className="text-sm font-extrabold text-[#111111] mt-1">
                     Motor Manufacturer in Ahmedabad
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#1E293B]/75">
+                  <p className="mt-2 text-xs leading-relaxed text-[#111111]/75">
                     Pavitra Industries has manufactured high-performance industrial electric motors, unbalance vibratory motors, brake motors, and customized OEM motor solutions in Odhav GIDC, Ahmedabad since 2008.
                   </p>
-                  <div className="mt-4 pt-3 border-t border-[#1E293B]/10 flex flex-col gap-2">
+                  <div className="mt-4 pt-3 border-t border-[#111111]/10 flex flex-col gap-2">
                     <Link
                       href="/contact-us/"
-                      className="inline-flex items-center justify-center rounded bg-[#1E293B] py-2 text-xs font-bold uppercase tracking-wider text-[#3DDC97] hover:bg-[#3DDC97] hover:text-[#1E293B] transition-colors"
+                      className="inline-flex items-center justify-center rounded bg-[#111111] py-2 text-xs font-bold uppercase tracking-wider text-[#3DDC97] hover:bg-[#3DDC97] hover:text-[#111111] transition-colors"
                     >
                       Request Quotation
                     </Link>
@@ -382,7 +382,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
             <section id="frequently-asked-questions" className="border-t border-neutral-200 bg-neutral-50/70 py-14 sm:py-18">
               <div className="site-container max-w-4xl">
                 <div className="text-center mb-8">
-                  <div className="inline-flex items-center gap-1.5 rounded-full bg-[#1E293B] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#3DDC97] mb-2">
+                  <div className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#3DDC97] mb-2">
                     <HelpCircle size={13} className="text-[#3DDC97]" />
                     <span>Frequently Asked Questions</span>
                   </div>
@@ -403,7 +403,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                           <span className="shrink-0 flex h-5 w-5 items-center justify-center rounded-full bg-neutral-100 text-xs font-bold text-neutral-700">
                             {idx + 1}
                           </span>
-                          <span className="group-hover:text-[#1E293B]/80 transition-colors">
+                          <span className="group-hover:text-[#111111]/80 transition-colors">
                             {faq.question}
                           </span>
                         </div>
@@ -428,7 +428,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                   </h2>
                   <Link
                     href="/blog/"
-                    className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1E293B] hover:underline transition-colors"
+                    className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#111111] hover:underline transition-colors"
                   >
                     <span>View all</span>
                     <ArrowRight size={13} />
@@ -454,15 +454,15 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                             </Link>
                           </div>
                           <div className="p-4 sm:p-5">
-                            <span className="text-[11px] font-semibold uppercase tracking-wider text-[#1E293B]/70">
+                            <span className="text-[11px] font-semibold uppercase tracking-wider text-[#111111]/70">
                               {rBlog.category}
                             </span>
-                            <h3 className="text-sm sm:text-base font-bold text-[#1E293B] group-hover:underline transition-colors line-clamp-2 mt-1">
+                            <h3 className="text-sm sm:text-base font-bold text-[#111111] group-hover:underline transition-colors line-clamp-2 mt-1">
                               <Link href={rUrl}>
                                 {rBlog.title}
                               </Link>
                             </h3>
-                            <p className="mt-2 text-xs text-[#1E293B]/70 line-clamp-2">
+                            <p className="mt-2 text-xs text-[#111111]/70 line-clamp-2">
                               {rBlog.excerpt}
                             </p>
                           </div>
@@ -470,7 +470,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                         <div className="px-4 pb-4 sm:px-5 sm:pb-5 pt-0">
                           <Link
                             href={rUrl}
-                            className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-[#1E293B] group-hover:underline transition-colors"
+                            className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-[#111111] group-hover:underline transition-colors"
                           >
                             <span>Read Guide</span>
                             <ArrowRight size={12} />
@@ -485,7 +485,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
           )}
 
           {/* 6. Direct Enquiry CTA Banner */}
-          <section className="bg-[#1E293B] text-[#FFFFFF] py-12 sm:py-16">
+          <section className="bg-[#111111] text-[#FFFFFF] py-12 sm:py-16">
             <div className="site-container max-w-4xl text-center">
               <span className="text-xs font-bold uppercase tracking-widest text-[#3DDC97]">
                 Industrial Motor Quotation & Technical Support
@@ -499,7 +499,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
               <div className="mt-6 flex flex-wrap justify-center gap-3">
                 <Link
                   href="/contact-us/"
-                  className="rounded-md bg-[#3DDC97] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#1E293B] hover:bg-[#CFE3F7] transition-colors shadow-sm"
+                  className="rounded-md bg-[#3DDC97] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#111111] hover:bg-[#FFFFFF] transition-colors shadow-sm"
                 >
                   Send Technical Enquiry
                 </Link>

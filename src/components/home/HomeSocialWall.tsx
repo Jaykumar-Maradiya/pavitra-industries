@@ -58,7 +58,7 @@ export function HomeSocialWall() {
   const displayImages = [...images, ...images];
 
   return (
-    <section className="bg-[#CFE3F7] py-20 md:py-28 border-t border-[#1E293B]/10 overflow-hidden">
+    <section className="bg-[#FFFFFF] py-20 md:py-28 border-t border-[#111111]/10 overflow-hidden">
       <div className="site-container">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-8">
           <motion.div
@@ -67,9 +67,9 @@ export function HomeSocialWall() {
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
           >
-            <p className="section-kicker !text-[#1E293B]/70">On the floor</p>
-            <h2 className="section-title !text-[#1E293B]">Live From Pavitra Industries</h2>
-            <p className="body-copy !text-[#1E293B]/75 mt-3 max-w-2xl">
+            <p className="section-kicker !text-[#111111]/70">On the floor</p>
+            <h2 className="section-title !text-[#111111]">Live From Pavitra Industries</h2>
+            <p className="body-copy !text-[#111111]/75 mt-3 max-w-2xl">
               Every post tells a story — of innovation, quality, and customer satisfaction. Explore our social media wall to see real-time updates, new product launches, and how our motors are making an impact globally.
             </p>
           </motion.div>
@@ -85,7 +85,7 @@ export function HomeSocialWall() {
               type="button"
               onClick={() => scroll('left')}
               aria-label="Scroll left"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#1E293B] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#3DDC97] hover:text-[#1E293B] active:scale-95 cursor-pointer"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#111111] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#3DDC97] hover:text-[#111111] active:scale-95 cursor-pointer"
             >
               <ChevronLeft size={20} />
             </button>
@@ -93,7 +93,7 @@ export function HomeSocialWall() {
               type="button"
               onClick={() => scroll('right')}
               aria-label="Scroll right"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#1E293B] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#3DDC97] hover:text-[#1E293B] active:scale-95 cursor-pointer"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#111111] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#3DDC97] hover:text-[#111111] active:scale-95 cursor-pointer"
             >
               <ChevronRight size={20} />
             </button>
@@ -126,7 +126,7 @@ export function HomeSocialWall() {
           {displayImages.map((image, index) => (
             <div
               key={`${image}-${index}`}
-              className="h-48 w-48 sm:h-56 sm:w-56 md:h-64 md:w-64 shrink-0 overflow-hidden rounded-xl border border-[#1E293B]/15 bg-white shadow-xs hover:border-[#1E293B] hover:shadow-md transition-all duration-300"
+              className="h-48 w-48 sm:h-56 sm:w-56 md:h-64 md:w-64 shrink-0 overflow-hidden rounded-xl border border-[#111111]/15 bg-white shadow-xs hover:border-[#111111] hover:shadow-md transition-all duration-300"
             >
               <img
                 src={img(image)}

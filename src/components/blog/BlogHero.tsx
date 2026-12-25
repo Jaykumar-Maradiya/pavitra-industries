@@ -5,7 +5,7 @@ import { img } from '@/data/site-data';
 
 export function BlogHero() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#1E293B] text-[#FFFFFF] min-h-[380px] sm:min-h-[460px] lg:min-h-[531px] flex items-center justify-center">
+    <section className="relative w-full overflow-hidden bg-[#111111] text-[#FFFFFF] min-h-[380px] sm:min-h-[460px] lg:min-h-[531px] flex items-center justify-center">
       {/* Original Pavitra Industries Blog Hero Banner with integrated motor cards in graphic */}
       <div className="absolute inset-0 z-0">
         <motion.img
@@ -17,7 +17,7 @@ export function BlogHero() {
           className="h-full w-full object-cover object-center lg:object-bottom"
         />
         {/* Subtle navy gradient overlay to ensure text contrast */}
-        <div className="absolute inset-0 bg-[#1E293B]/55 sm:bg-[#1E293B]/50" />
+        <div className="absolute inset-0 bg-[#111111]/55 sm:bg-[#111111]/50" />
       </div>
 
       <div className="site-container relative z-10 py-20 sm:py-24 text-center">

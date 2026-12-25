@@ -13,51 +13,51 @@ export function ContactInfo() {
       transition={{ duration: 0.6, ease: 'easeOut' }}
     >
       <div>
-        <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold uppercase tracking-tight text-[#1E293B] leading-tight">
+        <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold uppercase tracking-tight text-[#111111] leading-tight">
           Looking for a Reliable Single Phase Motor?
         </h2>
-        <p className="mt-3 text-sm sm:text-[15px] leading-relaxed text-[#1E293B]/75">
+        <p className="mt-3 text-sm sm:text-[15px] leading-relaxed text-[#111111]/75">
           Let our experts help you choose the ideal single phase motor for your specific application.
         </p>
 
         {/* Timeline Style Contact List matching reference structure */}
-        <div className="relative mt-8 pl-8 sm:pl-9 before:content-[''] before:absolute before:left-3 before:top-2 before:bottom-2 before:w-[3px] before:bg-[#1E293B] space-y-7">
+        <div className="relative mt-8 pl-8 sm:pl-9 before:content-[''] before:absolute before:left-3 before:top-2 before:bottom-2 before:w-[3px] before:bg-[#111111] space-y-7">
           {/* Company Name */}
           <div className="relative">
-            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
-            <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#1E293B]">
+            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#111111] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
+            <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#111111]">
               Company Name :
             </h3>
-            <p className="text-sm sm:text-base font-semibold text-[#1E293B]/85 mt-1">
+            <p className="text-sm sm:text-base font-semibold text-[#111111]/85 mt-1">
               Pavitra Industries
             </p>
           </div>
 
           {/* Phone No */}
           <div className="relative">
-            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
-            <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#1E293B]">
+            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#111111] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
+            <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#111111]">
               Phone No :
             </h3>
-            <div className="mt-1 flex flex-col gap-1 text-sm sm:text-base font-semibold text-[#1E293B]/85">
+            <div className="mt-1 flex flex-col gap-1 text-sm sm:text-base font-semibold text-[#111111]/85">
               <a
                 href="tel:9724925394"
                 data-testid="contact-phone-1"
-                className="hover:text-[#1E293B] hover:underline transition-colors"
+                className="hover:text-[#111111] hover:underline transition-colors"
               >
                 +91 97249 25394
               </a>
               <a
                 href="tel:9904860464"
                 data-testid="contact-phone-2"
-                className="hover:text-[#1E293B] hover:underline transition-colors"
+                className="hover:text-[#111111] hover:underline transition-colors"
               >
                 +91 99048 60464
               </a>
               <a
                 href="tel:9925779053"
                 data-testid="contact-phone-3"
-                className="hover:text-[#1E293B] hover:underline transition-colors"
+                className="hover:text-[#111111] hover:underline transition-colors"
               >
                 +91 99257 79053
               </a>
@@ -66,25 +66,25 @@ export function ContactInfo() {
 
           {/* Address */}
           <div className="relative">
-            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
-            <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#1E293B]">
+            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#111111] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
+            <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#111111]">
               Address :
             </h3>
-            <p className="text-xs sm:text-sm leading-relaxed text-[#1E293B]/80 mt-1">
+            <p className="text-xs sm:text-sm leading-relaxed text-[#111111]/80 mt-1">
               Plot No.78 Odhav GIDC, Shed No. 09, Anukul Industrial Estate, Ambika Nagar Road, Nr. National Tank, Odhav, Ahmedabad, Gujarat, 382415
             </p>
           </div>
 
           {/* Email ID */}
           <div className="relative">
-            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#1E293B] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
-            <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#1E293B]">
+            <span className="absolute -left-[30.5px] sm:-left-[34.5px] top-1.5 h-4 w-4 rounded-full border-2 border-[#111111] bg-[#3DDC97] ring-4 ring-[#FFFFFF]" />
+            <h3 className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#111111]">
               Email ID :
             </h3>
             <a
               href={`mailto:${email}`}
               data-testid="contact-email"
-              className="text-sm sm:text-base font-semibold text-[#1E293B] hover:underline mt-1 block"
+              className="text-sm sm:text-base font-semibold text-[#111111] hover:underline mt-1 block"
             >
               {email}
             </a>

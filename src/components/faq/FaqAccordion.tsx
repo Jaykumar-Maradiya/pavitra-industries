@@ -122,8 +122,8 @@ export function FaqAccordion() {
               onClick={() => handleCategoryChange('All')}
               className={`rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
                 selectedCategory === 'All'
-                  ? 'bg-[#1E293B] text-[#3DDC97] shadow-sm'
-                  : 'bg-[#CFE3F7] text-[#1E293B] hover:bg-[#1E293B]/10'
+                  ? 'bg-[#111111] text-[#3DDC97] shadow-sm'
+                  : 'bg-[#FFFFFF] text-[#111111] hover:bg-[#111111]/10'
               }`}
             >
               All FAQs ({allFaqs.length})
@@ -138,8 +138,8 @@ export function FaqAccordion() {
                   onClick={() => handleCategoryChange(cat)}
                   className={`rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
                     selectedCategory === cat
-                      ? 'bg-[#1E293B] text-[#3DDC97] shadow-sm'
-                      : 'bg-[#CFE3F7] text-[#1E293B] hover:bg-[#1E293B]/10'
+                      ? 'bg-[#111111] text-[#3DDC97] shadow-sm'
+                      : 'bg-[#FFFFFF] text-[#111111] hover:bg-[#111111]/10'
                   }`}
                 >
                   {cat} ({count})
@@ -172,7 +172,7 @@ export function FaqAccordion() {
                   setSearchQuery('');
                   setCurrentPage(1);
                 }}
-                className="text-xs text-[#1E293B] hover:text-[#3DDC97] font-semibold hover:underline w-fit"
+                className="text-xs text-[#111111] hover:text-[#3DDC97] font-semibold hover:underline w-fit"
               >
                 Reset filters
               </button>
@@ -192,10 +192,10 @@ export function FaqAccordion() {
                 >
                   <AccordionTrigger className="py-5 text-left text-base sm:text-lg font-bold text-neutral-900 hover:no-underline group">
                     <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 pr-4 text-left">
-                      <span className="shrink-0 text-xs font-semibold uppercase tracking-wider text-[#1E293B] bg-[#3DDC97]/50 border border-[#3DDC97] px-2.5 py-0.5 rounded-full w-fit">
+                      <span className="shrink-0 text-xs font-semibold uppercase tracking-wider text-[#111111] bg-[#3DDC97]/50 border border-[#3DDC97] px-2.5 py-0.5 rounded-full w-fit">
                         {faq.category}
                       </span>
-                      <span className="group-hover:text-[#1E293B] group-hover:underline transition-colors">
+                      <span className="group-hover:text-[#111111] group-hover:underline transition-colors">
                         {faq.question}
                       </span>
                     </div>
@@ -211,7 +211,7 @@ export function FaqAccordion() {
                           <Link
                             key={slug}
                             href={`/${slug}/`}
-                            className="inline-flex items-center gap-1 font-medium text-[#1E293B] hover:text-[#3DDC97] bg-[#CFE3F7] px-2 py-0.5 rounded transition-colors"
+                            className="inline-flex items-center gap-1 font-medium text-[#111111] hover:text-[#3DDC97] bg-[#FFFFFF] px-2 py-0.5 rounded transition-colors"
                           >
                             <span>{slug.replace(/-/g, ' ')}</span>
                             <ArrowRight size={10} />
@@ -317,7 +317,7 @@ export function FaqAccordion() {
           <div className="flex shrink-0 flex-wrap gap-3">
             <Link
               href="/contact-us/"
-              className="inline-flex items-center justify-center rounded-md bg-[#1E293B] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#3DDC97] hover:text-[#1E293B] transition-colors shadow-sm"
+              className="inline-flex items-center justify-center rounded-md bg-[#111111] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#3DDC97] hover:text-[#111111] transition-colors shadow-sm"
             >
               Contact Engineering
             </Link>
