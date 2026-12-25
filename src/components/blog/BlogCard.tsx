@@ -19,7 +19,7 @@ export type BlogPostItem = {
 export function BlogCard({ post }: { post: BlogPostItem }) {
   return (
     <motion.article
-      className="group flex flex-col justify-between rounded-lg border border-[#14213D]/15 bg-white shadow-xs hover:shadow-xl hover:border-[#14213D] transition-all duration-300 overflow-hidden"
+      className="group flex flex-col justify-between rounded-lg border border-[#0F1E36]/15 bg-white shadow-xs hover:shadow-xl hover:border-[#0F1E36] transition-all duration-300 overflow-hidden"
       initial={{ opacity: 0, y: 25 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.1 }}
@@ -42,18 +42,18 @@ export function BlogCard({ post }: { post: BlogPostItem }) {
               />
             </Link>
             {post.category && (
-              <span className="absolute top-3 left-3 bg-[#14213D]/90 backdrop-blur-xs text-[#DFFF4F] text-[10.5px] font-bold px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
+              <span className="absolute top-3 left-3 bg-[#0F1E36]/90 backdrop-blur-xs text-[#D97706] text-[10.5px] font-bold px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
                 {post.category}
               </span>
             )}
           </div>
         ) : (
-          <div className="relative aspect-[16/10] w-full flex items-center justify-center bg-[#14213D] border-b border-[#14213D] text-[#F5F5F0] p-6">
+          <div className="relative aspect-[16/10] w-full flex items-center justify-center bg-[#0F1E36] border-b border-[#0F1E36] text-[#F8F9FA] p-6">
             <div className="flex flex-col items-center justify-center text-center">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#DFFF4F] text-[#14213D] mb-2 group-hover:scale-110 transition-transform">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#D97706] text-[#0F1E36] mb-2 group-hover:scale-110 transition-transform">
                 <BookOpen size={24} />
               </div>
-              <span className="font-mono text-xs uppercase tracking-widest text-[#DFFF4F] font-semibold">
+              <span className="font-mono text-xs uppercase tracking-widest text-[#D97706] font-semibold">
                 Pavitra Journal • 0{post.index + 1}
               </span>
             </div>
@@ -78,13 +78,13 @@ export function BlogCard({ post }: { post: BlogPostItem }) {
             </div>
           )}
 
-          <h2 className="text-base sm:text-lg font-bold text-[#14213D] leading-snug group-hover:text-[#14213D]/80 transition-colors line-clamp-2">
+          <h2 className="text-base sm:text-lg font-bold text-[#0F1E36] leading-snug group-hover:text-[#0F1E36]/80 transition-colors line-clamp-2">
             <Link href={post.slug} className="hover:underline">
               {post.title}
             </Link>
           </h2>
 
-          <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#14213D]/70 line-clamp-3">
+          <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#0F1E36]/70 line-clamp-3">
             {post.excerpt}
           </p>
         </div>
@@ -95,7 +95,7 @@ export function BlogCard({ post }: { post: BlogPostItem }) {
         <Link
           href={post.slug}
           data-testid={`link-blog-post-${post.index}`}
-          className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#14213D] group-hover:underline transition-colors"
+          className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#0F1E36] group-hover:underline transition-colors"
         >
           <span>Read Full Article</span>
           <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />

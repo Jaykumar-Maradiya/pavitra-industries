@@ -51,7 +51,7 @@ export function AboutIntroduction() {
   ];
 
   return (
-    <section className="bg-white text-[#14213D] py-16 sm:py-20 lg:py-24 border-b border-[#14213D]/10 overflow-hidden">
+    <section className="bg-white text-[#0F1E36] py-16 sm:py-20 lg:py-24 border-b border-[#0F1E36]/10 overflow-hidden">
       <div className="site-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Left Column: Image with Experience Badge */}
@@ -64,7 +64,7 @@ export function AboutIntroduction() {
           >
             <div className="relative mx-auto max-w-[460px] lg:max-w-none">
               <motion.div
-                className="relative overflow-hidden rounded-md border-4 border-[#14213D] shadow-2xl bg-[#F5F5F0] group"
+                className="relative overflow-hidden rounded-md border-4 border-[#0F1E36] shadow-2xl bg-[#F8F9FA] group"
                 whileHover={{ scale: 1.02 }}
                 transition={{ duration: 0.3 }}
               >
@@ -77,21 +77,21 @@ export function AboutIntroduction() {
 
               {/* Floating Years of Experience Badge */}
               <motion.div
-                className="absolute -bottom-6 -right-4 sm:-bottom-7 sm:-right-6 bg-[#14213D] text-[#F5F5F0] px-5 py-4 sm:px-6 sm:py-5 rounded-md shadow-2xl border-2 border-[#DFFF4F]/40 flex items-center gap-4"
+                className="absolute -bottom-6 -right-4 sm:-bottom-7 sm:-right-6 bg-[#0F1E36] text-[#F8F9FA] px-5 py-4 sm:px-6 sm:py-5 rounded-md shadow-2xl border-2 border-[#D97706]/40 flex items-center gap-4"
                 initial={{ opacity: 0, scale: 0.8, y: 20 }}
                 whileInView={{ opacity: 1, scale: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.3, ease: 'easeOut' }}
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
               >
-                <div className="flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-[#DFFF4F] text-[#14213D] shrink-0">
-                  <Award size={28} className="text-[#14213D]" />
+                <div className="flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-[#D97706] text-[#0F1E36] shrink-0">
+                  <Award size={28} className="text-[#0F1E36]" />
                 </div>
                 <div>
-                  <div className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#DFFF4F] leading-none">
+                  <div className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#D97706] leading-none">
                     <AnimatedCounter value={15} suffix="+" delay={0.4} duration={1.2} />
                   </div>
-                  <div className="text-[11px] sm:text-xs font-semibold tracking-wider uppercase text-[#F5F5F0]/80 mt-1">
+                  <div className="text-[11px] sm:text-xs font-semibold tracking-wider uppercase text-[#F8F9FA]/80 mt-1">
                     Years of Experience
                   </div>
                 </div>
@@ -109,32 +109,32 @@ export function AboutIntroduction() {
           >
             {/* Title */}
             <motion.h2
-              className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-[#14213D] leading-tight uppercase"
+              className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-[#0F1E36] leading-tight uppercase"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
               Engineering Vibrations{' '}
-              <span className="text-[#14213D]/60 font-bold block sm:inline">
+              <span className="text-[#0F1E36]/60 font-bold block sm:inline">
                 That Move the World
               </span>
             </motion.h2>
 
             {/* Paragraphs */}
             <motion.div
-              className="mt-5 space-y-4 text-sm sm:text-[15px] leading-relaxed text-[#14213D]/80"
+              className="mt-5 space-y-4 text-sm sm:text-[15px] leading-relaxed text-[#0F1E36]/80"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
               <p>
-                With over 15 years of experience, <strong className="text-[#14213D]">Pavitra Industries</strong> is a leading ISO 9001:2008 certified manufacturer of vibratory motors and vibration equipment. From construction to chemical, food to pharma — our motors are trusted across industries to power essential processes like conveying, compacting, feeding, screening, and more.
+                With over 15 years of experience, <strong className="text-[#0F1E36]">Pavitra Industries</strong> is a leading ISO 9001:2008 certified manufacturer of vibratory motors and vibration equipment. From construction to chemical, food to pharma — our motors are trusted across industries to power essential processes like conveying, compacting, feeding, screening, and more.
               </p>
               <p>
-                Founded with a clear purpose — <em className="text-[#14213D]">to bring reliable and powerful vibration solutions to Indian and global industries</em> — today we proudly export to countries across{' '}
-                <strong className="text-[#14213D] font-semibold">Europe, Africa, Russia, and Asia</strong>.
+                Founded with a clear purpose — <em className="text-[#0F1E36]">to bring reliable and powerful vibration solutions to Indian and global industries</em> — today we proudly export to countries across{' '}
+                <strong className="text-[#0F1E36] font-semibold">Europe, Africa, Russia, and Asia</strong>.
               </p>
             </motion.div>
 
@@ -142,13 +142,13 @@ export function AboutIntroduction() {
             <div className="mt-8 space-y-5">
               {skills.map((skill, index) => (
                 <div key={skill.label}>
-                  <div className="flex justify-between items-center mb-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#14213D]">
+                  <div className="flex justify-between items-center mb-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0F1E36]">
                     <span>{skill.label}</span>
                     <AnimatedCounter value={skill.percentage} delay={0.2 + index * 0.15} />
                   </div>
-                  <div className="h-2.5 w-full bg-[#F5F5F0] rounded-full overflow-hidden p-0.5 border border-[#14213D]/20">
+                  <div className="h-2.5 w-full bg-[#F8F9FA] rounded-full overflow-hidden p-0.5 border border-[#0F1E36]/20">
                     <motion.div
-                      className="h-full bg-[#14213D] rounded-full"
+                      className="h-full bg-[#0F1E36] rounded-full"
                       initial={{ width: 0 }}
                       whileInView={{ width: `${skill.percentage}%` }}
                       viewport={{ once: true }}

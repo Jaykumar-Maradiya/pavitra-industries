@@ -180,7 +180,7 @@ export function ProductPage({ product }: { product: Product }) {
                   <span className="font-mono text-xs font-bold uppercase tracking-widest text-neutral-500">
                     Precision 3D Inspection
                   </span>
-                  <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#14213D] uppercase">
+                  <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0F1E36] uppercase">
                     360° Interactive Motor View
                   </h2>
                   <p className="mt-2 text-sm text-neutral-600 max-w-lg mx-auto">

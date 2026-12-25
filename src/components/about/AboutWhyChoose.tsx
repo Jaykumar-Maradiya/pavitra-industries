@@ -23,7 +23,7 @@ export function AboutWhyChoose() {
   ];
 
   return (
-    <section className="bg-white py-16 sm:py-20 lg:py-24 border-b border-[#14213D]/10 overflow-hidden">
+    <section className="bg-white py-16 sm:py-20 lg:py-24 border-b border-[#0F1E36]/10 overflow-hidden">
       <div className="site-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Left Column: Heading, intro, and 3 points */}
@@ -35,34 +35,34 @@ export function AboutWhyChoose() {
             transition={{ duration: 0.6, ease: 'easeOut' }}
           >
             <motion.h2
-              className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-[#14213D] leading-tight uppercase"
+              className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-[#0F1E36] leading-tight uppercase"
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5 }}
             >
               Why Choose{' '}
-              <span className="text-[#14213D]/60 font-bold block sm:inline">
+              <span className="text-[#0F1E36]/60 font-bold block sm:inline">
                 That Move the World
               </span>
             </motion.h2>
 
             <motion.p
-              className="mt-4 text-sm sm:text-base leading-relaxed text-[#14213D]/80"
+              className="mt-4 text-sm sm:text-base leading-relaxed text-[#0F1E36]/80"
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.15 }}
             >
-              At <strong className="text-[#14213D]">Pavitra Industries</strong>, we don’t just manufacture motors — we engineer{' '}
-              <strong className="text-[#14213D]">trust, precision, and performance</strong>. With over 15 years of experience and a global customer base, we are the preferred choice for industries that demand vibration solutions they can rely on.
+              At <strong className="text-[#0F1E36]">Pavitra Industries</strong>, we don’t just manufacture motors — we engineer{' '}
+              <strong className="text-[#0F1E36]">trust, precision, and performance</strong>. With over 15 years of experience and a global customer base, we are the preferred choice for industries that demand vibration solutions they can rely on.
             </motion.p>
 
             <div className="mt-8 space-y-6">
               {points.map((pt, idx) => (
                 <motion.div
                   key={pt.title}
-                  className="flex gap-4 sm:gap-5 items-start p-4 sm:p-5 rounded-md border border-[#14213D]/15 bg-[#F5F5F0] hover:bg-white hover:border-[#14213D] transition-all duration-200"
+                  className="flex gap-4 sm:gap-5 items-start p-4 sm:p-5 rounded-md border border-[#0F1E36]/15 bg-[#F8F9FA] hover:bg-white hover:border-[#0F1E36] transition-all duration-200"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -73,14 +73,14 @@ export function AboutWhyChoose() {
                   }}
                   whileHover={{ x: 4, transition: { duration: 0.2 } }}
                 >
-                  <div className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded bg-[#14213D] text-[#DFFF4F] font-mono font-bold text-xs sm:text-sm shrink-0">
+                  <div className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded bg-[#0F1E36] text-[#D97706] font-mono font-bold text-xs sm:text-sm shrink-0">
                     0{idx + 1}
                   </div>
                   <div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#14213D] uppercase tracking-wide">
+                    <h3 className="text-base sm:text-lg font-bold text-[#0F1E36] uppercase tracking-wide">
                       {pt.title}
                     </h3>
-                    <p className="mt-1.5 text-xs sm:text-sm leading-relaxed text-[#14213D]/75">
+                    <p className="mt-1.5 text-xs sm:text-sm leading-relaxed text-[#0F1E36]/75">
                       {pt.description}
                     </p>
                   </div>
@@ -98,7 +98,7 @@ export function AboutWhyChoose() {
             transition={{ duration: 0.6, ease: 'easeOut' }}
           >
             <motion.div
-              className="relative overflow-hidden rounded-md border-4 border-[#14213D] shadow-2xl bg-[#F5F5F0] group"
+              className="relative overflow-hidden rounded-md border-4 border-[#0F1E36] shadow-2xl bg-[#F8F9FA] group"
               whileHover={{ scale: 1.02 }}
               transition={{ duration: 0.3 }}
             >

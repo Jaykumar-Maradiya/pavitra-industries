@@ -122,8 +122,8 @@ export function FaqAccordion() {
               onClick={() => handleCategoryChange('All')}
               className={`rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
                 selectedCategory === 'All'
-                  ? 'bg-[#14213D] text-[#DFFF4F] shadow-sm'
-                  : 'bg-[#F5F5F0] text-[#14213D] hover:bg-[#14213D]/10'
+                  ? 'bg-[#0F1E36] text-[#D97706] shadow-sm'
+                  : 'bg-[#F8F9FA] text-[#0F1E36] hover:bg-[#0F1E36]/10'
               }`}
             >
               All FAQs ({allFaqs.length})
@@ -138,8 +138,8 @@ export function FaqAccordion() {
                   onClick={() => handleCategoryChange(cat)}
                   className={`rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
                     selectedCategory === cat
-                      ? 'bg-[#14213D] text-[#DFFF4F] shadow-sm'
-                      : 'bg-[#F5F5F0] text-[#14213D] hover:bg-[#14213D]/10'
+                      ? 'bg-[#0F1E36] text-[#D97706] shadow-sm'
+                      : 'bg-[#F8F9FA] text-[#0F1E36] hover:bg-[#0F1E36]/10'
                   }`}
                 >
                   {cat} ({count})
@@ -172,7 +172,7 @@ export function FaqAccordion() {
                   setSearchQuery('');
                   setCurrentPage(1);
                 }}
-                className="text-xs text-[#9c0e0e] font-semibold hover:underline w-fit"
+                className="text-xs text-[#0F1E36] hover:text-[#D97706] font-semibold hover:underline w-fit"
               >
                 Reset filters
               </button>
@@ -192,10 +192,10 @@ export function FaqAccordion() {
                 >
                   <AccordionTrigger className="py-5 text-left text-base sm:text-lg font-bold text-neutral-900 hover:no-underline group">
                     <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 pr-4 text-left">
-                      <span className="shrink-0 text-xs font-semibold uppercase tracking-wider text-[#9c0e0e] bg-red-50 border border-red-100 px-2.5 py-0.5 rounded-full w-fit">
+                      <span className="shrink-0 text-xs font-semibold uppercase tracking-wider text-[#0F1E36] bg-[#D97706]/15 border border-[#D97706]/30 px-2.5 py-0.5 rounded-full w-fit">
                         {faq.category}
                       </span>
-                      <span className="group-hover:text-[#9c0e0e] transition-colors">
+                      <span className="group-hover:text-[#D97706] transition-colors">
                         {faq.question}
                       </span>
                     </div>
@@ -211,7 +211,7 @@ export function FaqAccordion() {
                           <Link
                             key={slug}
                             href={`/${slug}/`}
-                            className="inline-flex items-center gap-1 font-medium text-black hover:text-[#9c0e0e] bg-neutral-100 px-2 py-0.5 rounded transition-colors"
+                            className="inline-flex items-center gap-1 font-medium text-[#0F1E36] hover:text-[#D97706] bg-[#F8F9FA] px-2 py-0.5 rounded transition-colors"
                           >
                             <span>{slug.replace(/-/g, ' ')}</span>
                             <ArrowRight size={10} />
@@ -317,7 +317,7 @@ export function FaqAccordion() {
           <div className="flex shrink-0 flex-wrap gap-3">
             <Link
               href="/contact-us/"
-              className="inline-flex items-center justify-center rounded-md bg-[#9c0e0e] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#800a0a] transition-colors shadow-sm"
+              className="inline-flex items-center justify-center rounded-md bg-[#0F1E36] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#F8F9FA] hover:bg-[#D97706] hover:text-[#0F1E36] transition-colors shadow-sm"
             >
               Contact Engineering
             </Link>
