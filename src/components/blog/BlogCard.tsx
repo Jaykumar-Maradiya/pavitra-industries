@@ -42,7 +42,7 @@ export function BlogCard({ post }: { post: BlogPostItem }) {
               />
             </Link>
             {post.category && (
-              <span className="absolute top-3 left-3 bg-[#111111]/90 backdrop-blur-xs text-[#3DDC97] text-[10.5px] font-bold px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
+              <span className="absolute top-3 left-3 bg-[#111111]/90 backdrop-blur-xs text-[#FF000F] text-[10.5px] font-bold px-2.5 py-0.5 rounded-sm uppercase tracking-wider">
                 {post.category}
               </span>
             )}
@@ -50,10 +50,10 @@ export function BlogCard({ post }: { post: BlogPostItem }) {
         ) : (
           <div className="relative aspect-[16/10] w-full flex items-center justify-center bg-[#111111] border-b border-[#111111] text-[#FFFFFF] p-6">
             <div className="flex flex-col items-center justify-center text-center">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#3DDC97] text-[#111111] mb-2 group-hover:scale-110 transition-transform">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#FF000F] text-[#FFFFFF] mb-2 group-hover:scale-110 transition-transform">
                 <BookOpen size={24} />
               </div>
-              <span className="font-mono text-xs uppercase tracking-widest text-[#3DDC97] font-semibold">
+              <span className="font-mono text-xs uppercase tracking-widest text-[#FF000F] font-semibold">
                 Pavitra Journal • 0{post.index + 1}
               </span>
             </div>

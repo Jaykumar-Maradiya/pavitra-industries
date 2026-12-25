@@ -45,11 +45,11 @@ export function Footer() {
     <footer id="footer" className="relative text-[#111111] overflow-hidden font-sans border-t border-[#111111]/10">
       {/* Background with Dark Tech Circuit Texture */}
       <div
-        className="relative bg-[#CFE3F7] bg-cover bg-center bg-no-repeat pt-14 pb-12"
+        className="relative bg-[#F5F5F5] bg-cover bg-center bg-no-repeat pt-14 pb-12"
         style={{ backgroundImage: `url('/images/bg4.jpg')` }}
       >
         {/* Subtle Navy Vignette Overlay for Crisp Readability */}
-        <div className="absolute inset-0 bg-[#CFE3F7]/92 backdrop-blur-[0.5px]" />
+        <div className="absolute inset-0 bg-[#F5F5F5]/92 backdrop-blur-[0.5px]" />
 
         <div className="site-container relative z-10">
           {/* Main Top Grid */}
@@ -61,7 +61,7 @@ export function Footer() {
                 onClick={() => toggleSection('products')}
                 className="w-full flex items-center justify-between text-left lg:pointer-events-none pb-2 lg:pb-0"
               >
-                <h3 className="text-[15px] font-bold tracking-wider text-[#111111] border-b-2 border-[#3DDC97] pb-0.5 inline-block uppercase">
+                <h3 className="text-[15px] font-bold tracking-wider text-[#111111] border-b-2 border-[#FF000F] pb-0.5 inline-block uppercase">
                   Our Products
                 </h3>
                 <FaChevronDown
@@ -95,7 +95,7 @@ export function Footer() {
                 onClick={() => toggleSection('links')}
                 className="w-full flex items-center justify-between text-left lg:pointer-events-none pb-2 lg:pb-0"
               >
-                <h3 className="text-[15px] font-bold tracking-wider text-[#111111] border-b-2 border-[#3DDC97] pb-0.5 inline-block uppercase">
+                <h3 className="text-[15px] font-bold tracking-wider text-[#111111] border-b-2 border-[#FF000F] pb-0.5 inline-block uppercase">
                   Quick Links
                 </h3>
                 <FaChevronDown
@@ -200,7 +200,7 @@ export function Footer() {
                   onClick={() => toggleSection('office')}
                   className="w-full flex items-center justify-between text-left lg:pointer-events-none pb-2 lg:pb-0"
                 >
-                  <h3 className="text-[15px] font-bold tracking-wider text-[#111111] border-b-2 border-[#3DDC97] pb-0.5 inline-block uppercase">
+                  <h3 className="text-[15px] font-bold tracking-wider text-[#111111] border-b-2 border-[#FF000F] pb-0.5 inline-block uppercase">
                     PAVITRA INDUSTRIES, HEAD OFFICE
                   </h3>
                   <FaChevronDown
@@ -240,7 +240,7 @@ export function Footer() {
                       rel="noopener noreferrer"
                       title="Scan with phone or click to open Head Office on Google Maps"
                       aria-label="Head Office Location Google Maps QR Code - Click or Scan"
-                      className="group/qr block bg-[#FFFFFF] p-2 rounded-lg shadow-md hover:shadow-xl transition-all duration-200 border-2 border-transparent hover:border-[#3DDC97] focus:outline-none focus:ring-2 focus:ring-[#3DDC97] text-center"
+                      className="group/qr block bg-[#FFFFFF] p-2 rounded-lg shadow-md hover:shadow-xl transition-all duration-200 border-2 border-transparent hover:border-[#FF000F] focus:outline-none focus:ring-2 focus:ring-[#FF000F] text-center"
                     >
                       <img
                         src={locations.headOffice.qrSvg}
@@ -264,7 +264,7 @@ export function Footer() {
                   onClick={() => toggleSection('factory')}
                   className="w-full flex items-center justify-between text-left lg:pointer-events-none pb-2 lg:pb-0"
                 >
-                  <h3 className="text-[15px] font-bold tracking-wider text-[#111111] border-b-2 border-[#3DDC97] pb-0.5 inline-block uppercase">
+                  <h3 className="text-[15px] font-bold tracking-wider text-[#111111] border-b-2 border-[#FF000F] pb-0.5 inline-block uppercase">
                     PAVITRA INDUSTRIES, WORKS & FACTORY
                   </h3>
                   <FaChevronDown
@@ -304,7 +304,7 @@ export function Footer() {
                       rel="noopener noreferrer"
                       title="Scan with phone or click to open Works & Factory on Google Maps"
                       aria-label="Works & Factory Location Google Maps QR Code - Click or Scan"
-                      className="group/qr block bg-[#FFFFFF] p-2 rounded-lg shadow-md hover:shadow-xl transition-all duration-200 border-2 border-transparent hover:border-[#3DDC97] focus:outline-none focus:ring-2 focus:ring-[#3DDC97] text-center"
+                      className="group/qr block bg-[#FFFFFF] p-2 rounded-lg shadow-md hover:shadow-xl transition-all duration-200 border-2 border-transparent hover:border-[#FF000F] focus:outline-none focus:ring-2 focus:ring-[#FF000F] text-center"
                     >
                       <img
                         src={locations.works.qrSvg}
@@ -327,7 +327,7 @@ export function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pt-8 items-start">
             {/* Follow Us On (md: 6 cols / lg: 7 cols) */}
             <div className="md:col-span-6 lg:col-span-7">
-              <h4 className="text-[14px] font-bold tracking-wider text-[#111111] border-b-2 border-[#3DDC97] pb-0.5 inline-block uppercase mb-3">
+              <h4 className="text-[14px] font-bold tracking-wider text-[#111111] border-b-2 border-[#FF000F] pb-0.5 inline-block uppercase mb-3">
                 Follow Us On
               </h4>
               <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
@@ -337,7 +337,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Facebook"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#3DDC97] hover:text-[#111111] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#FF000F] hover:text-[#FFFFFF] transition-all duration-300"
                 >
                   <FaFacebookF size={15} />
                 </a>
@@ -348,7 +348,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="X (formerly Twitter)"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#3DDC97] hover:text-[#111111] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#FF000F] hover:text-[#FFFFFF] transition-all duration-300"
                 >
                   <FaXTwitter size={15} />
                 </a>
@@ -359,7 +359,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="YouTube"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#3DDC97] hover:text-[#111111] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#FF000F] hover:text-[#FFFFFF] transition-all duration-300"
                 >
                   <FaYoutube size={16} />
                 </a>
@@ -370,7 +370,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="Instagram"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#3DDC97] hover:text-[#111111] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#FF000F] hover:text-[#FFFFFF] transition-all duration-300"
                 >
                   <FaInstagram size={16} />
                 </a>
@@ -381,7 +381,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="LinkedIn"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#3DDC97] hover:text-[#111111] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#FF000F] hover:text-[#FFFFFF] transition-all duration-300"
                 >
                   <FaLinkedinIn size={15} />
                 </a>
@@ -392,7 +392,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="RSS Feed"
-                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#3DDC97] hover:text-[#111111] transition-all duration-300"
+                  className="flex h-9 w-9 items-center justify-center rounded-sm bg-[#FFFFFF]/70 text-[#111111] hover:bg-[#FF000F] hover:text-[#FFFFFF] transition-all duration-300"
                 >
                   <FaRss size={14} />
                 </a>
@@ -401,7 +401,7 @@ export function Footer() {
 
             {/* Our Contact (md: 6 cols / lg: 5 cols) */}
             <div className="md:col-span-6 lg:col-span-5">
-              <h4 className="text-[14px] font-bold tracking-wider text-[#111111] border-b-2 border-[#3DDC97] pb-0.5 inline-block uppercase mb-3">
+              <h4 className="text-[14px] font-bold tracking-wider text-[#111111] border-b-2 border-[#FF000F] pb-0.5 inline-block uppercase mb-3">
                 Our Contact
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-[13px]">
@@ -450,40 +450,40 @@ export function Footer() {
               Leading Electric Motor & Vibratory Motor Manufacturer in India:
             </h4>
             <div className="flex flex-wrap gap-2 text-[12px] leading-relaxed text-[#111111]/70">
-              <Link href="/single-phase-electric-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/single-phase-electric-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Electric Motor Manufacturer
               </Link>
-              <Link href="/three-phase-induction-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/three-phase-induction-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Industrial Motor Manufacturer
               </Link>
-              <Link href="/three-phase-induction-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/three-phase-induction-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Induction Motor Manufacturer
               </Link>
-              <Link href="/unbalance-vibratory-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/unbalance-vibratory-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Vibratory Motor Manufacturer
               </Link>
-              <Link href="/sepration-vibrator-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/sepration-vibrator-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Vibro Motor Manufacturer
               </Link>
-              <Link href="/ac-dc-brake-motors/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/ac-dc-brake-motors/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Brake Motor Manufacturer
               </Link>
-              <Link href="/custmize-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/custmize-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Flameproof Motor Manufacturer
               </Link>
-              <Link href="/cooling-tower-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/cooling-tower-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Cooling Tower Motor Manufacturer
               </Link>
-              <Link href="/single-phase-electric-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/single-phase-electric-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Single Phase Motor Manufacturer
               </Link>
-              <Link href="/three-phase-induction-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/three-phase-induction-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Three Phase Motor Manufacturer
               </Link>
-              <Link href="/micro-vibratory-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/micro-vibratory-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Micro Vibratory Motor Manufacturer
               </Link>
-              <Link href="/custmize-motor/" className="hover:text-[#111111] hover:underline transition-colors bg-[#FFFFFF]/75 hover:bg-[#3DDC97] text-[#111111] px-2.5 py-1 rounded">
+              <Link href="/custmize-motor/" className="transition-colors bg-[#FFFFFF]/75 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-2.5 py-1 rounded">
                 Customized Motor Manufacturer
               </Link>
               <span className="text-[#111111]/70 py-1 px-1">
@@ -495,7 +495,7 @@ export function Footer() {
       </div>
 
       {/* Sub-footer Copyright Bar */}
-      <div className="bg-[#CFE3F7] border-t border-[#111111]/15 py-5">
+      <div className="bg-[#F5F5F5] border-t border-[#111111]/15 py-5">
         <div className="site-container flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#111111]/75">
           <div className="flex items-center gap-4 text-center md:text-left">
             <Link href="/" className="shrink-0">
@@ -512,10 +512,10 @@ export function Footer() {
           </div>
 
           <div className="flex items-center gap-4">
-            <span className="px-2.5 py-1 rounded bg-[#CFE3F7] border border-[#111111]/20 bg-[#3DDC97] text-[11px] font-semibold tracking-wider text-[#111111]">
+            <span className="px-2.5 py-1 rounded bg-[#F5F5F5] border border-[#111111]/20 bg-[#FF000F] text-[11px] font-semibold tracking-wider text-[#FFFFFF]">
               ISO 9001:2015 CERTIFIED
             </span>
-            <span className="px-2.5 py-1 rounded bg-[#CFE3F7] border border-[#111111]/20 bg-[#3DDC97] text-[11px] font-semibold tracking-wider text-[#111111]">
+            <span className="px-2.5 py-1 rounded bg-[#F5F5F5] border border-[#111111]/20 bg-[#FF000F] text-[11px] font-semibold tracking-wider text-[#FFFFFF]">
               CE COMPLIANT
             </span>
           </div>

@@ -57,20 +57,20 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full transition-all duration-300">
       {/* Top Bar with Contact Info */}
-      <div className="bg-[#CFE3F7] text-[#111111]/85 text-[13px] sm:text-[13.5px] font-semibold border-b border-[#111111]/10 transition-colors">
+      <div className="bg-[#F5F5F5] text-[#111111]/85 text-[13px] sm:text-[13.5px] font-semibold border-b border-[#111111]/10 transition-colors">
         <div className="site-container flex min-h-9 items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-1 py-1.5">
             <a
               data-testid="link-header-phone"
               href="tel:+919724925394"
-              className="inline-flex items-center gap-2 font-semibold text-[#111111] hover:text-[#3DDC97] transition-colors"
+              className="inline-flex items-center gap-2 font-semibold text-[#111111] hover:text-[#FF000F] transition-colors"
             >
               <Phone size={14} className="text-[#111111] shrink-0" /> {phone}
             </a>
             <a
               data-testid="link-header-email"
               href={`mailto:${email}`}
-              className="inline-flex items-center gap-2 font-semibold text-[#111111] hover:text-[#3DDC97] transition-colors"
+              className="inline-flex items-center gap-2 font-semibold text-[#111111] hover:text-[#FF000F] transition-colors"
             >
               <Mail size={14} className="text-[#111111] shrink-0" /> {email}
             </a>
@@ -83,7 +83,7 @@ export function Header() {
               data-testid="link-facebook"
               href={social.facebook}
               aria-label="Facebook"
-              className="hover:text-[#3DDC97] transition-colors text-[#111111]/80"
+              className="hover:text-[#FF000F] transition-colors text-[#111111]/80"
             >
               <Facebook size={14} />
             </a>
@@ -91,7 +91,7 @@ export function Header() {
               data-testid="link-youtube"
               href={social.youtube}
               aria-label="YouTube"
-              className="hover:text-[#3DDC97] transition-colors text-[#111111]/80"
+              className="hover:text-[#FF000F] transition-colors text-[#111111]/80"
             >
               <Youtube size={14} />
             </a>
@@ -99,7 +99,7 @@ export function Header() {
               data-testid="link-instagram"
               href={social.instagram}
               aria-label="Instagram"
-              className="hover:text-[#3DDC97] transition-colors text-[#111111]/80"
+              className="hover:text-[#FF000F] transition-colors text-[#111111]/80"
             >
               <Instagram size={14} />
             </a>
@@ -109,8 +109,8 @@ export function Header() {
 
       {/* Main Navbar */}
       <nav
-        className={`bg-[#CFE3F7] text-[#111111] border-b border-[#111111]/10 transition-all duration-300 ${
-          scrolled ? 'shadow-[0_10px_35px_rgba(17,17,17,0.08)] border-[#3DDC97]/40' : 'shadow-sm'
+        className={`bg-[#F5F5F5] text-[#111111] border-b border-[#111111]/10 transition-all duration-300 ${
+          scrolled ? 'shadow-[0_10px_35px_rgba(17,17,17,0.08)] border-[#FF000F]/40' : 'shadow-sm'
         }`}
       >
         <div className="mx-auto flex h-16 md:h-[68px] max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:px-8 relative">
@@ -126,7 +126,7 @@ export function Header() {
             >
               Home
               {isActive('/') && (
-                <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#3DDC97] rounded-full shadow-[0_0_8px_rgba(61,220,151,0.5)]" />
+                <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#FF000F] rounded-full shadow-[0_0_8px_rgba(255,0,15,0.5)]" />
               )}
             </Link>
 
@@ -140,7 +140,7 @@ export function Header() {
             >
               About Us
               {isActive('/about-us') && (
-                <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#3DDC97] rounded-full shadow-[0_0_8px_rgba(61,220,151,0.5)]" />
+                <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#FF000F] rounded-full shadow-[0_0_8px_rgba(255,0,15,0.5)]" />
               )}
             </Link>
 
@@ -164,19 +164,19 @@ export function Header() {
                   className={`transition-transform duration-200 ${productsOpen ? 'rotate-180' : ''}`}
                 />
                 {isProductActive && (
-                  <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#3DDC97] rounded-full shadow-[0_0_8px_rgba(61,220,151,0.5)]" />
+                  <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#FF000F] rounded-full shadow-[0_0_8px_rgba(255,0,15,0.5)]" />
                 )}
               </button>
 
               {productsOpen && (
-                <div className="absolute left-0 top-full mt-0 w-80 rounded-md border border-[#111111]/15 bg-[#CFE3F7]/98 backdrop-blur-md p-2 shadow-2xl z-50 animate-in fade-in slide-in-from-top-1 duration-150">
+                <div className="absolute left-0 top-full mt-0 w-80 rounded-md border border-[#111111]/15 bg-[#F5F5F5]/98 backdrop-blur-md p-2 shadow-2xl z-50 animate-in fade-in slide-in-from-top-1 duration-150">
                   <div className="max-h-[65vh] overflow-y-auto space-y-0.5 pr-1">
                     {products.map((product) => (
                       <Link
                         key={product.slug}
                         href={`/${product.slug}/`}
                         data-testid={`link-product-menu-${product.slug}`}
-                        className="block px-3 py-2 text-[13.5px] font-semibold text-[#111111] hover:bg-[#3DDC97] hover:text-[#111111] rounded transition-colors"
+                        className="block px-3 py-2 text-[13.5px] font-semibold text-[#111111] hover:bg-[#FF000F] hover:text-[#FFFFFF] rounded transition-colors"
                         onClick={() => {
                           setProductsOpen(false);
                           setOpen(false);
@@ -200,7 +200,7 @@ export function Header() {
             >
               Blog
               {isActive('/blog') && (
-                <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#3DDC97] rounded-full shadow-[0_0_8px_rgba(61,220,151,0.5)]" />
+                <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#FF000F] rounded-full shadow-[0_0_8px_rgba(255,0,15,0.5)]" />
               )}
             </Link>
 
@@ -214,7 +214,7 @@ export function Header() {
             >
               Contact Us
               {isActive('/contact-us') && (
-                <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#3DDC97] rounded-full shadow-[0_0_8px_rgba(61,220,151,0.5)]" />
+                <span className="absolute bottom-2 left-0 right-0 h-[2.5px] bg-[#FF000F] rounded-full shadow-[0_0_8px_rgba(255,0,15,0.5)]" />
               )}
             </Link>
           </div>
@@ -241,7 +241,7 @@ export function Header() {
               }}
               data-testid="button-header-search"
               aria-label="Search products"
-              className="p-1.5 text-[#111111] hover:text-[#3DDC97] transition-colors cursor-pointer"
+              className="p-1.5 text-[#111111] hover:text-[#FF000F] transition-colors cursor-pointer"
             >
               <Search size={18} />
             </button>
@@ -255,10 +255,10 @@ export function Header() {
               }}
               data-testid="button-header-cart"
               aria-label="Inquiry Basket"
-              className="relative p-1.5 text-[#111111] hover:text-[#3DDC97] transition-colors cursor-pointer"
+              className="relative p-1.5 text-[#111111] hover:text-[#FF000F] transition-colors cursor-pointer"
             >
               <ShoppingCart size={19} />
-              <span className="absolute -top-1 -right-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-[#3DDC97] text-[10px] font-extrabold text-[#111111] shadow-sm">
+              <span className="absolute -top-1 -right-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-[#FF000F] text-[10px] font-extrabold text-[#FFFFFF] shadow-sm">
                 0
               </span>
             </button>
@@ -267,7 +267,7 @@ export function Header() {
             <a
               href="tel:+919724925394"
               data-testid="link-header-support"
-              className="relative inline-flex items-center justify-center -skew-x-[20deg] bg-[#111111]/5 hover:bg-[#3DDC97] text-[#111111] hover:text-[#111111] px-5 py-2 transition-all duration-200 shadow-sm border border-[#111111]/20 rounded-[2px] group"
+              className="relative inline-flex items-center justify-center -skew-x-[20deg] bg-[#111111]/5 hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] px-5 py-2 transition-all duration-200 shadow-sm border border-[#111111]/20 rounded-[2px] group"
               title={`Call Support: ${phone}`}
             >
               <span className="inline-flex items-center gap-2 skew-x-[20deg] text-xs font-bold tracking-wide">
@@ -282,7 +282,7 @@ export function Header() {
               target="_blank"
               rel="noreferrer"
               data-testid="link-header-download"
-              className="relative inline-flex items-center justify-center -skew-x-[20deg] border-2 border-[#3DDC97] bg-[#3DDC97] hover:bg-[#111111] hover:border-[#111111] text-[#111111] hover:text-[#FFFFFF] px-4 py-2 transition-all duration-200 shadow-sm rounded-[2px] group"
+              className="relative inline-flex items-center justify-center -skew-x-[20deg] border-2 border-[#FF000F] bg-[#FF000F] hover:bg-[#111111] hover:border-[#111111] text-[#FFFFFF] hover:text-[#FFFFFF] px-4 py-2 transition-all duration-200 shadow-sm rounded-[2px] group"
               title="Download Brochure"
             >
               <span className="inline-flex items-center gap-1.5 skew-x-[20deg] text-xs font-bold tracking-wide">
@@ -298,7 +298,7 @@ export function Header() {
               type="button"
               onClick={() => setSearchOpen((v) => !v)}
               aria-label="Search"
-              className="p-1.5 text-[#111111] hover:text-[#3DDC97]"
+              className="p-1.5 text-[#111111] hover:text-[#FF000F]"
             >
               <Search size={18} />
             </button>
@@ -306,10 +306,10 @@ export function Header() {
               type="button"
               onClick={() => setCartOpen((v) => !v)}
               aria-label="Inquiry Cart"
-              className="relative p-1.5 text-[#111111] hover:text-[#3DDC97] mr-1"
+              className="relative p-1.5 text-[#111111] hover:text-[#FF000F] mr-1"
             >
               <ShoppingCart size={18} />
-              <span className="absolute -top-1 -right-1 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[#3DDC97] text-[9px] font-bold text-[#111111]">
+              <span className="absolute -top-1 -right-1 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[#FF000F] text-[9px] font-bold text-[#FFFFFF]">
                 0
               </span>
             </button>
@@ -327,7 +327,7 @@ export function Header() {
 
         {/* Live Search Bar Dropdown */}
         {searchOpen && (
-          <div className="border-t border-[#111111]/15 bg-[#CFE3F7]/98 backdrop-blur-md px-4 py-3 shadow-xl">
+          <div className="border-t border-[#111111]/15 bg-[#F5F5F5]/98 backdrop-blur-md px-4 py-3 shadow-xl">
             <div className="mx-auto max-w-3xl">
               <div className="relative flex items-center">
                 <Search size={16} className="absolute left-3 text-[#111111]/60" />
@@ -337,7 +337,7 @@ export function Header() {
                   placeholder="Search vibratory motors, ac induction motors, specifications..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full rounded bg-[#FFFFFF] border border-[#111111]/20 py-2 pl-9 pr-9 text-xs text-[#111111] placeholder-[#111111]/50 focus:border-[#3DDC97] focus:outline-none"
+                  className="w-full rounded bg-[#FFFFFF] border border-[#111111]/20 py-2 pl-9 pr-9 text-xs text-[#111111] placeholder-[#111111]/50 focus:border-[#FF000F] focus:outline-none"
                 />
                 {searchQuery && (
                   <button
@@ -361,10 +361,10 @@ export function Header() {
                           setSearchOpen(false);
                           setSearchQuery('');
                         }}
-                        className="flex items-center justify-between p-2 rounded hover:bg-[#3DDC97] text-[#111111] transition-colors group"
+                        className="flex items-center justify-between p-2 rounded hover:bg-[#FF000F] text-[#111111] hover:text-[#FFFFFF] transition-colors group"
                       >
                         <span className="font-medium">{p.title}</span>
-                        <span className="text-[10px] text-[#111111]/70 group-hover:text-[#111111] uppercase">View Specs →</span>
+                        <span className="text-[10px] text-[#111111]/70 group-hover:text-[#FFFFFF] uppercase">View Specs →</span>
                       </Link>
                     ))
                   ) : (
@@ -378,9 +378,9 @@ export function Header() {
 
         {/* Inquiry / RFQ Modal Drawer */}
         {cartOpen && (
-          <div className="border-t border-[#111111]/15 bg-[#CFE3F7]/98 backdrop-blur-md px-4 py-4 shadow-xl">
+          <div className="border-t border-[#111111]/15 bg-[#F5F5F5]/98 backdrop-blur-md px-4 py-4 shadow-xl">
             <div className="mx-auto max-w-md text-center space-y-3">
-              <div className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#3DDC97]/20 border border-[#3DDC97] text-[#111111] mx-auto">
+              <div className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#FF000F]/20 border border-[#FF000F] text-[#111111] mx-auto">
                 <ShoppingCart size={18} />
               </div>
               <h4 className="text-sm font-semibold text-[#111111]">Inquiry Basket (0 Items)</h4>
@@ -391,7 +391,7 @@ export function Header() {
                 <Link
                   href="/contact-us/"
                   onClick={() => setCartOpen(false)}
-                  className="rounded bg-[#3DDC97] text-[#111111] px-4 py-1.5 text-xs font-bold hover:bg-[#111111] hover:text-[#FFFFFF] transition-colors"
+                  className="rounded bg-[#FF000F] text-[#FFFFFF] px-4 py-1.5 text-xs font-bold hover:bg-[#111111] hover:text-[#FFFFFF] transition-colors"
                 >
                   Request A Quote
                 </Link>
@@ -409,14 +409,14 @@ export function Header() {
 
         {/* Mobile Navigation Drawer */}
         {open && (
-          <div className="lg:hidden border-t border-[#111111]/15 bg-[#CFE3F7] p-5 shadow-2xl space-y-4">
+          <div className="lg:hidden border-t border-[#111111]/15 bg-[#F5F5F5] p-5 shadow-2xl space-y-4">
             <div className="flex flex-col space-y-2">
               <Link
                 href="/"
                 data-testid="link-nav-home"
                 onClick={() => setOpen(false)}
                 className={`flex items-center justify-between py-2 text-sm font-semibold border-b border-[#111111]/10 ${
-                  isActive('/') ? 'text-[#111111] pl-2 border-l-2 border-[#3DDC97]' : 'text-[#111111]/85'
+                  isActive('/') ? 'text-[#111111] pl-2 border-l-2 border-[#FF000F]' : 'text-[#111111]/85'
                 }`}
               >
                 <span>Home</span>
@@ -426,7 +426,7 @@ export function Header() {
                 data-testid="link-nav-about"
                 onClick={() => setOpen(false)}
                 className={`flex items-center justify-between py-2 text-sm font-semibold border-b border-[#111111]/10 ${
-                  isActive('/about-us') ? 'text-[#111111] pl-2 border-l-2 border-[#3DDC97]' : 'text-[#111111]/85'
+                  isActive('/about-us') ? 'text-[#111111] pl-2 border-l-2 border-[#FF000F]' : 'text-[#111111]/85'
                 }`}
               >
                 <span>About Us</span>
@@ -448,7 +448,7 @@ export function Header() {
                         key={p.slug}
                         href={`/${p.slug}/`}
                         onClick={() => setOpen(false)}
-                        className="block text-xs text-[#111111]/85 hover:text-[#3DDC97] py-1"
+                        className="block text-xs text-[#111111]/85 hover:text-[#FF000F] py-1"
                       >
                         • {p.title}
                       </Link>
@@ -462,7 +462,7 @@ export function Header() {
                 data-testid="link-nav-blog"
                 onClick={() => setOpen(false)}
                 className={`flex items-center justify-between py-2 text-sm font-semibold border-b border-[#111111]/10 ${
-                  isActive('/blog') ? 'text-[#111111] pl-2 border-l-2 border-[#3DDC97]' : 'text-[#111111]/85'
+                  isActive('/blog') ? 'text-[#111111] pl-2 border-l-2 border-[#FF000F]' : 'text-[#111111]/85'
                 }`}
               >
                 <span>Blog</span>
@@ -473,7 +473,7 @@ export function Header() {
                 data-testid="link-nav-contact"
                 onClick={() => setOpen(false)}
                 className={`flex items-center justify-between py-2 text-sm font-semibold border-b border-[#111111]/10 ${
-                  isActive('/contact-us') ? 'text-[#111111] pl-2 border-l-2 border-[#3DDC97]' : 'text-[#111111]/85'
+                  isActive('/contact-us') ? 'text-[#111111] pl-2 border-l-2 border-[#FF000F]' : 'text-[#111111]/85'
                 }`}
               >
                 <span>Contact Us</span>
@@ -494,7 +494,7 @@ export function Header() {
                 href={brochure}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center justify-center -skew-x-[15deg] bg-[#3DDC97] text-[#111111] py-2 text-xs font-bold"
+                className="inline-flex items-center justify-center -skew-x-[15deg] bg-[#FF000F] text-[#FFFFFF] py-2 text-xs font-bold"
               >
                 <span className="skew-x-[15deg] inline-flex items-center gap-1.5">
                   <Download size={13} /> Download

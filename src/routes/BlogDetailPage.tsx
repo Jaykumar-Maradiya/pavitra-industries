@@ -161,7 +161,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
           {/* 2. Article Hero Banner */}
           <section className="site-container max-w-4xl pt-10 sm:pt-14 pb-8">
             <div className="flex flex-wrap items-center gap-3 text-xs mb-4">
-              <span className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3 py-1 font-semibold uppercase tracking-wider text-[#3DDC97]">
+              <span className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3 py-1 font-semibold uppercase tracking-wider text-[#FF000F]">
                 <Tag size={12} />
                 {post.category}
               </span>
@@ -246,7 +246,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                       )}
 
                       {block.callout && (
-                        <div className="my-5 rounded-lg border-l-4 border-[#111111] bg-[#3DDC97]/25 p-4 text-sm text-[#111111] font-medium leading-relaxed">
+                        <div className="my-5 rounded-lg border-l-4 border-[#111111] bg-[#FF000F]/25 p-4 text-sm text-[#111111] font-medium leading-relaxed">
                           {block.callout}
                         </div>
                       )}
@@ -261,7 +261,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                         <ul className="mt-5 space-y-2.5">
                           {block.items.map((item, iIdx) => (
                             <li key={iIdx} className="flex items-start gap-2.5 text-sm sm:text-base text-neutral-700 leading-relaxed">
-                              <Check size={18} className="mt-0.5 shrink-0 text-[#111111] bg-[#3DDC97] rounded-full p-0.5" />
+                              <Check size={18} className="mt-0.5 shrink-0 text-[#111111] bg-[#FF000F] rounded-full p-0.5" />
                               <span>{item}</span>
                             </li>
                           ))}
@@ -361,7 +361,7 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
                   <div className="mt-4 pt-3 border-t border-[#111111]/10 flex flex-col gap-2">
                     <Link
                       href="/contact-us/"
-                      className="inline-flex items-center justify-center rounded bg-[#111111] py-2 text-xs font-bold uppercase tracking-wider text-[#3DDC97] hover:bg-[#3DDC97] hover:text-[#111111] transition-colors"
+                      className="inline-flex items-center justify-center rounded bg-[#111111] py-2 text-xs font-bold uppercase tracking-wider text-[#FF000F] hover:bg-[#FF000F] hover:text-[#FFFFFF] transition-colors"
                     >
                       Request Quotation
                     </Link>
@@ -382,8 +382,8 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
             <section id="frequently-asked-questions" className="border-t border-neutral-200 bg-neutral-50/70 py-14 sm:py-18">
               <div className="site-container max-w-4xl">
                 <div className="text-center mb-8">
-                  <div className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#3DDC97] mb-2">
-                    <HelpCircle size={13} className="text-[#3DDC97]" />
+                  <div className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#FF000F] mb-2">
+                    <HelpCircle size={13} className="text-[#FF000F]" />
                     <span>Frequently Asked Questions</span>
                   </div>
                   <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-900">
@@ -485,9 +485,9 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
           )}
 
           {/* 6. Direct Enquiry CTA Banner */}
-          <section className="bg-[#CFE3F7] text-[#111111] py-12 sm:py-16 border-t border-[#111111]/10">
+          <section className="bg-[#F5F5F5] text-[#111111] py-12 sm:py-16 border-t border-[#111111]/10">
             <div className="site-container max-w-4xl text-center">
-              <span className="inline-block px-3 py-0.5 rounded-full bg-[#3DDC97] text-xs font-bold uppercase tracking-widest text-[#111111]">
+              <span className="inline-block px-3 py-0.5 rounded-full bg-[#FF000F] text-xs font-bold uppercase tracking-widest text-[#FFFFFF]">
                 Industrial Motor Quotation & Technical Support
               </span>
               <h2 className="mt-3 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#111111]">
@@ -499,13 +499,13 @@ export function BlogDetailPage({ post }: { post: BlogPost }) {
               <div className="mt-6 flex flex-wrap justify-center gap-3">
                 <Link
                   href="/contact-us/"
-                  className="rounded-md bg-[#3DDC97] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#111111] hover:bg-[#111111] hover:text-[#FFFFFF] transition-colors shadow-sm"
+                  className="rounded-md bg-[#FF000F] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#111111] hover:text-[#FFFFFF] transition-colors shadow-sm"
                 >
                   Send Technical Enquiry
                 </Link>
                 <a
                   href="tel:+919724925394"
-                  className="rounded-md border border-[#111111]/25 bg-[#FFFFFF] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#111111] hover:bg-[#3DDC97] hover:border-[#3DDC97] transition-colors"
+                  className="rounded-md border border-[#111111]/25 bg-[#FFFFFF] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#111111] hover:bg-[#FF000F] hover:border-[#FF000F] transition-colors"
                 >
                   Call +91 97249 25394
                 </a>

@@ -56,8 +56,8 @@ export function ProductFaqSection({
       <div className="site-container max-w-4xl">
         {/* Section Heading */}
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#3DDC97] mb-2">
-            <HelpCircle size={13} className="text-[#3DDC97]" />
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#FF000F] mb-2">
+            <HelpCircle size={13} className="text-[#FF000F]" />
             <span>Product FAQs</span>
           </div>
           <h2
@@ -81,7 +81,7 @@ export function ProductFaqSection({
             >
               <AccordionTrigger className="py-4 sm:py-5 text-left text-base sm:text-lg font-bold text-[#111111] hover:no-underline group">
                 <div className="flex items-start gap-3 pr-4 text-left">
-                  <span className="shrink-0 mt-0.5 flex h-6 w-6 items-center justify-center rounded-full bg-[#111111] text-xs font-extrabold text-[#3DDC97]">
+                  <span className="shrink-0 mt-0.5 flex h-6 w-6 items-center justify-center rounded-full bg-[#111111] text-xs font-extrabold text-[#FF000F]">
                     {idx + 1}
                   </span>
                   <span className="group-hover:text-[#111111]/80 transition-colors leading-snug">

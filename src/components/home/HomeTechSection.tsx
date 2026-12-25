@@ -76,7 +76,7 @@ export function HomeTechSection() {
           {techFeatures.map(({ title, text, Icon, tag }, index) => (
             <motion.div
               key={title}
-              className="group relative rounded-2xl border border-[#111111]/15 bg-[#FFFFFF] p-7 hover:border-[#3DDC97] hover:bg-[#CFE3F7] hover:text-[#111111] transition-colors duration-400 cursor-pointer flex flex-col justify-between overflow-hidden shadow-xs hover:shadow-2xl"
+              className="group relative rounded-2xl border border-[#111111]/15 bg-[#FFFFFF] p-7 hover:border-[#FF000F] hover:bg-[#F5F5F5] hover:text-[#111111] transition-colors duration-400 cursor-pointer flex flex-col justify-between overflow-hidden shadow-xs hover:shadow-2xl"
               initial={{ opacity: 0, y: 35 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
@@ -90,7 +90,7 @@ export function HomeTechSection() {
               {/* Top Row: Icon and Step Number */}
               <div>
                 <div className="flex items-center justify-between mb-7">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#111111] shadow-xs border border-[#111111]/15 group-hover:bg-[#3DDC97] group-hover:text-[#111111] group-hover:border-[#3DDC97] transition-colors duration-300">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#111111] shadow-xs border border-[#111111]/15 group-hover:bg-[#FF000F] group-hover:text-[#FFFFFF] group-hover:border-[#FF000F] transition-colors duration-300">
                     <Icon
                       size={24}
                       className="transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"

@@ -67,7 +67,7 @@ export function ProductHeroSection({
             <Link
               href="/contact-us/"
               data-testid="product-hero-enquire-btn"
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#111111] px-6 py-3 text-sm font-semibold text-[#FFFFFF] shadow-sm transition hover:bg-[#3DDC97] hover:text-[#111111] focus:outline-none focus:ring-2 focus:ring-[#111111] focus:ring-offset-2"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#111111] px-6 py-3 text-sm font-semibold text-[#FFFFFF] shadow-sm transition hover:bg-[#FF000F] hover:text-[#FFFFFF] focus:outline-none focus:ring-2 focus:ring-[#111111] focus:ring-offset-2"
             >
               Enquire About This Motor <ArrowRight className="h-4 w-4" />
             </Link>
@@ -94,7 +94,7 @@ export function ProductHeroSection({
                 onClick={() => setActiveTab('360')}
                 className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition ${
                   activeTab === '360'
-                    ? 'bg-[#111111] text-[#3DDC97] shadow-sm'
+                    ? 'bg-[#111111] text-[#FF000F] shadow-sm'
                     : 'bg-[#FFFFFF] text-[#111111] hover:bg-[#111111]/10'
                 }`}
               >
@@ -106,7 +106,7 @@ export function ProductHeroSection({
                 onClick={() => setActiveTab('gallery')}
                 className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition ${
                   activeTab === 'gallery'
-                    ? 'bg-[#111111] text-[#3DDC97] shadow-sm'
+                    ? 'bg-[#111111] text-[#FF000F] shadow-sm'
                     : 'bg-[#FFFFFF] text-[#111111] hover:bg-[#111111]/10'
                 }`}
               >
@@ -139,7 +139,7 @@ export function ProductHeroSection({
                   <button
                     type="button"
                     onClick={prevSlide}
-                    className="absolute left-6 top-1/2 -translate-y-1/2 rounded-full border border-[#111111]/20 bg-[#FFFFFF]/90 p-2 text-[#111111] shadow-md backdrop-blur-sm transition hover:bg-[#111111] hover:text-[#3DDC97] focus:outline-none"
+                    className="absolute left-6 top-1/2 -translate-y-1/2 rounded-full border border-[#111111]/20 bg-[#FFFFFF]/90 p-2 text-[#111111] shadow-md backdrop-blur-sm transition hover:bg-[#111111] hover:text-[#FF000F] focus:outline-none"
                     aria-label="Previous slide"
                   >
                     <ChevronLeft className="h-5 w-5" />
@@ -147,7 +147,7 @@ export function ProductHeroSection({
                   <button
                     type="button"
                     onClick={nextSlide}
-                    className="absolute right-6 top-1/2 -translate-y-1/2 rounded-full border border-[#111111]/20 bg-[#FFFFFF]/90 p-2 text-[#111111] shadow-md backdrop-blur-sm transition hover:bg-[#111111] hover:text-[#3DDC97] focus:outline-none"
+                    className="absolute right-6 top-1/2 -translate-y-1/2 rounded-full border border-[#111111]/20 bg-[#FFFFFF]/90 p-2 text-[#111111] shadow-md backdrop-blur-sm transition hover:bg-[#111111] hover:text-[#FF000F] focus:outline-none"
                     aria-label="Next slide"
                   >
                     <ChevronRight className="h-5 w-5" />

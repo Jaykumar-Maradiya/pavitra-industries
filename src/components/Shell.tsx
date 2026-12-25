@@ -112,7 +112,7 @@ export function Shell({ children }: { children: ReactNode }) {
           aria-expanded={isSocialOpen}
           aria-label={isSocialOpen ? 'Hide social media links' : 'Show social media links'}
           title={isSocialOpen ? 'Hide social media links' : 'Show social media links'}
-          className="flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-[#FFFFFF] text-[#111111] shadow-[0_2px_10px_rgba(17,17,17,0.2)] hover:bg-[#111111] hover:text-[#3DDC97] transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer border border-[#111111]/15 group"
+          className="flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-[#FFFFFF] text-[#111111] shadow-[0_2px_10px_rgba(17,17,17,0.2)] hover:bg-[#111111] hover:text-[#FF000F] transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer border border-[#111111]/15 group"
         >
           <motion.div
             animate={{ rotate: isSocialOpen ? 180 : 0 }}
@@ -146,7 +146,7 @@ export function Shell({ children }: { children: ReactNode }) {
           type="button"
           onClick={scrollToTop}
           aria-label="Scroll to top"
-          className="fixed bottom-5 right-5 z-40 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded bg-[#111111] text-[#3DDC97] border border-[#3DDC97]/40 shadow-lg transition-transform hover:scale-110 active:scale-95 cursor-pointer"
+          className="fixed bottom-5 right-5 z-40 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded bg-[#111111] text-[#FF000F] border border-[#FF000F]/40 shadow-lg transition-transform hover:scale-110 active:scale-95 cursor-pointer"
         >
           <ArrowUp size={20} strokeWidth={2.5} />
         </button>

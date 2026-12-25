@@ -21,10 +21,10 @@ export function HomeCertifications() {
           </p>
           <div className="mt-7 flex flex-wrap gap-3 text-sm font-semibold">
             <span className="inline-flex items-center gap-2 border border-[#111111]/25 bg-white px-4 py-2.5 rounded text-xs sm:text-sm text-[#111111]">
-              <Check size={15} className="text-[#111111] bg-[#3DDC97] rounded-full p-0.5" /> Export Ready
+              <Check size={15} className="text-[#111111] bg-[#FF000F] rounded-full p-0.5" /> Export Ready
             </span>
             <span className="inline-flex items-center gap-2 border border-[#111111]/25 bg-white px-4 py-2.5 rounded text-xs sm:text-sm text-[#111111]">
-              <Check size={15} className="text-[#111111] bg-[#3DDC97] rounded-full p-0.5" /> Overload & Voltage Compatibility
+              <Check size={15} className="text-[#111111] bg-[#FF000F] rounded-full p-0.5" /> Overload & Voltage Compatibility
             </span>
           </div>
         </motion.div>

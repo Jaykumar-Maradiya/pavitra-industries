@@ -66,8 +66,8 @@ export function BlogGrid({ posts }: { posts: BlogPostItem[] }) {
       <div className="site-container" ref={gridTopRef}>
         {/* Introductory Paragraph */}
         <div className="max-w-3xl mb-10">
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#3DDC97] mb-3">
-            <BookOpen size={13} className="text-[#3DDC97]" />
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#FF000F] mb-3">
+            <BookOpen size={13} className="text-[#FF000F]" />
             <span>Industrial Knowledge Base</span>
           </div>
           <p className="text-base sm:text-lg text-neutral-700 leading-relaxed">
@@ -109,7 +109,7 @@ export function BlogGrid({ posts }: { posts: BlogPostItem[] }) {
               onClick={() => handleCategoryChange('All')}
               className={`rounded-full px-4 py-2 text-xs font-semibold transition-all ${
                 selectedCategory === 'All'
-                  ? 'bg-[#111111] text-[#3DDC97] shadow-xs'
+                  ? 'bg-[#111111] text-[#FF000F] shadow-xs'
                   : 'bg-[#FFFFFF] text-[#111111] hover:bg-[#111111]/10'
               }`}
             >
@@ -124,7 +124,7 @@ export function BlogGrid({ posts }: { posts: BlogPostItem[] }) {
                   onClick={() => handleCategoryChange(cat)}
                   className={`rounded-full px-4 py-2 text-xs font-semibold transition-all ${
                     selectedCategory === cat
-                      ? 'bg-[#111111] text-[#3DDC97] shadow-xs'
+                      ? 'bg-[#111111] text-[#FF000F] shadow-xs'
                       : 'bg-[#FFFFFF] text-[#111111] hover:bg-[#111111]/10'
                   }`}
                 >
@@ -191,7 +191,7 @@ export function BlogGrid({ posts }: { posts: BlogPostItem[] }) {
                       data-testid={`blog-pagination-page-${page}`}
                       className={`min-w-[36px] h-9 rounded-md text-xs font-semibold transition-colors ${
                         currentPage === page
-                          ? 'bg-[#111111] text-[#3DDC97] shadow-xs'
+                          ? 'bg-[#111111] text-[#FF000F] shadow-xs'
                           : 'border border-[#111111]/20 bg-white text-[#111111] hover:bg-[#FFFFFF]'
                       }`}
                     >
@@ -247,7 +247,7 @@ export function BlogGrid({ posts }: { posts: BlogPostItem[] }) {
           <div className="flex shrink-0 gap-3">
             <Link
               href="/contact-us/"
-              className="inline-flex items-center justify-center rounded-md bg-[#111111] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#3DDC97] hover:bg-[#3DDC97] hover:text-[#111111] transition-colors shadow-xs"
+              className="inline-flex items-center justify-center rounded-md bg-[#111111] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#FF000F] hover:bg-[#FF000F] hover:text-[#FFFFFF] transition-colors shadow-xs"
             >
               Get in Touch
             </Link>

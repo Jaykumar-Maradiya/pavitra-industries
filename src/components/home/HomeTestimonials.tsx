@@ -67,7 +67,7 @@ function TestimonialCard({
       className="group relative rounded-2xl border border-[#111111]/15 bg-[#FFFFFF] p-8 shadow-[0_10px_30px_rgba(17,17,17,0.06)] hover:shadow-[0_25px_50px_rgba(17,17,17,0.14)] hover:border-[#111111]/50 transition-shadow duration-500 cursor-pointer overflow-hidden flex flex-col justify-between"
     >
       {/* Decorative gradient glow on hover */}
-      <div className="pointer-events-none absolute -inset-px opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-radial from-[#3DDC97]/25 via-transparent to-transparent -z-10" />
+      <div className="pointer-events-none absolute -inset-px opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-radial from-[#FF000F]/25 via-transparent to-transparent -z-10" />
 
       {/* Floating Quote watermark */}
       <div className="absolute top-5 right-6 text-[#111111]/10 group-hover:text-[#111111]/20 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 pointer-events-none">
@@ -81,7 +81,7 @@ function TestimonialCard({
             <Star
               key={i}
               size={14}
-              className="fill-[#3DDC97] text-[#111111] transition-transform duration-300 group-hover:scale-110"
+              className="fill-[#FF000F] text-[#111111] transition-transform duration-300 group-hover:scale-110"
               style={{ transitionDelay: `${i * 40}ms` }}
             />
           ))}
@@ -114,7 +114,7 @@ function TestimonialCard({
             Purchase Manager
           </span>
         </div>
-        <span className="text-[10px] uppercase font-bold tracking-widest text-[#111111] bg-[#3DDC97] px-2.5 py-1 rounded-full border border-[#111111]/20">
+        <span className="text-[10px] uppercase font-bold tracking-widest text-[#111111] bg-[#FF000F] px-2.5 py-1 rounded-full border border-[#111111]/20">
           Verified
         </span>
       </div>

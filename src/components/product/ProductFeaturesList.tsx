@@ -28,7 +28,7 @@ export function ProductFeaturesList({
               key={feature}
               className="flex items-start gap-3.5 border-b border-[#111111]/10 pb-3 text-sm font-medium text-[#111111] last:border-b-0 last:pb-0 sm:text-base"
             >
-              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#111111] text-[#3DDC97] shadow-sm">
+              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#111111] text-[#FF000F] shadow-sm">
                 <ArrowRight className="h-3.5 w-3.5" />
               </span>
               <span className="pt-0.5 leading-snug">{feature}</span>

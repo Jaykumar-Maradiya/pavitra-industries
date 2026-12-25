@@ -45,7 +45,7 @@ export function HomeClients() {
   }, [isPaused, nextSlide]);
 
   return (
-    <section className="relative w-full overflow-hidden bg-[#CFE3F7] py-14 sm:py-16 md:py-20">
+    <section className="relative w-full overflow-hidden bg-[#F5F5F5] py-14 sm:py-16 md:py-20">
       <div className="site-container">
         {/* Section Heading with staggered scroll animation */}
         <motion.div
@@ -56,7 +56,7 @@ export function HomeClients() {
           transition={{ duration: 0.6, ease: 'easeOut' }}
         >
           <motion.p
-            className="inline-block px-3 py-0.5 rounded-full bg-[#3DDC97] text-xs sm:text-sm font-bold uppercase tracking-wider text-[#111111] mb-2"
+            className="inline-block px-3 py-0.5 rounded-full bg-[#FF000F] text-xs sm:text-sm font-bold uppercase tracking-wider text-[#FFFFFF] mb-2"
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -98,7 +98,7 @@ export function HomeClients() {
             onClick={prevSlide}
             aria-label="Previous client logos"
             className="absolute -left-2 sm:-left-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#FFFFFF] text-[#111111] shadow-lg cursor-pointer"
-            whileHover={{ scale: 1.15, backgroundColor: '#3DDC97', color: '#111111' }}
+            whileHover={{ scale: 1.15, backgroundColor: '#FF000F', color: '#FFFFFF' }}
             whileTap={{ scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 400, damping: 22 }}
           >
@@ -108,7 +108,7 @@ export function HomeClients() {
             type="button"
             onClick={nextSlide}
             aria-label="Next client logos"
-            className="absolute -right-2 sm:-right-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#3DDC97] text-[#111111] shadow-lg cursor-pointer"
+            className="absolute -right-2 sm:-right-3 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#FF000F] text-[#FFFFFF] shadow-lg cursor-pointer"
             whileHover={{ scale: 1.15, backgroundColor: '#FFFFFF', color: '#111111' }}
             whileTap={{ scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 400, damping: 22 }}

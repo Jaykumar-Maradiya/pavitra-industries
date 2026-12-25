@@ -31,7 +31,7 @@ function ProductCard({
     <motion.div
       ref={cardRef}
       onMouseMove={handleMouseMove}
-      className="group relative h-full flex flex-col rounded-2xl bg-[#FFFFFF] border border-[#111111]/15 shadow-sm hover:shadow-2xl hover:border-[#3DDC97] transition-all duration-500 overflow-hidden touch-pan-y"
+      className="group relative h-full flex flex-col rounded-2xl bg-[#FFFFFF] border border-[#111111]/15 shadow-sm hover:shadow-2xl hover:border-[#FF000F] transition-all duration-500 overflow-hidden touch-pan-y"
       whileHover={isMobile ? undefined : { y: -8 }}
       transition={{ type: 'spring', stiffness: 350, damping: 25 }}
     >
@@ -43,7 +43,7 @@ function ProductCard({
 
       {/* Floating Badge */}
       <div className="absolute top-3 left-3 z-20 flex items-center gap-1 bg-[#111111]/90 backdrop-blur-md text-[#FFFFFF] text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
-        <Zap size={10} className="text-[#3DDC97] fill-[#3DDC97]" />
+        <Zap size={10} className="text-[#FF000F] fill-[#FF000F]" />
         <span>Industrial Grade</span>
       </div>
 
@@ -68,7 +68,7 @@ function ProductCard({
         >
           <Link
             href={`/${product.slug}/`}
-            className="flex items-center gap-1.5 bg-[#111111] text-[#3DDC97] text-xs font-semibold px-4 py-1.5 rounded-full shadow-xl hover:bg-[#3DDC97] hover:text-[#111111] transition-colors"
+            className="flex items-center gap-1.5 bg-[#111111] text-[#FF000F] text-xs font-semibold px-4 py-1.5 rounded-full shadow-xl hover:bg-[#FF000F] hover:text-[#FFFFFF] transition-colors"
           >
             <span>Explore Specs</span>
             <ArrowUpRight size={13} />
@@ -77,7 +77,7 @@ function ProductCard({
       </div>
 
       {/* Card Body */}
-      <div className="p-5 flex flex-col flex-1 justify-between relative z-10 bg-[#FFFFFF] group-hover:bg-[#CFE3F7]/35 transition-colors duration-300">
+      <div className="p-5 flex flex-col flex-1 justify-between relative z-10 bg-[#FFFFFF] group-hover:bg-[#F5F5F5]/35 transition-colors duration-300">
         <div>
           {/* Category Label */}
           <p className="text-[11px] sm:text-xs font-bold text-[#111111]/60 uppercase tracking-wider mb-1 line-clamp-1">
@@ -98,7 +98,7 @@ function ProductCard({
             href={`/${product.slug}/`}
             className="group/btn relative inline-flex items-center justify-center px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#FFFFFF] bg-[#111111] -skew-x-[15deg] overflow-hidden transition-all duration-300 hover:shadow-lg active:scale-95"
           >
-            <span className="absolute inset-0 bg-[#3DDC97] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-200" />
+            <span className="absolute inset-0 bg-[#FF000F] translate-y-full group-hover/btn:translate-y-0 transition-transform duration-200" />
             <span className="skew-x-[15deg] inline-block relative z-10 group-hover/btn:text-[#111111] transition-colors duration-200">
               View Details
             </span>
@@ -109,7 +109,7 @@ function ProductCard({
             <Link
               href="/contact-us/"
               title="Inquire Product"
-              className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#CFE3F7] hover:bg-[#3DDC97] text-[#111111] transition-colors duration-200 shadow-xs"
+              className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#F5F5F5] hover:bg-[#FF000F] text-[#FFFFFF] transition-colors duration-200 shadow-xs"
             >
               <ShoppingCart size={16} />
             </Link>
@@ -210,7 +210,7 @@ export function HomeProductsGrid() {
             onClick={prevSlide}
             aria-label="Previous products"
             className="absolute -left-2 sm:-left-5 top-1/2 -translate-y-1/2 z-30 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-[#111111] text-[#FFFFFF] shadow-xl cursor-pointer"
-            whileHover={{ scale: 1.15, backgroundColor: '#3DDC97', color: '#111111' }}
+            whileHover={{ scale: 1.15, backgroundColor: '#FF000F', color: '#FFFFFF' }}
             whileTap={{ scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 400, damping: 20 }}
           >
@@ -221,7 +221,7 @@ export function HomeProductsGrid() {
             onClick={nextSlide}
             aria-label="Next products"
             className="absolute -right-2 sm:-right-5 top-1/2 -translate-y-1/2 z-30 flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-[#111111] text-[#FFFFFF] shadow-xl cursor-pointer"
-            whileHover={{ scale: 1.15, backgroundColor: '#3DDC97', color: '#111111' }}
+            whileHover={{ scale: 1.15, backgroundColor: '#FF000F', color: '#FFFFFF' }}
             whileTap={{ scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 400, damping: 20 }}
           >
@@ -284,7 +284,7 @@ export function HomeProductsGrid() {
         <div className="mt-12 sm:mt-16 text-center">
           <Link
             href="/three-phase-induction-motor/"
-            className="group relative inline-flex items-center justify-center font-extrabold text-xs sm:text-sm md:text-base tracking-wide uppercase text-[#111111] hover:text-[#3DDC97] px-7 sm:px-8 py-3.5 sm:py-4 transition-colors duration-300"
+            className="group relative inline-flex items-center justify-center font-extrabold text-xs sm:text-sm md:text-base tracking-wide uppercase text-[#111111] hover:text-[#FF000F] px-7 sm:px-8 py-3.5 sm:py-4 transition-colors duration-300"
           >
             <span
               className="absolute inset-0 -skew-x-[23deg] border-[3px] border-[#111111]/40 border-r-[#111111] group-hover:border-[#111111] transition-colors duration-300 pointer-events-none"

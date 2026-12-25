@@ -6,7 +6,7 @@ import { ArrowRight } from 'lucide-react';
 
 export function HomeCtaSection() {
   return (
-    <section className="bg-[#CFE3F7] py-16 text-[#111111] md:py-20 border-t border-[#111111]/10 overflow-hidden">
+    <section className="bg-[#F5F5F5] py-16 text-[#111111] md:py-20 border-t border-[#111111]/10 overflow-hidden">
       <div className="site-container flex flex-col justify-between gap-8 md:flex-row md:items-center">
         <motion.div
           initial={{ opacity: 0, x: -25 }}
@@ -14,7 +14,7 @@ export function HomeCtaSection() {
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
         >
-          <p className="inline-block px-3 py-0.5 rounded-full bg-[#3DDC97] text-xs font-bold uppercase tracking-wider text-[#111111]">
+          <p className="inline-block px-3 py-0.5 rounded-full bg-[#FF000F] text-xs font-bold uppercase tracking-wider text-[#FFFFFF]">
             Need help selecting the right motor?
           </p>
           <h2 className="mt-3 font-serif text-3xl font-semibold md:text-4xl text-[#111111]">
@@ -30,7 +30,7 @@ export function HomeCtaSection() {
           <Link
             href="/contact-us/"
             data-testid="home-contact-cta"
-            className="button-light !border-[#3DDC97] !bg-[#3DDC97] !text-[#111111] hover:!bg-[#111111] hover:!text-[#FFFFFF] hover:!border-[#111111] transition-colors"
+            className="button-light !border-[#FF000F] !bg-[#FF000F] !text-[#FFFFFF] hover:!bg-[#111111] hover:!text-[#FFFFFF] hover:!border-[#111111] transition-colors"
           >
             Contact Pavitra <ArrowRight size={16} />
           </Link>

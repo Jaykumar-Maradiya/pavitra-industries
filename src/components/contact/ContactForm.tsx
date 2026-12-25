@@ -187,7 +187,7 @@ export function ContactForm() {
           <button
             type="submit"
             data-testid="button-contact-submit"
-            className="inline-flex items-center justify-center rounded bg-[#111111] px-7 py-3 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#3DDC97] hover:text-[#111111] transition-colors cursor-pointer"
+            className="inline-flex items-center justify-center rounded bg-[#111111] px-7 py-3 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#FF000F] hover:text-[#FFFFFF] transition-colors cursor-pointer"
           >
             Send Message
           </button>

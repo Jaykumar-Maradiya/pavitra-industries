@@ -84,7 +84,7 @@ export function AboutCertifications() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: 0.3 }}
               >
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#111111] text-[#3DDC97] shrink-0">
+                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#111111] text-[#FF000F] shrink-0">
                   <Check size={14} />
                 </span>
                 <span>Export Ready</span>
@@ -96,7 +96,7 @@ export function AboutCertifications() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: 0.4 }}
               >
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#111111] text-[#3DDC97] shrink-0">
+                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#111111] text-[#FF000F] shrink-0">
                   <Check size={14} />
                 </span>
                 <span>Overload & Voltage Compatibility</span>

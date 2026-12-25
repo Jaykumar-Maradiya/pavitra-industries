@@ -81,17 +81,17 @@
   --background: 0 0% 100%;
   --foreground: 0 0% 7%;
   --border: 0 0% 88%;
-  --card: 0 0% 98%;
+  --card: 0 0% 96%;
   --card-foreground: 0 0% 7%;
   --card-border: 0 0% 88%;
   --sidebar: 0 0% 7%;
   --sidebar-foreground: 0 0% 100%;
   --sidebar-border: 0 0% 18%;
-  --sidebar-primary: 154 69% 55%;
-  --sidebar-primary-foreground: 0 0% 7%;
+  --sidebar-primary: 356 100% 50%;
+  --sidebar-primary-foreground: 0 0% 100%;
   --sidebar-accent: 0 0% 15%;
   --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-ring: 154 69% 55%;
+  --sidebar-ring: 356 100% 50%;
   --popover: 0 0% 100%;
   --popover-foreground: 0 0% 7%;
   --popover-border: 0 0% 88%;
@@ -101,17 +101,17 @@
   --secondary-foreground: 0 0% 7%;
   --muted: 0 0% 95%;
   --muted-foreground: 0 0% 35%;
-  --accent: 154 69% 55%;
-  --accent-foreground: 0 0% 7%;
+  --accent: 356 100% 50%;
+  --accent-foreground: 0 0% 100%;
   --destructive: 0 72% 47%;
   --destructive-foreground: 0 0% 100%;
   --input: 0 0% 84%;
-  --ring: 154 69% 55%;
+  --ring: 356 100% 50%;
   --chart-1: 0 0% 7%;
-  --chart-2: 154 69% 55%;
+  --chart-2: 356 100% 50%;
   --chart-3: 0 0% 35%;
   --chart-4: 0 0% 85%;
-  --chart-5: 154 55% 42%;
+  --chart-5: 356 80% 42%;
 
   --app-font-sans: 'Lato', sans-serif;
   --app-font-serif: 'Lato', sans-serif;
@@ -204,32 +204,32 @@
   --sidebar: 0 0% 4%;
   --sidebar-foreground: 0 0% 100%;
   --sidebar-border: 0 0% 18%;
-  --sidebar-primary: 154 69% 55%;
-  --sidebar-primary-foreground: 0 0% 7%;
+  --sidebar-primary: 356 100% 50%;
+  --sidebar-primary-foreground: 0 0% 100%;
   --sidebar-accent: 0 0% 16%;
   --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-ring: 154 69% 55%;
+  --sidebar-ring: 356 100% 50%;
   --popover: 0 0% 10%;
   --popover-foreground: 0 0% 100%;
   --popover-border: 0 0% 20%;
-  --primary: 154 69% 55%;
-  --primary-foreground: 0 0% 7%;
+  --primary: 356 100% 50%;
+  --primary-foreground: 0 0% 100%;
   --secondary: 0 0% 100%;
   --secondary-foreground: 0 0% 7%;
   --muted: 0 0% 16%;
   --muted-foreground: 0 0% 75%;
-  --accent: 154 69% 55%;
-  --accent-foreground: 0 0% 7%;
+  --accent: 356 100% 50%;
+  --accent-foreground: 0 0% 100%;
   --destructive: 0 72% 47%;
   --destructive-foreground: 0 0% 100%;
 
   /* Used as the border around inputs. Dark mode: Should be a border that is light enough to have high contrast when rendered on a --card background. More contrast than standard --border */
   --input: 0 0% 26%;
-  --ring: 154 69% 55%;
-  --chart-1: 154 69% 55%;
+  --ring: 356 100% 50%;
+  --chart-1: 356 100% 50%;
   --chart-2: 0 0% 100%;
   --chart-3: 0 0% 60%;
-  --chart-4: 154 55% 42%;
+  --chart-4: 356 80% 42%;
   --chart-5: 0 0% 80%;
 
   --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
@@ -281,24 +281,24 @@ body { overflow-x: clip; }
 .body-copy { color: #262626; font-size: .95rem; line-height: 1.9; }
 .button-primary, .button-light, .button-ghost, .link-arrow { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; font-size: .78rem; font-weight: 700; letter-spacing: .04em; transition: transform .2s ease, background-color .2s ease, color .2s ease, border-color .2s ease; }
 .button-primary { background: #111111; color: #FFFFFF; padding: .9rem 1.25rem; }
-.button-primary:hover { transform: translateY(-2px); background: #3DDC97; color: #111111; }
+.button-primary:hover { transform: translateY(-2px); background: #FF000F; color: #FFFFFF; }
 .button-light { background: #FFFFFF; color: #111111; border: 1px solid #111111; padding: .95rem 1.3rem; }
-.button-light:hover { transform: translateY(-2px); background: #3DDC97; color: #111111; border-color: #3DDC97; }
+.button-light:hover { transform: translateY(-2px); background: #FF000F; color: #FFFFFF; border-color: #FF000F; }
 .button-ghost { border: 1px solid rgba(255,255,255,.45); color: #FFFFFF; padding: .85rem 1.25rem; }
-.button-ghost:hover { border-color: #3DDC97; color: #3DDC97; background: rgba(61,220,151,.12); transform: translateY(-2px); }
+.button-ghost:hover { border-color: #FF000F; color: #FF000F; background: rgba(255,0,15,.08); transform: translateY(-2px); }
 .link-arrow { color: #111111; border-bottom: 1px solid rgba(17,17,17,.45); padding-bottom: .35rem; }
-.link-arrow:hover { color: #111111; border-color: #3DDC97; }
+.link-arrow:hover { color: #111111; border-color: #FF000F; }
 .product-card { display: block; overflow: hidden; border: 1px solid rgba(17,17,17,.14); background: #FFFFFF; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
-.product-card:hover { transform: translateY(-6px); border-color: #3DDC97; box-shadow: 0 18px 32px -18px rgba(17,17,17,.18); }
+.product-card:hover { transform: translateY(-6px); border-color: #FF000F; box-shadow: 0 18px 32px -18px rgba(17,17,17,.18); }
 .hero-arrow { position: absolute; top: 50%; display: flex; height: 38px; width: 38px; transform: translateY(-50%); align-items: center; justify-content: center; border-radius: 999px; background: rgba(17,17,17,.8); color: #FFFFFF; transition: background .2s ease, color .2s ease; }
-.hero-arrow:hover { background: #3DDC97; color: #111111; }
+.hero-arrow:hover { background: #FF000F; color: #FFFFFF; }
 .badge { display: inline-flex; align-items: center; gap: .45rem; background: #FFFFFF; color: #111111; padding: .65rem .8rem; font-size: .8rem; }
 .field-label { display: flex; flex-direction: column; gap: .55rem; color: #111111; font-size: .78rem; font-weight: 700; }
 .field-input { width: 100%; border: 1px solid rgba(17,17,17,.2); background: #FFFFFF; padding: .85rem .95rem; color: #111111; font-size: .9rem; font-weight: 400; outline: none; }
-.field-input:focus { border-color: #111111; box-shadow: 0 0 0 3px rgba(61,220,151,.45); }
-.footer-heading { margin-bottom: 1.2rem; color: #3DDC97; font-family: var(--app-font-mono); font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.field-input:focus { border-color: #111111; box-shadow: 0 0 0 3px rgba(255,0,15,.25); }
+.footer-heading { margin-bottom: 1.2rem; color: #FF000F; font-family: var(--app-font-mono); font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .footer-social { display: flex; height: 32px; width: 32px; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.25); color: #FFFFFF; transition: background .2s ease, color .2s ease, border-color .2s ease; }
-.footer-social:hover { background: #3DDC97; color: #111111; border-color: #3DDC97; }
+.footer-social:hover { background: #FF000F; color: #FFFFFF; border-color: #FF000F; }
 @media (max-width: 767px) { .site-container { width: min(100% - 28px, 1160px); } }
 @media (max-width: 767px) { .hero-arrow { top: auto; bottom: 18px; transform: none; } }
 

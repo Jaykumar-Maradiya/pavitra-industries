@@ -73,7 +73,7 @@ export function AboutWhyChoose() {
                   }}
                   whileHover={{ x: 4, transition: { duration: 0.2 } }}
                 >
-                  <div className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded bg-[#111111] text-[#3DDC97] font-mono font-bold text-xs sm:text-sm shrink-0">
+                  <div className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded bg-[#111111] text-[#FF000F] font-mono font-bold text-xs sm:text-sm shrink-0">
                     0{idx + 1}
                   </div>
                   <div>

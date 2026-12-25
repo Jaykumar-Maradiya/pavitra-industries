@@ -7,7 +7,7 @@ import { img } from '@/data/site-data';
 
 export function FaqHero() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#CFE3F7] text-[#111111] min-h-[340px] sm:min-h-[400px] flex items-center justify-center">
+    <section className="relative w-full overflow-hidden bg-[#F5F5F5] text-[#111111] min-h-[340px] sm:min-h-[400px] flex items-center justify-center">
       {/* Background Graphic */}
       <div className="absolute inset-0 z-0">
         <motion.img
@@ -18,7 +18,7 @@ export function FaqHero() {
           alt="Pavitra Industries Electric & Vibratory Motor Manufacturing"
           className="h-full w-full object-cover object-center lg:object-bottom"
         />
-        <div className="absolute inset-0 bg-[#CFE3F7]/85 sm:bg-[#CFE3F7]/80 backdrop-blur-[1px]" />
+        <div className="absolute inset-0 bg-[#F5F5F5]/85 sm:bg-[#F5F5F5]/80 backdrop-blur-[1px]" />
       </div>
 
       <div className="site-container relative z-10 py-16 sm:py-20 text-center">
@@ -26,16 +26,16 @@ export function FaqHero() {
         <nav aria-label="Breadcrumb" className="flex items-center justify-center gap-2 text-xs sm:text-sm text-[#111111]/75 mb-4">
           <Link href="/" className="hover:text-[#111111] hover:underline transition-colors">Home</Link>
           <ChevronRight size={14} className="text-[#111111]/50" />
-          <span className="text-[#3DDC97] font-medium">FAQs</span>
+          <span className="text-[#FF000F] font-medium">FAQs</span>
         </nav>
 
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
-          className="inline-flex items-center gap-2 rounded-full bg-[#FFFFFF]/75 px-3.5 py-1 text-xs font-semibold tracking-wider uppercase text-[#111111] mb-3 border border-[#3DDC97]/30"
+          className="inline-flex items-center gap-2 rounded-full bg-[#FFFFFF]/75 px-3.5 py-1 text-xs font-semibold tracking-wider uppercase text-[#111111] mb-3 border border-[#FF000F]/30"
         >
-          <HelpCircle size={14} className="text-[#3DDC97]" />
+          <HelpCircle size={14} className="text-[#FF000F]" />
           <span>Knowledge & Technical Support Hub</span>
         </motion.div>
 

@@ -85,7 +85,7 @@ export function HomeSocialWall() {
               type="button"
               onClick={() => scroll('left')}
               aria-label="Scroll left"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#111111] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#3DDC97] hover:text-[#111111] active:scale-95 cursor-pointer"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#111111] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#FF000F] hover:text-[#FFFFFF] active:scale-95 cursor-pointer"
             >
               <ChevronLeft size={20} />
             </button>
@@ -93,7 +93,7 @@ export function HomeSocialWall() {
               type="button"
               onClick={() => scroll('right')}
               aria-label="Scroll right"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#111111] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#3DDC97] hover:text-[#111111] active:scale-95 cursor-pointer"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#111111] text-[#FFFFFF] shadow-sm transition-transform hover:scale-105 hover:bg-[#FF000F] hover:text-[#FFFFFF] active:scale-95 cursor-pointer"
             >
               <ChevronRight size={20} />
             </button>
